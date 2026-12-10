@@ -13,14 +13,14 @@
   ]
  },
  "anaisa-franco": {
-  "estado": "mantida",
-  "url": "http://static1.squarespace.com/static/54f1f533e4b013baf4017e1c/t/6a96c0ee8eda8b2051874fcb/1788264687002/logo+Anaisa+Franco+studio-NEW4+%282%29.png?format=1500w"
+  "estado": "erro",
+  "falhas": [
+   "https://www.anaisafranco.com/psychosomatics: HTTPError: 404 Client Error: Not Found for url: https://www.anaisafranco.com/psychosomatics",
+   "https://www.anaisafranco.com: ValueError: nenhuma imagem grande o bastante na página"
+  ]
  },
  "andre-wee": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://andre-wee.com/",
-  "tamanho": "1600x1600",
+  "estado": "mantida",
   "url": "https://images.squarespace-cdn.com/content/v1/51a04026e4b04862007e25c7/1649263625042-TXVQ4W7Q4Z6EP17HSA3K/AndreWee_RforRafflesHotel.png"
  },
  "andrew-adamatzky": {
@@ -31,8 +31,11 @@
   ]
  },
  "andry-dedouze": {
-  "estado": "mantida",
-  "url": "https://cdn.80.lv/api/upload/meta/33792/images/66418f2e2d479/contain_1200x630.jpg"
+  "estado": "erro",
+  "falhas": [
+   "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece: ValueError: nenhuma imagem grande o bastante na página",
+   "https://dedouze.com/: ValueError: nenhuma imagem grande o bastante na página"
+  ]
  },
  "anna-ridler": {
   "estado": "mantida",
@@ -51,17 +54,11 @@
   "url": "https://processing.org/img/banner.png"
  },
  "camille-utterback": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://camilleutterback.com/projects/text-rain/",
-  "tamanho": "960x720",
+  "estado": "mantida",
   "url": "https://camilleutterback.com/wp2022/wp-content/gallery/text-rain/textrain2.jpg"
  },
  "cantoni-crescenti": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://artsandculture.google.com/asset/t%C3%BAnel/PwFLAHwZFv2Q2w",
-  "tamanho": "341x512",
+  "estado": "mantida",
   "url": "https://lh3.googleusercontent.com/ci/AL18g_SCrbxWDntCDt3WP0_GcwvqhDHcIMBXVyN1RhKGFDKmQYOBY_JWdjGeJwv3s9rAanIrubS13Xw"
  },
  "cantoni-kutschat": {
@@ -72,35 +69,29 @@
   ]
  },
  "carsten-nicolai": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.carstennicolai.de/?c=works&w=unidisplay",
-  "tamanho": "1280x709",
+  "estado": "mantida",
   "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg"
  },
  "casey-reas": {
-  "estado": "mantida",
-  "url": "https://freight.cargo.site/w/1000/i/V3157304300426291867012352559764/screenshot-2515750994.jpg"
+  "estado": "erro",
+  "falhas": [
+   "https://reas.com: ValueError: nenhuma imagem grande o bastante na página"
+  ]
  },
  "chris-burden": {
   "estado": "mantida",
   "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Urban_Light_assemblage_sculpture_by_Chris_Burden.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
  },
  "cildo-meireles": {
-  "estado": "erro",
-  "falhas": []
+  "estado": "sem-fonte",
+  "nota": ""
  },
  "dan-flavin": {
-  "estado": "erro",
-  "falhas": []
+  "estado": "sem-fonte",
+  "nota": ""
  },
  "daniel-rozin": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://bitforms.art/archives/rozin/wooden-mirror: HTTPError: 404 Client Error: Not Found for url: https://www.bitforms.art/archives/rozin/wooden-mirror"
-  ],
-  "pagina": "http://www.smoothware.com/danny/woodenmirror.html",
-  "tamanho": "1000x813",
+  "estado": "mantida",
   "url": "http://www.smoothware.com/danny/woodenmirrormuseum.jpg"
  },
  "david-byrne": {
@@ -111,10 +102,7 @@
   ]
  },
  "david-rokeby": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "http://www.davidrokeby.com/vns.html",
-  "tamanho": "800x527",
+  "estado": "mantida",
   "url": "http://www.davidrokeby.com/VNS_Potsdam_web.jpg"
  },
  "diana-domingues": {
@@ -131,8 +119,8 @@
   ]
  },
  "elekktronaut": {
-  "estado": "mantida",
-  "url": "https://www.elekktronaut.com/e_logo_main.jpg"
+  "estado": "sem-fonte",
+  "nota": "Não encontrei imagem confirmada de Nowhere, Now Here; o site traz só o logotipo."
  },
  "fernando-velazquez": {
   "estado": "erro",
@@ -146,40 +134,34 @@
   "url": "https://d37zoqglehb9o7.cloudfront.net/uploads/2022/10/FILM_ARTEFACT_PLACE.0180-2-1200x627.jpeg"
  },
  "gambiologia": {
-  "estado": "mantida",
-  "url": "http://www.gambiologia.net/blog/wp-content/uploads/2016/09/GMB_brasao_360px.png"
+  "estado": "erro",
+  "falhas": [
+   "https://www.gambiologia.net/: ValueError: nenhuma imagem grande o bastante na página"
+  ]
  },
  "gilbertto-prado": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://isea-archives.siggraph.org/presentation/desertesejo-presented-by-prado: HTTPError: 404 Client Error: Not Found for url: https://isea-archives.siggraph.org/presentation/desertesejo-presented-by-prado"
-  ],
-  "pagina": "https://www.gilberttoprado.net/desertesejo.html",
-  "tamanho": "615x360",
+  "estado": "mantida",
   "url": "https://www.gilberttoprado.net/images/gttooutrosprojetos_0006s_0012_layer%2060.jpg?crc=4083603996"
  },
  "giselle-beiguelman": {
-  "estado": "mantida",
-  "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma&k=323cf5832956b3c8b11c3d866bfbd064&v=33c157dd"
- },
- "golan-levin": {
   "estado": "ok",
   "falhas_antes": [],
-  "pagina": "https://www.flong.com/archive/projects/messa/index.html",
-  "tamanho": "665x318",
+  "pagina": "https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma",
+  "tamanho": "1400x996",
+  "url": "https://assets.fontsinuse.com/static/use-media-items/294/293213/upto-700xauto/6a1f4a1a/@2x/naturezas-site-1.jpeg"
+ },
+ "golan-levin": {
+  "estado": "mantida",
   "url": "https://www.flong.com/archive/storage/images/projects/messa.jpg"
  },
  "guilherme-bretas": {
   "estado": "erro",
   "falhas": [
-   "https://cdn.re-publica.com/en/node/5844: ConnectTimeout: HTTPSConnectionPool(host='cdn.re-publica.com', port=443): Max retries exceeded with url: /en/node/5844 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.re-publica.com', port=443) at 0x7158149552e0>, 'Connection to cdn.re-publica.com t"
+   "https://cdn.re-publica.com/en/node/5844: ConnectTimeout: HTTPSConnectionPool(host='cdn.re-publica.com', port=443): Max retries exceeded with url: /en/node/5844 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.re-publica.com', port=443) at 0x70133c0bd2e0>, 'Connection to cdn.re-publica.com t"
   ]
  },
  "guto-nobrega": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://vimeo.com/9860198",
-  "tamanho": "640x476",
+  "estado": "mantida",
   "url": "https://i.vimeocdn.com/video/50037229-fd9aae9aebfe03470786a6224c891f1e334784975da936a338fccd7102128fba-d?f=webp&amp;region=us"
  },
  "imogen-heap": {
@@ -210,39 +192,30 @@
   ]
  },
  "jenny-holzer": {
-  "estado": "erro",
-  "falhas": []
+  "estado": "sem-fonte",
+  "nota": ""
  },
  "jesso-alves": {
   "estado": "mantida",
   "url": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/04/23/675x450/1_07-jpg-66415282.jpeg?20260423152226?20260423152226"
  },
  "jie-qi": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://technolojie.com/circuit-sketchbook/",
-  "tamanho": "1024x768",
+  "estado": "mantida",
   "url": "http://farm4.staticflickr.com/3722/10284880713_bb70edc1da_o.jpg"
  },
  "katia-maciel": {
   "estado": "erro",
   "falhas": [
    "https://www.katiamaciel.net/: HTTPError: 403 Client Error: Forbidden for url: https://www.katiamaciel.net/",
-   "https://katiamaciel.com.br/: ConnectTimeout: HTTPSConnectionPool(host='katiamaciel.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='katiamaciel.com.br', port=443) at 0x7158144df1d0>, 'Connection to katiamaciel.com.br timed out. (connect timeo"
+   "https://katiamaciel.com.br/: ConnectTimeout: HTTPSConnectionPool(host='katiamaciel.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='katiamaciel.com.br', port=443) at 0x70133c551820>, 'Connection to katiamaciel.com.br timed out. (connect timeo"
   ]
  },
  "kika-nicolela": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://transcultures.be/en/2020/05/02/the-common-ground-project-kika-nicolela/",
-  "tamanho": "1024x574",
+  "estado": "mantida",
   "url": "https://transcultures.be/wp-content/uploads/2020/04/The_COMMON_GROUND_PROJECT-Banner-Kika-Nicolela-Pepinieres_Europeenes_de_Creation-Transcultures-2020-1024x574.jpg"
  },
  "kobakant": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.kobakant.at/?p=222",
-  "tamanho": "950x633",
+  "estado": "mantida",
   "url": "http://farm9.staticflickr.com/8181/8066858093_6ac1f1b542_b.jpg"
  },
  "laetitia-sonami": {
@@ -254,8 +227,8 @@
   "url": "https://freight.cargo.site/w/1200/i/3834e708eefe30e8707e2fbfca24eff5bbf63d7f006f3c645c1cf44f0017ab5d/LAUREN2.jpg"
  },
  "leah-buechley": {
-  "estado": "erro",
-  "falhas": []
+  "estado": "sem-fonte",
+  "nota": ""
  },
  "leo-villareal": {
   "estado": "mantida",
@@ -268,15 +241,12 @@
  "lina-lopes": {
   "estado": "erro",
   "falhas": [
-   "https://www.linalopes.com/the-dots: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: /the-dots (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x7158144ddd30>, 'Connection to www.linalopes.com timed out. (c",
-   "https://www.linalopes.com/: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x7158144dfb00>, 'Connection to www.linalopes.com timed out. (connect timeout=3"
+   "https://www.linalopes.com/the-dots: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: /the-dots (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x70133c0bc4d0>, 'Connection to www.linalopes.com timed out. (c",
+   "https://www.linalopes.com/: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x70133b5cc860>, 'Connection to www.linalopes.com timed out. (connect timeout=3"
   ]
  },
  "lucas-bambozzi": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.lucasbambozzi.net/projetos/o-tempo-nao-recuperado",
-  "tamanho": "1600x1333",
+  "estado": "mantida",
   "url": "https://lucasbambozzi.net/wp-content/uploads/2009/08/startscreen_1800x1500.jpg"
  },
  "mario-klingemann": {
@@ -288,8 +258,8 @@
   "url": "https://marshmallowlaserfeast.com/app/uploads/2023/11/Copy-of-OceanOfAir_Saatchi_-12-of-34_sml.jpg"
  },
  "massimo-banzi": {
-  "estado": "mantida",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Arduino_Logo_Registered.svg/1280px-Arduino_Logo_Registered.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+  "estado": "sem-fonte",
+  "nota": ""
  },
  "mayara-ferrao": {
   "estado": "mantida",
@@ -315,8 +285,11 @@
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960"
  },
  "nonotak": {
-  "estado": "mantida",
-  "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/08/VICE-logo-e1792090408907.jpeg?w=1200"
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/",
+  "tamanho": "960x960",
+  "url": "https://www.vice.com/wp-content/images/png/google-g.png"
  },
  "paketa": {
   "estado": "erro",
@@ -326,12 +299,7 @@
   ]
  },
  "panmela-castro": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022: HTTPError: 404 Client Error: Not Found for url: https://panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022?doing_wp_cron=1796936399.5967490673065185546875"
-  ],
-  "pagina": "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022",
-  "tamanho": "1600x1600",
+  "estado": "mantida",
   "url": "https://artlogic-res.cloudinary.com/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/panmelacastro/images/view/9a9d9c145b04d1a294579ffc5a62929cj/panmelacastro-panmela-castro-i-think-i-can-say-that-i-like-you-a-lot-da-s-rie-relembran-a-remembrance-series-2022.jpg"
  },
  "peter-vogel": {
@@ -345,12 +313,7 @@
   "url": "https://quayola.com/wp-content/uploads/2019/03/Quayola_Strata-4-1-rotated.jpg"
  },
  "rafael-lozano-hemmer": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://www.lozano-hemmer.com/pulse_room.php: ValueError: nenhuma imagem grande o bastante na página"
-  ],
-  "pagina": "https://www.lozano-hemmer.com",
-  "tamanho": "675x510",
+  "estado": "mantida",
   "url": "https://www.lozano-hemmer.com/images/splash/rotate/splash_zoom_pavilion.jpg"
  },
  "random-international": {
@@ -358,8 +321,11 @@
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/RainRoomSharjah.jpg/1280px-RainRoomSharjah.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
  },
  "refik-anadol": {
-  "estado": "mantida",
-  "url": "https://refikanadol.com/wp-content/themes/refikanadol/img/ra-og.png"
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://refikanadol.com/works/unsupervised/",
+  "tamanho": "1600x900",
+  "url": "https://refikanadol.com/wp-content/uploads/2021/12/Unsupervised-–-Machine-Hallucination-Moma-x-Refik-Anadol-Studio_Page_04-2400x1350.jpg"
  },
  "regina-silveira": {
   "estado": "mantida",
@@ -377,10 +343,7 @@
   "url": "https://www.robertsabuda.com/uploads/2/3/7/2/23729156/alice-cards-setup_orig.jpg"
  },
  "ryoji-ikeda": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.ryojiikeda.com/project/testpattern/",
-  "tamanho": "800x609",
+  "estado": "mantida",
   "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg"
  },
  "ryota-kuwakubo": {
@@ -391,19 +354,11 @@
   ]
  },
  "sasa-spacal": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.agapea.si/en/projects/myconnect",
-  "tamanho": "1600x1067",
+  "estado": "mantida",
   "url": "https://www.agapea.si/wp-content/uploads/2015/05/S3D2572.jpg"
  },
  "sciarts": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://www.sciarts.org.br/atrator-poetico: HTTPError: 404 Client Error: Not Found for url: https://www.sciarts.org.br/atrator-poetico"
-  ],
-  "pagina": "https://www.sciarts.org.br/",
-  "tamanho": "300x400",
+  "estado": "mantida",
   "url": "https://www.sciarts.org.br/image/robo01.jpg"
  },
  "simon-alexander-adams": {
@@ -415,8 +370,8 @@
   "url": "https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg"
  },
  "sommerer-mignonneau": {
-  "estado": "erro",
-  "falhas": []
+  "estado": "sem-fonte",
+  "nota": ""
  },
  "sougwen-chung": {
   "estado": "mantida",
@@ -430,7 +385,7 @@
   "estado": "erro",
   "falhas": [
    "https://suzeteventurelli.com.br/: ConnectionError: HTTPSConnectionPool(host='suzeteventurelli.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='suzeteventurelli.com.br', port=443): Failed to resolve 'suzeteventurelli.com.br' ([Errno -2] Name o",
-   "http://www.suzeteventurelli.ida.unb.br/: ConnectTimeout: HTTPConnectionPool(host='www.suzeteventurelli.ida.unb.br', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.suzeteventurelli.ida.unb.br', port=80) at 0x715813f6f770>, 'Connection to www.suzete"
+   "http://www.suzeteventurelli.ida.unb.br/: ConnectTimeout: HTTPConnectionPool(host='www.suzeteventurelli.ida.unb.br', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.suzeteventurelli.ida.unb.br', port=80) at 0x70133b5a7ce0>, 'Connection to www.suzete"
   ]
  },
  "tania-fraga": {
@@ -456,12 +411,12 @@
   "url": "https://static.wixstatic.com/media/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg/v1/fill/w_2048,h_1152,al_c/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg"
  },
  "tiny-nocky": {
-  "estado": "mantida",
-  "url": "https://public-files.gumroad.com/vpbylnkbht15sbcg0acre609zkw7"
+  "estado": "sem-fonte",
+  "nota": "A imagem encontrada era de outra obra (Sticks and Snow); Red Feathers não tem fonte confirmada."
  },
  "trimpin": {
-  "estado": "mantida",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Trimpin_01.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  "estado": "sem-fonte",
+  "nota": ""
  },
  "vamoss": {
   "estado": "erro",
@@ -471,11 +426,11 @@
   ]
  },
  "yayoi-kusama": {
-  "estado": "erro",
-  "falhas": []
+  "estado": "sem-fonte",
+  "nota": ""
  },
  "zach-lieberman": {
-  "estado": "erro",
-  "falhas": []
+  "estado": "sem-fonte",
+  "nota": ""
  }
 }

@@ -1,14 +1,4 @@
 {
- "anaisa-franco": {
-  "chave": "bd1ab0c59874",
-  "fonte": "https://www.anaisafranco.com",
-  "h": 348,
-  "host": "anaisafranco.com",
-  "leg": "Imagem: anaisafranco.com",
-  "src": "img/anaisa-franco.jpg",
-  "url": "http://static1.squarespace.com/static/54f1f533e4b013baf4017e1c/t/6a96c0ee8eda8b2051874fcb/1788264687002/logo+Anaisa+Franco+studio-NEW4+%282%29.png?format=1500w",
-  "w": 1523
- },
  "andre-wee": {
   "chave": "4965cbbe3c4d",
   "fonte": "https://andre-wee.com/",
@@ -18,16 +8,6 @@
   "src": "img/andre-wee.jpg",
   "url": "https://images.squarespace-cdn.com/content/v1/51a04026e4b04862007e25c7/1649263625042-TXVQ4W7Q4Z6EP17HSA3K/AndreWee_RforRafflesHotel.png",
   "w": 1600
- },
- "andry-dedouze": {
-  "chave": "4a10610add0d",
-  "fonte": "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece",
-  "h": 630,
-  "host": "80.lv",
-  "leg": "Imagem: 80.lv",
-  "src": "img/andry-dedouze.jpg",
-  "url": "https://cdn.80.lv/api/upload/meta/33792/images/66418f2e2d479/contain_1200x630.jpg",
-  "w": 1200
  },
  "anna-ridler": {
   "chave": "67e13f606aaf",
@@ -99,16 +79,6 @@
   "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg",
   "w": 1280
  },
- "casey-reas": {
-  "chave": "921b4484a02f",
-  "fonte": "https://reas.com",
-  "h": 625,
-  "host": "reas.com",
-  "leg": "Imagem: reas.com",
-  "src": "img/casey-reas.jpg",
-  "url": "https://freight.cargo.site/w/1000/i/V3157304300426291867012352559764/screenshot-2515750994.jpg",
-  "w": 1000
- },
  "chris-burden": {
   "chave": "e0c523d8a5b7",
   "fonte": "https://en.wikipedia.org/wiki/Urban_Light",
@@ -139,16 +109,6 @@
   "url": "http://www.davidrokeby.com/VNS_Potsdam_web.jpg",
   "w": 800
  },
- "elekktronaut": {
-  "chave": "5d79cdc3fb82",
-  "fonte": "https://elekktronaut.com/",
-  "h": 1600,
-  "host": "elekktronaut.com",
-  "leg": "Imagem: elekktronaut.com",
-  "src": "img/elekktronaut.jpg",
-  "url": "https://www.elekktronaut.com/e_logo_main.jpg",
-  "w": 1024
- },
  "gabriel-massan": {
   "chave": "9d9f41b24c6c",
   "fonte": "https://www.serpentinegalleries.org/whats-on/gabriel-massan-third-world-the-bottom-dimension/",
@@ -158,16 +118,6 @@
   "src": "img/gabriel-massan.jpg",
   "url": "https://d37zoqglehb9o7.cloudfront.net/uploads/2022/10/FILM_ARTEFACT_PLACE.0180-2-1200x627.jpeg",
   "w": 1200
- },
- "gambiologia": {
-  "chave": "3984dbe08d99",
-  "fonte": "https://www.gambiologia.net/",
-  "h": 360,
-  "host": "gambiologia.net",
-  "leg": "Imagem: gambiologia.net",
-  "src": "img/gambiologia.jpg",
-  "url": "http://www.gambiologia.net/blog/wp-content/uploads/2016/09/GMB_brasao_360px.png",
-  "w": 360
  },
  "gilbertto-prado": {
   "chave": "29e0cfe30691",
@@ -180,14 +130,14 @@
   "w": 615
  },
  "giselle-beiguelman": {
-  "chave": "510f9653442b",
+  "chave": "9f0803561a83",
   "fonte": "https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma",
-  "h": 800,
+  "h": 996,
   "host": "fontsinuse.com",
   "leg": "Imagem: fontsinuse.com",
   "src": "img/giselle-beiguelman.jpg",
-  "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma&k=323cf5832956b3c8b11c3d866bfbd064&v=33c157dd",
-  "w": 1600
+  "url": "https://assets.fontsinuse.com/static/use-media-items/294/293213/upto-700xauto/6a1f4a1a/@2x/naturezas-site-1.jpeg",
+  "w": 1400
  },
  "golan-levin": {
   "chave": "ce30c2901414",
@@ -369,16 +319,6 @@
   "url": "https://marshmallowlaserfeast.com/app/uploads/2023/11/Copy-of-OceanOfAir_Saatchi_-12-of-34_sml.jpg",
   "w": 1600
  },
- "massimo-banzi": {
-  "chave": "db049127118e",
-  "fonte": "https://en.wikipedia.org/wiki/Arduino",
-  "h": 862,
-  "host": "en.wikipedia.org",
-  "leg": "Imagem: en.wikipedia.org",
-  "src": "img/massimo-banzi.jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Arduino_Logo_Registered.svg/1280px-Arduino_Logo_Registered.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-  "w": 1280
- },
  "mayara-ferrao": {
   "chave": "5c3472b13f26",
   "fonte": "https://revistazum.com.br/en/?p=54890",
@@ -420,14 +360,14 @@
   "w": 960
  },
  "nonotak": {
-  "chave": "a730f5c1e086",
+  "chave": "6212d80e23c3",
   "fonte": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/",
-  "h": 675,
+  "h": 960,
   "host": "vice.com",
   "leg": "Imagem: vice.com",
   "src": "img/nonotak.jpg",
-  "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/08/VICE-logo-e1792090408907.jpeg?w=1200",
-  "w": 1200
+  "url": "https://www.vice.com/wp-content/images/png/google-g.png",
+  "w": 960
  },
  "panmela-castro": {
   "chave": "b0e9e499832a",
@@ -470,14 +410,14 @@
   "w": 1280
  },
  "refik-anadol": {
-  "chave": "6e8661dd2b87",
+  "chave": "d80949695991",
   "fonte": "https://refikanadol.com/works/unsupervised/",
-  "h": 600,
+  "h": 900,
   "host": "refikanadol.com",
   "leg": "Imagem: refikanadol.com",
   "src": "img/refik-anadol.jpg",
-  "url": "https://refikanadol.com/wp-content/themes/refikanadol/img/ra-og.png",
-  "w": 1000
+  "url": "https://refikanadol.com/wp-content/uploads/2021/12/Unsupervised-–-Machine-Hallucination-Moma-x-Refik-Anadol-Studio_Page_04-2400x1350.jpg",
+  "w": 1600
  },
  "regina-silveira": {
   "chave": "3305e5a6609e",
@@ -588,25 +528,5 @@
   "src": "img/theo-watson.jpg",
   "url": "https://static.wixstatic.com/media/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg/v1/fill/w_2048,h_1152,al_c/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg",
   "w": 1600
- },
- "tiny-nocky": {
-  "chave": "6752bb943295",
-  "fonte": "https://tinynocky.gumroad.com/l/sticksandsnow",
-  "h": 427,
-  "host": "tinynocky.gumroad.com",
-  "leg": "Imagem: tinynocky.gumroad.com",
-  "src": "img/tiny-nocky.jpg",
-  "url": "https://public-files.gumroad.com/vpbylnkbht15sbcg0acre609zkw7",
-  "w": 1005
- },
- "trimpin": {
-  "chave": "7170fcdf258a",
-  "fonte": "https://en.wikipedia.org/wiki/Trimpin",
-  "h": 1096,
-  "host": "en.wikipedia.org",
-  "leg": "Imagem: en.wikipedia.org",
-  "src": "img/trimpin.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Trimpin_01.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
-  "w": 708
  }
 }
