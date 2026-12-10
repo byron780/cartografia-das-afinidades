@@ -79,16 +79,6 @@
   "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg",
   "w": 1280
  },
- "casey-reas": {
-  "chave": "2109c2410ae6",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Casey_Reas.jpg",
-  "h": 853,
-  "host": "commons.wikimedia.org",
-  "leg": "Imagem: commons.wikimedia.org",
-  "src": "img/casey-reas.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Casey_Reas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "w": 1280
- },
  "chris-burden": {
   "chave": "e0c523d8a5b7",
   "fonte": "https://en.wikipedia.org/wiki/Urban_Light",
@@ -98,16 +88,6 @@
   "src": "img/chris-burden.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Urban_Light_assemblage_sculpture_by_Chris_Burden.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "w": 273
- },
- "cildo-meireles": {
-  "chave": "6387a54ed7ee",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Inhotim_Cildo_Meireles_o1.jpg",
-  "h": 900,
-  "host": "commons.wikimedia.org",
-  "leg": "Imagem: commons.wikimedia.org",
-  "src": "img/cildo-meireles.jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Inhotim_Cildo_Meireles_o1.jpg/1920px-Inhotim_Cildo_Meireles_o1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1600
  },
  "dan-flavin": {
   "chave": "009f44632b3b",
@@ -429,16 +409,6 @@
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960",
   "w": 960
  },
- "nonotak": {
-  "chave": "858eafd54f72",
-  "fonte": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/",
-  "h": 960,
-  "host": "vice.com",
-  "leg": "Imagem: vice.com",
-  "src": "img/nonotak.jpg",
-  "url": "https://www.vice.com/wp-content/images/png/google-g.png",
-  "w": 960
- },
  "panmela-castro": {
   "chave": "b0e9e499832a",
   "fonte": "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022",
@@ -458,16 +428,6 @@
   "src": "img/quayola.jpg",
   "url": "https://quayola.com/wp-content/uploads/2019/03/Quayola_Strata-4-1-rotated.jpg",
   "w": 1600
- },
- "rafael-lozano-hemmer": {
-  "chave": "5db99291093c",
-  "fonte": "https://www.lozano-hemmer.com",
-  "h": 510,
-  "host": "lozano-hemmer.com",
-  "leg": "Imagem: lozano-hemmer.com",
-  "src": "img/rafael-lozano-hemmer.jpg",
-  "url": "https://www.lozano-hemmer.com/images/splash/rotate/splash_nothing_is_more_optimistic_than_stjarnsund.jpg",
-  "w": 675
  },
  "random-international": {
   "chave": "72997e67cc29",
@@ -559,16 +519,6 @@
   "url": "https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg",
   "w": 1600
  },
- "sommerer-mignonneau": {
-  "chave": "2ffd9e2ba065",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Curving_Time_Interactive_Touch_Screen_Installation.jpg",
-  "h": 410,
-  "host": "commons.wikimedia.org",
-  "leg": "Imagem: commons.wikimedia.org",
-  "src": "img/sommerer-mignonneau.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Curving_Time_Interactive_Touch_Screen_Installation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "w": 720
- },
  "sougwen-chung": {
   "chave": "28650205a82a",
   "fonte": "https://sougwen.com/work/mimicry-drawing-operations",
@@ -608,35 +558,5 @@
   "src": "img/theo-watson.jpg",
   "url": "https://static.wixstatic.com/media/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg/v1/fill/w_2048,h_1152,al_c/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg",
   "w": 1600
- },
- "trimpin": {
-  "chave": "f97cdf914d2a",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Sound_arch_2020-105.jpg",
-  "h": 844,
-  "host": "commons.wikimedia.org",
-  "leg": "Imagem: commons.wikimedia.org",
-  "src": "img/trimpin.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sound_arch_2020-105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "w": 1496
- },
- "yayoi-kusama": {
-  "chave": "546354e1d1b3",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_Obliteration_Room.jpg",
-  "h": 683,
-  "host": "commons.wikimedia.org",
-  "leg": "Imagem: commons.wikimedia.org",
-  "src": "img/yayoi-kusama.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yayoi_Kusama_Obliteration_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "w": 1024
- },
- "zach-lieberman": {
-  "chave": "aecb2c14afd4",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Zachary_Lieberman.jpg",
-  "h": 300,
-  "host": "commons.wikimedia.org",
-  "leg": "Imagem: commons.wikimedia.org",
-  "src": "img/zach-lieberman.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Zachary_Lieberman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "w": 400
  }
 }
