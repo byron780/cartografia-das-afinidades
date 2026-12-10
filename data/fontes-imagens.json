@@ -3,10 +3,15 @@
   "id": "refik-anadol",
   "candidatos": [
    {
-    "pagina": "https://www.moma.org/calendar/exhibitions/5535"
+    "commons": "Refik Anadol Unsupervised MoMA"
    },
    {
-    "pagina": "https://refikanadol.com/works/unsupervised/"
+    "pagina": "https://refikanadol.com/works/unsupervised/",
+    "maior": true
+   },
+   {
+    "pagina": "https://www.moma.org/calendar/exhibitions/5535",
+    "maior": true
    }
   ]
  },
@@ -14,10 +19,11 @@
   "id": "giselle-beiguelman",
   "candidatos": [
    {
-    "pagina": "https://www.margs.rs.gov.br/naturezas-desviantes/"
+    "pagina": "https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma",
+    "maior": true
    },
    {
-    "pagina": "https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma"
+    "commons": "Giselle Beiguelman Botannica Tirannica"
    }
   ]
  },
@@ -135,10 +141,15 @@
   "id": "nonotak",
   "candidatos": [
    {
-    "pagina": "https://www.nonotak.com/_DAYDREAM"
+    "pagina": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/",
+    "maior": true
    },
    {
-    "pagina": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/"
+    "pagina": "https://www.nonotak.com/",
+    "maior": true
+   },
+   {
+    "commons": "Nonotak Daydream"
    }
   ]
  },
@@ -188,14 +199,8 @@
  },
  {
   "id": "elekktronaut",
-  "candidatos": [
-   {
-    "pagina": "https://elekktronaut.com/"
-   },
-   {
-    "pagina": "https://www.patreon.com/elekktronaut"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Não encontrei imagem confirmada de Nowhere, Now Here; o site traz só o logotipo."
  },
  {
   "id": "lucas-bambozzi",
@@ -255,13 +260,11 @@
   "id": "casey-reas",
   "candidatos": [
    {
-    "pagina": "https://reas.com/compendium_text/"
+    "pagina": "https://reas.com",
+    "maior": true
    },
    {
-    "pagina": "https://reas.com/process_compendium/"
-   },
-   {
-    "pagina": "https://reas.com"
+    "commons": "Casey Reas Process"
    }
   ]
  },
@@ -496,10 +499,11 @@
   "id": "gambiologia",
   "candidatos": [
    {
-    "pagina": "https://www.gambiologia.net/"
+    "pagina": "https://www.gambiologia.net/",
+    "maior": true
    },
    {
-    "pagina": "http://www.gambiologia.net/blog/"
+    "commons": "Gambiologia"
    }
   ]
  },
@@ -507,10 +511,10 @@
   "id": "trimpin",
   "candidatos": [
    {
-    "pagina": "https://en.wikipedia.org/wiki/Trimpin"
+    "commons": "Trimpin instrument installation"
    },
    {
-    "pagina": "https://arts.mit.edu/people/trimpin/"
+    "commons": "Trimpin sound sculpture"
    }
   ]
  },
@@ -609,10 +613,10 @@
   "id": "massimo-banzi",
   "candidatos": [
    {
-    "pagina": "https://en.wikipedia.org/wiki/Arduino"
+    "commons": "Arduino Uno board"
    },
    {
-    "pagina": "https://www.arduino.cc/"
+    "commons": "Arduino Uno R3"
    }
   ]
  },
@@ -825,10 +829,15 @@
   "id": "anaisa-franco",
   "candidatos": [
    {
-    "pagina": "https://www.anaisafranco.com/psychosomatics"
+    "pagina": "https://www.anaisafranco.com/psychosomatics",
+    "maior": true
    },
    {
-    "pagina": "https://www.anaisafranco.com"
+    "pagina": "https://www.anaisafranco.com",
+    "maior": true
+   },
+   {
+    "commons": "Anaisa Franco"
    }
   ]
  },
@@ -898,10 +907,12 @@
   "id": "andry-dedouze",
   "candidatos": [
    {
-    "pagina": "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece"
+    "pagina": "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece",
+    "maior": true
    },
    {
-    "pagina": "https://dedouze.com/"
+    "pagina": "https://dedouze.com/",
+    "maior": true
    }
   ]
  },
@@ -929,14 +940,8 @@
  },
  {
   "id": "tiny-nocky",
-  "candidatos": [
-   {
-    "pagina": "https://tinynocky.gumroad.com/l/sticksandsnow"
-   },
-   {
-    "pagina": "https://www.artstation.com/tinynocky"
-   }
-  ]
+  "candidatos": [],
+  "nota": "A imagem encontrada era de outra obra (Sticks and Snow); Red Feathers não tem fonte confirmada."
  },
  {
   "id": "eder-santos",

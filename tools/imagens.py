@@ -154,6 +154,11 @@ def main():
         cands = [c for c in cands if isinstance(c, dict) and (c.get("pagina") or c.get("imagem"))]
         chave = hashlib.sha1(json.dumps(cands, sort_keys=True).encode()).hexdigest()[:12]
         destino = os.path.join(PASTA, f"{i}.jpg")
+        if not cands:
+            if os.path.exists(destino):
+                os.remove(destino)
+            rel[i] = {"estado": "sem-fonte", "nota": f.get("nota", "")}
+            continue
         credito = (f.get("credito") or "").strip()
         antigo = ok_antigo.get(i)
         if antigo and antigo.get("chave") == chave and os.path.exists(destino):
@@ -194,8 +199,8 @@ def main():
             break
         else:
             rel[i] = {"estado": "erro", "falhas": falhas}
-            if antigo and os.path.exists(destino):
-                ok[i] = antigo
+            if os.path.exists(destino):
+                os.remove(destino)
             print(f"ERRO   {i}  {falhas}", file=sys.stderr)
     ids = {f.get("id") for f in fontes}
     for nome in os.listdir(PASTA):
