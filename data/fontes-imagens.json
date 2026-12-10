@@ -139,8 +139,15 @@
  },
  {
   "id": "nonotak",
-  "candidatos": [],
-  "nota": "Imagem descartada na conferência: logotipo do Google"
+  "candidatos": [
+   {
+    "pagina": "https://trendland.com/light-installation-by-nonotak/"
+   },
+   {
+    "pagina": "https://trendland.com/light-installation-by-nonotak/",
+    "maior": true
+   }
+  ]
  },
  {
   "id": "melt",
@@ -247,8 +254,12 @@
  },
  {
   "id": "casey-reas",
-  "candidatos": [],
-  "nota": "Imagem descartada na conferência: retrato do artista, não a obra"
+  "candidatos": [
+   {
+    "pagina": "https://reas.com/process",
+    "maior": true
+   }
+  ]
  },
  {
   "id": "ben-fry",
@@ -263,8 +274,16 @@
  },
  {
   "id": "zach-lieberman",
-  "candidatos": [],
-  "nota": "Imagem descartada na conferência: retrato do artista, não a obra"
+  "candidatos": [
+   {
+    "pagina": "https://artthescience.com/magazine/?p=8490",
+    "maior": true
+   },
+   {
+    "pagina": "https://accounts.blackdove.com/exhibition/zach-lieberman",
+    "maior": true
+   }
+  ]
  },
  {
   "id": "golan-levin",
@@ -343,8 +362,14 @@
  },
  {
   "id": "yayoi-kusama",
-  "candidatos": [],
-  "nota": "Imagem descartada na conferência: Obliteration Room, não Infinity Mirrored Room"
+  "candidatos": [
+   {
+    "commons": "\"Infinity Mirrored Room\" Kusama"
+   },
+   {
+    "commons": "\"Infinity Mirror Room\" Kusama"
+   }
+  ]
  },
  {
   "id": "jie-qi",
@@ -424,11 +449,11 @@
   "id": "peter-vogel",
   "candidatos": [
    {
-    "pagina": "https://www.petervogel-heritage.de/en/start-en/",
-    "maior": true
+    "pagina": "https://zkm.de/en/node/8419"
    },
    {
-    "commons": "Peter Vogel Klangobjekt"
+    "pagina": "https://zkm.de/en/node/8419",
+    "maior": true
    }
   ]
  },
@@ -479,8 +504,15 @@
  },
  {
   "id": "trimpin",
-  "candidatos": [],
-  "nota": "Imagem descartada na conferência: estrutura sem confirmação de autoria"
+  "candidatos": [
+   {
+    "pagina": "https://museum.wsu.edu/exhibit/2018-gallery-01-pavilion-ambiente432-an-interactive-sound-sculpture/"
+   },
+   {
+    "pagina": "https://museum.wsu.edu/?p=12669",
+    "maior": true
+   }
+  ]
  },
  {
   "id": "alvin-lucier",
@@ -522,15 +554,10 @@
   "id": "david-byrne",
   "candidatos": [
    {
-    "pagina": "https://en.wikipedia.org/wiki/Playing_the_Building",
-    "maior": true
+    "commons": "\"Playing the Building\" Byrne"
    },
    {
-    "pagina": "https://davidbyrne.com/explore/playing-the-building",
-    "maior": true
-   },
-   {
-    "commons": "Playing the Building Byrne"
+    "commons": "\"Playing the Building\""
    }
   ]
  },
@@ -580,8 +607,14 @@
  },
  {
   "id": "rafael-lozano-hemmer",
-  "candidatos": [],
-  "nota": "Imagem descartada na conferência: outra obra (cadeados), não Pulse Room"
+  "candidatos": [
+   {
+    "commons": "\"Pulse Room\" Lozano-Hemmer"
+   },
+   {
+    "commons": "\"Pulse Room\""
+   }
+  ]
  },
  {
   "id": "camille-utterback",
@@ -639,8 +672,15 @@
  },
  {
   "id": "sommerer-mignonneau",
-  "candidatos": [],
-  "nota": "Imagem descartada na conferência: não é Interactive Plant Growing"
+  "candidatos": [
+   {
+    "pagina": "https://zkm.de/en/node/6476"
+   },
+   {
+    "pagina": "https://zkm.de/en/node/6476",
+    "maior": true
+   }
+  ]
  },
  {
   "id": "laetitia-sonami",
@@ -748,10 +788,11 @@
   "id": "ryota-kuwakubo",
   "candidatos": [
    {
-    "pagina": "https://www.ryotakuwakubo.com/tenthsentiment"
+    "pagina": "https://j-mediaarts.jp/en/art/single/the-tenth-sentiment/"
    },
    {
-    "pagina": "https://www.ryotakuwakubo.com/"
+    "pagina": "https://mymodernmet.com/moving-shadow-art",
+    "maior": true
    }
   ]
  },
@@ -770,15 +811,12 @@
   "id": "anaisa-franco",
   "candidatos": [
    {
-    "pagina": "https://www.anaisafranco.com/psychosomatics",
+    "pagina": "https://highlike.org/?p=87445",
     "maior": true
    },
    {
-    "pagina": "https://www.anaisafranco.com",
+    "pagina": "https://moveon.werkleitz.de/en/on-shame/",
     "maior": true
-   },
-   {
-    "commons": "Anaisa Franco"
    }
   ]
  },
@@ -907,11 +945,7 @@
   "id": "jennifer-steinkamp",
   "candidatos": [
    {
-    "imagem": "https://static.mfah.com/images/steinkamp---mike-kelley.17831451038043520320.jpg",
-    "pagina": "https://mfah.org/exhibitions/jennifer-steinkamp"
-   },
-   {
-    "pagina": "https://mfah.org/exhibitions/jennifer-steinkamp"
+    "pagina": "https://www.npr.org/2020/08/06/895567657/it-lowers-your-blood-pressure-spend-a-few-moments-with-these-hypnotic-trees"
    }
   ]
  },
@@ -960,10 +994,14 @@
   "id": "cantoni-kutschat",
   "candidatos": [
    {
-    "pagina": "https://www.op-era.com/"
+    "pagina": "https://zkm.de/en/node/7868"
    },
    {
-    "pagina": "http://www.op-era.com/sonic.html"
+    "pagina": "https://zkm.de/en/node/7868",
+    "maior": true
+   },
+   {
+    "pagina": "https://beallcenter.uci.edu/exhibitions/opera-daniela-kutschat-and-rejane-cantoni"
    }
   ]
  },
