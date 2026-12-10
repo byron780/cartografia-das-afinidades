@@ -181,7 +181,7 @@ figcaption i{color:var(--ink);font-style:italic}
 .adm{border-top:2px solid var(--ink);margin-top:32px;padding-top:8px}.adm-h{font-size:24px!important;margin:8px 0 4px!important}
 .adm-it{border-top:1px solid var(--hair);padding:10px 0}.adm-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
 .btn.sm{min-height:36px;padding:0 12px;font-size:14px}#novo .adm select{min-height:36px;padding:4px 8px;font-size:14px;width:auto}
-#qrC{width:200px;height:200px;image-rendering:pixelated;border:1px solid var(--hair);border-radius:8px;display:block;margin:10px 0;background:#fff}.qr-url{font-size:13px;word-break:break-all;color:var(--mute)}
+.cred li{margin:4px 0}.cred span{color:var(--mute);font-size:14px;margin-left:6px}#nvConv{margin:4px 0 18px}#nvConv summary{cursor:pointer;font-weight:600}a.btn{text-decoration:none;display:inline-flex;align-items:center}#qrC{width:200px;height:200px;image-rendering:pixelated;border:1px solid var(--hair);border-radius:8px;display:block;margin:10px 0;background:#fff}.qr-url{font-size:13px;word-break:break-all;color:var(--mute)}
 .nv-gate{font-size:15px;padding:12px 14px;border:1px dashed var(--mute);border-radius:10px}.nv-dur{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}.nv-dur select{min-height:44px;width:auto!important}
 #novo input[type=number]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--hair);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
 .redes{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:15px}
@@ -237,6 +237,12 @@ figcaption i{color:var(--ink);font-style:italic}
  <button class="x" data-close="novo" aria-label="Fechar">&times;</button>
  <h2 id="nvTitle">Encaixe de artistas</h2>
  <p class="hint" id="nvIntro">Preencha só o que for verificável. A rede lê técnicas, questões e texto, encontra a ilha onde o artista se encaixa e propõe afinidades a partir dos padrões das conexões existentes.</p>
+ <div id="nvStatic" hidden><div class="actions"><a class="btn pri" id="nvGo" target="_blank" rel="noopener">Fazer minha inscrição</a></div><p class="nv-note">A inscrição abre numa nova aba e pede login numa conta Claude.</p></div>
+ <details id="nvConv" class="conv"><summary>Convide outros artistas: link e QR code</summary>
+  <p class="hint">Compartilhe o link por mensagem, e-mail ou redes sociais; ele abre direto o formulário de inscrição. O QR code serve para cartazes, catálogos e eventos.</p>
+  <canvas id="qrC" width="264" height="264" role="img" aria-label="QR code do link de inscrição"></canvas><p class="qr-url" id="qrUrl"></p>
+  <div class="actions"><button class="btn" id="qrShare" type="button" hidden>Compartilhar</button><button class="btn" id="qrCopy" type="button">Copiar link</button><button class="btn" id="qrSave" type="button">Baixar QR code</button></div><p class="nv-note" id="qrMsg" aria-live="polite"></p>
+ </details>
  <p class="nv-gate" id="nvGate" hidden></p>
  <div id="nvMine" hidden><p class="nv-note" id="nvMineT"></p><div class="actions"><button class="btn" id="nvWithdraw" type="button">Retirar minha inscrição</button></div></div>
  <form id="nvForm" novalidate>
@@ -276,10 +282,6 @@ figcaption i{color:var(--ink);font-style:italic}
   <h2 class="adm-h">Área do administrador</h2>
   <p class="nv-note" id="admMsg" aria-live="polite"></p>
   <details open><summary>Inscrições na rede (<span id="admInscN">0</span>)</summary><ul id="admInsc" class="plain"></ul></details>
-  <details><summary>Convite para artistas: link e QR code</summary>
-   <p class="hint">Mande o link por mensagem ou e-mail; ele abre direto o formulário de inscrição. Use o QR code em cartazes, catálogos e eventos.</p>
-   <canvas id="qrC" width="264" height="264" role="img" aria-label="QR code do link de inscrição"></canvas><p class="qr-url" id="qrUrl"></p>
-   <div class="actions"><button class="btn" id="qrCopy" type="button">Copiar link</button><button class="btn" id="qrSave" type="button">Baixar QR code</button></div><p class="nv-note" id="qrMsg" aria-live="polite"></p></details>
   <details><summary>Regras de inscrição</summary>
    <div class="fs"><label class="f w">Dias que uma inscrição fica na rede antes da aprovação<input type="number" id="cfDias" min="1" max="365"></label>
    <label class="f">Limite de inscrições<input type="number" id="cfLimN" min="0" max="999"></label><label class="f">A cada quantos dias<input type="number" id="cfLimD" min="1" max="365"></label></div>
@@ -297,6 +299,12 @@ figcaption i{color:var(--ink);font-style:italic}
  <button class="x" data-close="about" aria-label="Fechar">&times;</button>
  <h2>Sobre</h2>
  <p>Uma cartografia viva de artistas cujas práticas atravessam arte, tecnologia e experimentação. Os cinco módulos organizam os campos de conhecimento; os artistas são os núcleos; as conexões revelam aproximações entre poéticas, inclusive entre módulos distintos.</p>
+ <h3>Créditos</h3>
+ <ul class="plain cred">
+  <li><a href="https://www.instagram.com/mysg0o/" target="_blank" rel="noopener">Lua Mysgo</a> <span>@mysg0o</span></li>
+  <li><a href="mailto:costastela@hotmail.com" target="_blank" rel="noopener">Stela Costa</a> <span>costastela@hotmail.com</span></li>
+  <li><a href="https://www.instagram.com/wandersonks/" target="_blank" rel="noopener">Wanderson dos Santos</a> <span>@wandersonks</span></li>
+ </ul>
  <h3>Como navegar</h3>
  <ul>
   <li>Toque em um nome para abrir o perfil e ver suas afinidades.</li>
@@ -685,7 +693,7 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),local:{artistas:[],co
    this.note('Sem conexão com o banco da cartografia: as inclusões ficam só neste navegador. Para se inscrever, entre na sua conta Claude.');return}
   this.db=db;this.mode='db';const u=ADM.user=await use('user');
   if(u){try{ADM.on=!!(await u.canEdit())}catch(e){}try{ADM.uid=await u.id()}catch(e){}try{ADM.canWrite=await u.can('data.write')}catch(e){}}
-  if(ADM.on){ADM.assets=await use('assets');ADM.dl=await use('downloads')}
+  if(ADM.on)ADM.assets=await use('assets');ADM.dl=await use('downloads');
   NV.role();
   const fail=()=>this.note('Não foi possível ler os artistas incluídos. Tente recarregar a página.'),to=setTimeout(()=>{const r=this.raw;if(!r.art||!r.afi||!r.ins)fail()},10000);
   const go=()=>{const r=this.raw;if(r.art&&r.afi&&r.ins){clearTimeout(to);this.sync()}};
@@ -778,7 +786,10 @@ $('#nvAdd').onclick=()=>NV.add();$('#nvLimpar').onclick=()=>NV.reset();
 $('#nvWithdraw').onclick=async()=>{const b=$('#nvWithdraw');if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar: retirar inscrição';return}b.disabled=true;try{await STORE.recusar(ADM.uid)}catch(e){$('#nvMineT').textContent='Não foi possível retirar a inscrição.'}b.disabled=false;b.dataset.armed='';b.textContent='Retirar minha inscrição'};
 $('#nvCopy').onclick=async()=>{const xs=DATA.artistas.filter(a=>a.novo&&!a.prov),ids=new Set(xs.map(a=>a.id)),t=JSON.stringify({artistas:xs,conexoes:DATA.conexoes.filter(c=>ids.has(c.a)||ids.has(c.b))},null,1);try{await navigator.clipboard.writeText(t);$('#nvCopyMsg').textContent='Dados copiados.'}catch(e){$('#nvCopyMsg').textContent='O navegador não permitiu copiar.'}};
 $('#qrCopy').onclick=async()=>{try{await navigator.clipboard.writeText(INSC_URL);$('#qrMsg').textContent='Link copiado.'}catch(e){$('#qrMsg').textContent='O navegador não permitiu copiar; selecione o link acima.'}};
-$('#qrSave').onclick=()=>{if(!ADM.dl){$('#qrMsg').textContent='Este visualizador não permite baixar arquivos.';return}$('#qrC').toBlob(async b=>{try{await ADM.dl.save({filename:'cartografia-inscricao-qr.png',data:b});$('#qrMsg').textContent='QR code salvo.'}catch(e){$('#qrMsg').textContent='O download não foi concluído.'}},'image/png')};
+$('#qrSave').onclick=()=>{const c=$('#qrC');if(ADM.dl){c.toBlob(async b=>{try{await ADM.dl.save({filename:'cartografia-inscricao-qr.png',data:b});$('#qrMsg').textContent='QR code salvo.'}catch(e){$('#qrMsg').textContent='O download não foi concluído.'}},'image/png');return}if(STATIC){const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='cartografia-inscricao-qr.png';document.body.appendChild(a);a.click();a.remove();$('#qrMsg').textContent='QR code baixado.';return}$('#qrMsg').textContent='Para salvar, toque e segure o QR code, ou faça uma captura de tela.'};
+if(navigator.share){const b=$('#qrShare');b.hidden=false;b.onclick=async()=>{try{await navigator.share({title:'Cartografia de Afinidades',text:'Inscreva-se na Cartografia de Afinidades, uma rede de artistas de arte e tecnologia.',url:INSC_URL})}catch(e){if(e&&e.name!=='AbortError')$('#qrMsg').textContent='Não foi possível abrir o compartilhamento; use Copiar link.'}}}
+$('#nvConv').addEventListener('toggle',()=>{if($('#nvConv').open)NV.qr()});
+if(STATIC){$('#nvForm').hidden=true;$('#nvStatic').hidden=false;$('#nvGo').href=INSC_URL;$('#nvTitle').textContent='Faça parte da rede';$('#nvIntro').textContent='Artistas de arte e tecnologia podem se inscrever na cartografia. A inscrição aparece na rede por um prazo e fica de forma permanente com aprovação da curadoria.'}
 $('#cfSave').onclick=async()=>{const c={dias:Math.max(1,Math.min(365,+$('#cfDias').value||30)),limN:Math.max(0,Math.min(999,+$('#cfLimN').value||0)),limDias:Math.max(1,Math.min(365,+$('#cfLimD').value||7)),aberto:$('#cfAberto').checked};
  try{await STORE.db.doc('config/geral').set(c);ADM.cfg=c;$('#cfMsg').textContent='Regras salvas.'}catch(e){$('#cfMsg').textContent='Não foi possível salvar as regras.'}};
 $('#admArea').addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;const run=async f=>{b.disabled=true;try{await f()}catch(e){$('#admMsg').textContent='A ação não foi concluída. Tente de novo.'}b.disabled=false};
@@ -790,7 +801,7 @@ $('#admArea').addEventListener('change',async ev=>{const s=ev.target.closest('[d
 $('#admImgs').onchange=async ev=>{const fs=[...ev.target.files];if(!fs.length||!ADM.assets)return;const key=s=>EMERGE.norm(s).replace(/[^a-z0-9]+/g,'');const map=new Map();for(const n of N){map.set(key(n.id),n);map.set(key(n.a.nome),n)}
  let ok=0;const miss=[];$('#admImgMsg').textContent='Enviando…';for(const f of fs){const n=map.get(key(f.name.replace(/\.[^.]+$/,'')));if(!n||!/^image\//.test(f.type)){miss.push(f.name);continue}try{await STORE.setImg(n.id,f);ok++}catch(e){miss.push(f.name)}}
  $('#admImgMsg').textContent=`${ok} imagem(ns) aplicada(s).`+(miss.length?` Sem correspondência: ${miss.join(', ')}.`:'');ev.target.value=''};
-$('#bAdd').onclick=()=>{if(STATIC){window.open(INSC_URL,'_blank','noopener');return}['index','about','ajustes'].forEach(i=>$('#'+i).classList.remove('on'));const d=$('#novo');d.classList.toggle('on');syncAdd();if(d.classList.contains('on')){NV.qr();setTimeout(()=>{const f=$('#nvNome');if(f&&!$('#nvForm').hidden)f.focus()},320)}};
+$('#bAdd').onclick=()=>{['index','about','ajustes'].forEach(i=>$('#'+i).classList.remove('on'));const d=$('#novo');d.classList.toggle('on');syncAdd();if(d.classList.contains('on')){NV.qr();setTimeout(()=>{const f=$('#nvNome');if(f&&!$('#nvForm').hidden)f.focus()},320)}};
 $('#prof').addEventListener('click',async ev=>{const b=ev.target.closest('[data-rm]');if(b){if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar remoção';return}
   b.disabled=true;const id=b.dataset.rm;try{await STORE.remove(id)}catch(e){b.disabled=false;b.textContent='Não foi possível remover';return}ungraft(id);closePanel();return}
  const di=ev.target.closest('[data-delimg]');if(di){di.disabled=true;try{await STORE.delImg(di.dataset.delimg)}catch(e){di.disabled=false}}});
