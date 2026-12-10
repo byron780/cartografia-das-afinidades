@@ -139,19 +139,8 @@
  },
  {
   "id": "nonotak",
-  "candidatos": [
-   {
-    "pagina": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/",
-    "maior": true
-   },
-   {
-    "pagina": "https://www.nonotak.com/",
-    "maior": true
-   },
-   {
-    "commons": "Nonotak Daydream"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Imagem descartada na conferência: logotipo do Google"
  },
  {
   "id": "melt",
@@ -258,15 +247,8 @@
  },
  {
   "id": "casey-reas",
-  "candidatos": [
-   {
-    "pagina": "https://reas.com",
-    "maior": true
-   },
-   {
-    "commons": "Casey Reas Process"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Imagem descartada na conferência: retrato do artista, não a obra"
  },
  {
   "id": "ben-fry",
@@ -281,14 +263,8 @@
  },
  {
   "id": "zach-lieberman",
-  "candidatos": [
-   {
-    "commons": "Zach Lieberman openFrameworks sketch"
-   },
-   {
-    "commons": "Zach Lieberman"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Imagem descartada na conferência: retrato do artista, não a obra"
  },
  {
   "id": "golan-levin",
@@ -367,14 +343,8 @@
  },
  {
   "id": "yayoi-kusama",
-  "candidatos": [
-   {
-    "commons": "Kusama Infinity Mirrored Room"
-   },
-   {
-    "commons": "Yayoi Kusama infinity room"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Imagem descartada na conferência: Obliteration Room, não Infinity Mirrored Room"
  },
  {
   "id": "jie-qi",
@@ -509,14 +479,8 @@
  },
  {
   "id": "trimpin",
-  "candidatos": [
-   {
-    "commons": "Trimpin instrument installation"
-   },
-   {
-    "commons": "Trimpin sound sculpture"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Imagem descartada na conferência: estrutura sem confirmação de autoria"
  },
  {
   "id": "alvin-lucier",
@@ -551,14 +515,8 @@
  },
  {
   "id": "cildo-meireles",
-  "candidatos": [
-   {
-    "commons": "Cildo Meireles Volátil"
-   },
-   {
-    "commons": "Cildo Meireles Inhotim"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Imagem descartada na conferência: outra obra do Inhotim, não Volátil"
  },
  {
   "id": "david-byrne",
@@ -622,19 +580,8 @@
  },
  {
   "id": "rafael-lozano-hemmer",
-  "candidatos": [
-   {
-    "pagina": "https://www.lozano-hemmer.com/pulse_room.php",
-    "maior": true
-   },
-   {
-    "pagina": "https://www.lozano-hemmer.com",
-    "maior": true
-   },
-   {
-    "commons": "Pulse Room Lozano-Hemmer"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Imagem descartada na conferência: outra obra (cadeados), não Pulse Room"
  },
  {
   "id": "camille-utterback",
@@ -692,14 +639,8 @@
  },
  {
   "id": "sommerer-mignonneau",
-  "candidatos": [
-   {
-    "commons": "Sommerer Mignonneau Interactive Plant Growing"
-   },
-   {
-    "commons": "Christa Sommerer Laurent Mignonneau"
-   }
-  ]
+  "candidatos": [],
+  "nota": "Imagem descartada na conferência: não é Interactive Plant Growing"
  },
  {
   "id": "laetitia-sonami",
