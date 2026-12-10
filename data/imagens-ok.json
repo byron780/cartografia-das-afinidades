@@ -50,7 +50,7 @@
   "w": 1280
  },
  "camille-utterback": {
-  "chave": "1040bcb32fab",
+  "chave": "4764dee8c853",
   "fonte": "https://camilleutterback.com/projects/text-rain/",
   "h": 720,
   "host": "camilleutterback.com",
@@ -70,13 +70,23 @@
   "w": 341
  },
  "carsten-nicolai": {
-  "chave": "6b468ba7c23e",
+  "chave": "3fce8e7ff901",
   "fonte": "https://www.carstennicolai.de/?c=works&w=unidisplay",
   "h": 709,
   "host": "carstennicolai.de",
   "leg": "Imagem: carstennicolai.de",
   "src": "img/carsten-nicolai.jpg",
   "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg",
+  "w": 1280
+ },
+ "casey-reas": {
+  "chave": "2109c2410ae6",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Casey_Reas.jpg",
+  "h": 853,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/casey-reas.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Casey_Reas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "w": 1280
  },
  "chris-burden": {
@@ -89,8 +99,28 @@
   "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Urban_Light_assemblage_sculpture_by_Chris_Burden.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "w": 273
  },
+ "cildo-meireles": {
+  "chave": "6387a54ed7ee",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Inhotim_Cildo_Meireles_o1.jpg",
+  "h": 900,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/cildo-meireles.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Inhotim_Cildo_Meireles_o1.jpg/1920px-Inhotim_Cildo_Meireles_o1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600
+ },
+ "dan-flavin": {
+  "chave": "009f44632b3b",
+  "fonte": "https://commons.wikimedia.org/wiki/File:%22monument%22_for_V._Tatlin,_CR_142.jpg",
+  "h": 1600,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/dan-flavin.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/%22monument%22_for_V._Tatlin%2C_CR_142.jpg/1920px-%22monument%22_for_V._Tatlin%2C_CR_142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1200
+ },
  "daniel-rozin": {
-  "chave": "5f16b594e1fd",
+  "chave": "321ba9cc460f",
   "fonte": "http://www.smoothware.com/danny/woodenmirror.html",
   "h": 813,
   "host": "smoothware.com",
@@ -100,7 +130,7 @@
   "w": 1000
  },
  "david-rokeby": {
-  "chave": "83cda9c91a75",
+  "chave": "e42bcdfb03fc",
   "fonte": "http://www.davidrokeby.com/vns.html",
   "h": 527,
   "host": "davidrokeby.com",
@@ -119,6 +149,16 @@
   "url": "https://d37zoqglehb9o7.cloudfront.net/uploads/2022/10/FILM_ARTEFACT_PLACE.0180-2-1200x627.jpeg",
   "w": 1200
  },
+ "gambiologia": {
+  "chave": "ef3c981f2c94",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Capacete_gambiologia.jpg",
+  "h": 960,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/gambiologia.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Capacete_gambiologia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 837
+ },
  "gilbertto-prado": {
   "chave": "29e0cfe30691",
   "fonte": "https://www.gilberttoprado.net/desertesejo.html",
@@ -130,7 +170,7 @@
   "w": 615
  },
  "giselle-beiguelman": {
-  "chave": "9f0803561a83",
+  "chave": "848078ba8f52",
   "fonte": "https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma",
   "h": 996,
   "host": "fontsinuse.com",
@@ -140,7 +180,7 @@
   "w": 1400
  },
  "golan-levin": {
-  "chave": "ce30c2901414",
+  "chave": "e98b8edc4190",
   "fonte": "https://www.flong.com/archive/projects/messa/index.html",
   "h": 318,
   "host": "flong.com",
@@ -209,6 +249,16 @@
   "url": "https://www.jeffreyshawcompendium.com/wp-content/uploads/2015/03/js44w1989LegibCit1_k000_r_cdn.jpg",
   "w": 1280
  },
+ "jenny-holzer": {
+  "chave": "2821d1d9ab6a",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Jenny_Holzer_Truisms.jpg",
+  "h": 914,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/jenny-holzer.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Jenny_Holzer_Truisms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 804
+ },
  "jesso-alves": {
   "chave": "722d43ea1357",
   "fonte": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/04/7404424-exposicao-sobre-infancia-e-memoria-ocupa-galeria-risofloras-em-ceilandia.html",
@@ -220,7 +270,7 @@
   "w": 675
  },
  "jie-qi": {
-  "chave": "d9211c50d083",
+  "chave": "fe8fad4d29c1",
   "fonte": "https://technolojie.com/circuit-sketchbook/",
   "h": 768,
   "host": "technolojie.com",
@@ -240,7 +290,7 @@
   "w": 1024
  },
  "kobakant": {
-  "chave": "481d5d2feccb",
+  "chave": "33d6b2b6ddd6",
   "fonte": "https://www.kobakant.at/?p=222",
   "h": 633,
   "host": "kobakant.at",
@@ -268,6 +318,16 @@
   "src": "img/lauren-mccarthy.jpg",
   "url": "https://freight.cargo.site/w/1200/i/3834e708eefe30e8707e2fbfca24eff5bbf63d7f006f3c645c1cf44f0017ab5d/LAUREN2.jpg",
   "w": 1200
+ },
+ "leah-buechley": {
+  "chave": "65200c3ad08b",
+  "fonte": "https://commons.wikimedia.org/wiki/File:LilyPad_Arduino_Main_Board.JPG",
+  "h": 1201,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/leah-buechley.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/LilyPad_Arduino_Main_Board.JPG/1920px-LilyPad_Arduino_Main_Board.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600
  },
  "leo-villareal": {
   "chave": "0405854450f0",
@@ -319,6 +379,16 @@
   "url": "https://marshmallowlaserfeast.com/app/uploads/2023/11/Copy-of-OceanOfAir_Saatchi_-12-of-34_sml.jpg",
   "w": 1600
  },
+ "massimo-banzi": {
+  "chave": "715cb16a0a66",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg",
+  "h": 600,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/massimo-banzi.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 600
+ },
  "mayara-ferrao": {
   "chave": "5c3472b13f26",
   "fonte": "https://revistazum.com.br/en/?p=54890",
@@ -360,7 +430,7 @@
   "w": 960
  },
  "nonotak": {
-  "chave": "6212d80e23c3",
+  "chave": "858eafd54f72",
   "fonte": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/",
   "h": 960,
   "host": "vice.com",
@@ -390,13 +460,13 @@
   "w": 1600
  },
  "rafael-lozano-hemmer": {
-  "chave": "9a5c4b62ec30",
+  "chave": "5db99291093c",
   "fonte": "https://www.lozano-hemmer.com",
   "h": 510,
   "host": "lozano-hemmer.com",
   "leg": "Imagem: lozano-hemmer.com",
   "src": "img/rafael-lozano-hemmer.jpg",
-  "url": "https://www.lozano-hemmer.com/images/splash/rotate/splash_zoom_pavilion.jpg",
+  "url": "https://www.lozano-hemmer.com/images/splash/rotate/splash_nothing_is_more_optimistic_than_stjarnsund.jpg",
   "w": 675
  },
  "random-international": {
@@ -410,7 +480,7 @@
   "w": 1280
  },
  "refik-anadol": {
-  "chave": "d80949695991",
+  "chave": "935605f900ee",
   "fonte": "https://refikanadol.com/works/unsupervised/",
   "h": 900,
   "host": "refikanadol.com",
@@ -440,7 +510,7 @@
   "w": 918
  },
  "ryoji-ikeda": {
-  "chave": "946c91069a29",
+  "chave": "98b723a4df6c",
   "fonte": "https://www.ryojiikeda.com/project/testpattern/",
   "h": 609,
   "host": "ryojiikeda.com",
@@ -450,7 +520,7 @@
   "w": 800
  },
  "sasa-spacal": {
-  "chave": "67d3fc7608a1",
+  "chave": "f0cbe27be767",
   "fonte": "https://www.agapea.si/en/projects/myconnect",
   "h": 1067,
   "host": "agapea.si",
@@ -488,6 +558,16 @@
   "src": "img/sofia-crespo.jpg",
   "url": "https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg",
   "w": 1600
+ },
+ "sommerer-mignonneau": {
+  "chave": "2ffd9e2ba065",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Curving_Time_Interactive_Touch_Screen_Installation.jpg",
+  "h": 410,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/sommerer-mignonneau.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Curving_Time_Interactive_Touch_Screen_Installation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 720
  },
  "sougwen-chung": {
   "chave": "28650205a82a",
@@ -528,5 +608,35 @@
   "src": "img/theo-watson.jpg",
   "url": "https://static.wixstatic.com/media/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg/v1/fill/w_2048,h_1152,al_c/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg",
   "w": 1600
+ },
+ "trimpin": {
+  "chave": "f97cdf914d2a",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Sound_arch_2020-105.jpg",
+  "h": 844,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/trimpin.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sound_arch_2020-105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1496
+ },
+ "yayoi-kusama": {
+  "chave": "546354e1d1b3",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_Obliteration_Room.jpg",
+  "h": 683,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/yayoi-kusama.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yayoi_Kusama_Obliteration_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1024
+ },
+ "zach-lieberman": {
+  "chave": "aecb2c14afd4",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Zachary_Lieberman.jpg",
+  "h": 300,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/zach-lieberman.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Zachary_Lieberman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 400
  }
 }

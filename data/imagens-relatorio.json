@@ -16,7 +16,8 @@
   "estado": "erro",
   "falhas": [
    "https://www.anaisafranco.com/psychosomatics: HTTPError: 404 Client Error: Not Found for url: https://www.anaisafranco.com/psychosomatics",
-   "https://www.anaisafranco.com: ValueError: nenhuma imagem grande o bastante na página"
+   "https://www.anaisafranco.com: ValueError: nenhuma imagem grande o bastante na página",
+   "Anaisa Franco: ValueError: nada encontrado no Wikimedia Commons"
   ]
  },
  "andre-wee": {
@@ -27,7 +28,8 @@
   "estado": "erro",
   "falhas": [
    "https://en.wikipedia.org/wiki/Physarum_machine: HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Physarum_machine",
-   "https://en.wikipedia.org/wiki/Andrew_Adamatzky: ValueError: nenhuma imagem grande o bastante na página"
+   "https://en.wikipedia.org/wiki/Andrew_Adamatzky: ValueError: nenhuma imagem grande o bastante na página",
+   "Adamatzky Physarum: ValueError: nada encontrado no Wikimedia Commons"
   ]
  },
  "andry-dedouze": {
@@ -54,7 +56,10 @@
   "url": "https://processing.org/img/banner.png"
  },
  "camille-utterback": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://camilleutterback.com/projects/text-rain/",
+  "tamanho": "960x720",
   "url": "https://camilleutterback.com/wp2022/wp-content/gallery/text-rain/textrain2.jpg"
  },
  "cantoni-crescenti": {
@@ -69,40 +74,63 @@
   ]
  },
  "carsten-nicolai": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.carstennicolai.de/?c=works&w=unidisplay",
+  "tamanho": "1280x709",
   "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg"
  },
  "casey-reas": {
-  "estado": "erro",
-  "falhas": [
+  "estado": "ok",
+  "falhas_antes": [
    "https://reas.com: ValueError: nenhuma imagem grande o bastante na página"
-  ]
+  ],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Casey_Reas.jpg",
+  "tamanho": "1280x853",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Casey_Reas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "chris-burden": {
   "estado": "mantida",
   "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Urban_Light_assemblage_sculpture_by_Chris_Burden.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
  },
  "cildo-meireles": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [
+   "Cildo Meireles Volátil: ValueError: nada encontrado no Wikimedia Commons"
+  ],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Inhotim_Cildo_Meireles_o1.jpg",
+  "tamanho": "1600x900",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Inhotim_Cildo_Meireles_o1.jpg/1920px-Inhotim_Cildo_Meireles_o1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "dan-flavin": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://commons.wikimedia.org/wiki/File:%22monument%22_for_V._Tatlin,_CR_142.jpg",
+  "tamanho": "1200x1600",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/%22monument%22_for_V._Tatlin%2C_CR_142.jpg/1920px-%22monument%22_for_V._Tatlin%2C_CR_142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "daniel-rozin": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [
+   "https://bitforms.art/archives/rozin/wooden-mirror: HTTPError: 404 Client Error: Not Found for url: https://www.bitforms.art/archives/rozin/wooden-mirror"
+  ],
+  "pagina": "http://www.smoothware.com/danny/woodenmirror.html",
+  "tamanho": "1000x813",
   "url": "http://www.smoothware.com/danny/woodenmirrormuseum.jpg"
  },
  "david-byrne": {
   "estado": "erro",
   "falhas": [
    "https://en.wikipedia.org/wiki/Playing_the_Building: ValueError: nenhuma imagem grande o bastante na página",
-   "https://davidbyrne.com/explore/playing-the-building: HTTPError: 404 Client Error: Not Found for url: https://davidbyrne.com/explore/playing-the-building"
+   "https://davidbyrne.com/explore/playing-the-building: HTTPError: 404 Client Error: Not Found for url: https://davidbyrne.com/explore/playing-the-building",
+   "Playing the Building Byrne: ValueError: nada encontrado no Wikimedia Commons"
   ]
  },
  "david-rokeby": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "http://www.davidrokeby.com/vns.html",
+  "tamanho": "800x527",
   "url": "http://www.davidrokeby.com/VNS_Potsdam_web.jpg"
  },
  "diana-domingues": {
@@ -134,10 +162,13 @@
   "url": "https://d37zoqglehb9o7.cloudfront.net/uploads/2022/10/FILM_ARTEFACT_PLACE.0180-2-1200x627.jpeg"
  },
  "gambiologia": {
-  "estado": "erro",
-  "falhas": [
+  "estado": "ok",
+  "falhas_antes": [
    "https://www.gambiologia.net/: ValueError: nenhuma imagem grande o bastante na página"
-  ]
+  ],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Capacete_gambiologia.jpg",
+  "tamanho": "837x960",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Capacete_gambiologia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "gilbertto-prado": {
   "estado": "mantida",
@@ -151,13 +182,16 @@
   "url": "https://assets.fontsinuse.com/static/use-media-items/294/293213/upto-700xauto/6a1f4a1a/@2x/naturezas-site-1.jpeg"
  },
  "golan-levin": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.flong.com/archive/projects/messa/index.html",
+  "tamanho": "665x318",
   "url": "https://www.flong.com/archive/storage/images/projects/messa.jpg"
  },
  "guilherme-bretas": {
   "estado": "erro",
   "falhas": [
-   "https://cdn.re-publica.com/en/node/5844: ConnectTimeout: HTTPSConnectionPool(host='cdn.re-publica.com', port=443): Max retries exceeded with url: /en/node/5844 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.re-publica.com', port=443) at 0x70133c0bd2e0>, 'Connection to cdn.re-publica.com t"
+   "https://cdn.re-publica.com/en/node/5844: ConnectTimeout: HTTPSConnectionPool(host='cdn.re-publica.com', port=443): Max retries exceeded with url: /en/node/5844 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.re-publica.com', port=443) at 0x7a8bd7980560>, 'Connection to cdn.re-publica.com t"
   ]
  },
  "guto-nobrega": {
@@ -192,22 +226,28 @@
   ]
  },
  "jenny-holzer": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Jenny_Holzer_Truisms.jpg",
+  "tamanho": "804x914",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Jenny_Holzer_Truisms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "jesso-alves": {
   "estado": "mantida",
   "url": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/04/23/675x450/1_07-jpg-66415282.jpeg?20260423152226?20260423152226"
  },
  "jie-qi": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://technolojie.com/circuit-sketchbook/",
+  "tamanho": "1024x768",
   "url": "http://farm4.staticflickr.com/3722/10284880713_bb70edc1da_o.jpg"
  },
  "katia-maciel": {
   "estado": "erro",
   "falhas": [
    "https://www.katiamaciel.net/: HTTPError: 403 Client Error: Forbidden for url: https://www.katiamaciel.net/",
-   "https://katiamaciel.com.br/: ConnectTimeout: HTTPSConnectionPool(host='katiamaciel.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='katiamaciel.com.br', port=443) at 0x70133c551820>, 'Connection to katiamaciel.com.br timed out. (connect timeo"
+   "https://katiamaciel.com.br/: ConnectTimeout: HTTPSConnectionPool(host='katiamaciel.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='katiamaciel.com.br', port=443) at 0x7a8bd6dd5100>, 'Connection to katiamaciel.com.br timed out. (connect timeo"
   ]
  },
  "kika-nicolela": {
@@ -215,7 +255,10 @@
   "url": "https://transcultures.be/wp-content/uploads/2020/04/The_COMMON_GROUND_PROJECT-Banner-Kika-Nicolela-Pepinieres_Europeenes_de_Creation-Transcultures-2020-1024x574.jpg"
  },
  "kobakant": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.kobakant.at/?p=222",
+  "tamanho": "950x633",
   "url": "http://farm9.staticflickr.com/8181/8066858093_6ac1f1b542_b.jpg"
  },
  "laetitia-sonami": {
@@ -227,8 +270,11 @@
   "url": "https://freight.cargo.site/w/1200/i/3834e708eefe30e8707e2fbfca24eff5bbf63d7f006f3c645c1cf44f0017ab5d/LAUREN2.jpg"
  },
  "leah-buechley": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://commons.wikimedia.org/wiki/File:LilyPad_Arduino_Main_Board.JPG",
+  "tamanho": "1600x1201",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/LilyPad_Arduino_Main_Board.JPG/1920px-LilyPad_Arduino_Main_Board.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "leo-villareal": {
   "estado": "mantida",
@@ -241,8 +287,8 @@
  "lina-lopes": {
   "estado": "erro",
   "falhas": [
-   "https://www.linalopes.com/the-dots: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: /the-dots (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x70133c0bc4d0>, 'Connection to www.linalopes.com timed out. (c",
-   "https://www.linalopes.com/: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x70133b5cc860>, 'Connection to www.linalopes.com timed out. (connect timeout=3"
+   "https://www.linalopes.com/the-dots: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: /the-dots (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x7a8bd6db11f0>, 'Connection to www.linalopes.com timed out. (c",
+   "https://www.linalopes.com/: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x7a8bd6dd43e0>, 'Connection to www.linalopes.com timed out. (connect timeout=3"
   ]
  },
  "lucas-bambozzi": {
@@ -258,8 +304,11 @@
   "url": "https://marshmallowlaserfeast.com/app/uploads/2023/11/Copy-of-OceanOfAir_Saatchi_-12-of-34_sml.jpg"
  },
  "massimo-banzi": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Arduino_Uno_-_R3.jpg",
+  "tamanho": "600x600",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "mayara-ferrao": {
   "estado": "mantida",
@@ -294,7 +343,7 @@
  "paketa": {
   "estado": "erro",
   "falhas": [
-   "https://www.paketa12.com/: ValueError: nenhuma imagem grande o bastante na página",
+   "https://www.paketa12.com/: ConnectTimeout: HTTPSConnectionPool(host='www.paketa12.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.paketa12.com', port=443) at 0x7a8bd6db3bf0>, 'Connection to www.paketa12.com timed out. (connect timeout=30)')",
    "https://derivative.ca/community-post/tutorial/fluid-simulation-tops/63196: HTTPError: 404 Client Error: Not Found for url: https://derivative.ca/community-post/tutorial/fluid-simulation-tops/63196"
   ]
  },
@@ -305,7 +354,8 @@
  "peter-vogel": {
   "estado": "erro",
   "falhas": [
-   "https://www.petervogel-heritage.de/en/start-en/: ValueError: nenhuma imagem grande o bastante na página"
+   "https://www.petervogel-heritage.de/en/start-en/: ValueError: nenhuma imagem grande o bastante na página",
+   "Peter Vogel Klangobjekt: ValueError: nada encontrado no Wikimedia Commons"
   ]
  },
  "quayola": {
@@ -313,8 +363,13 @@
   "url": "https://quayola.com/wp-content/uploads/2019/03/Quayola_Strata-4-1-rotated.jpg"
  },
  "rafael-lozano-hemmer": {
-  "estado": "mantida",
-  "url": "https://www.lozano-hemmer.com/images/splash/rotate/splash_zoom_pavilion.jpg"
+  "estado": "ok",
+  "falhas_antes": [
+   "https://www.lozano-hemmer.com/pulse_room.php: ValueError: nenhuma imagem grande o bastante na página"
+  ],
+  "pagina": "https://www.lozano-hemmer.com",
+  "tamanho": "675x510",
+  "url": "https://www.lozano-hemmer.com/images/splash/rotate/splash_nothing_is_more_optimistic_than_stjarnsund.jpg"
  },
  "random-international": {
   "estado": "mantida",
@@ -322,7 +377,9 @@
  },
  "refik-anadol": {
   "estado": "ok",
-  "falhas_antes": [],
+  "falhas_antes": [
+   "Refik Anadol Unsupervised MoMA: ValueError: nada encontrado no Wikimedia Commons"
+  ],
   "pagina": "https://refikanadol.com/works/unsupervised/",
   "tamanho": "1600x900",
   "url": "https://refikanadol.com/wp-content/uploads/2021/12/Unsupervised-–-Machine-Hallucination-Moma-x-Refik-Anadol-Studio_Page_04-2400x1350.jpg"
@@ -343,7 +400,10 @@
   "url": "https://www.robertsabuda.com/uploads/2/3/7/2/23729156/alice-cards-setup_orig.jpg"
  },
  "ryoji-ikeda": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.ryojiikeda.com/project/testpattern/",
+  "tamanho": "800x609",
   "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg"
  },
  "ryota-kuwakubo": {
@@ -354,7 +414,10 @@
   ]
  },
  "sasa-spacal": {
-  "estado": "mantida",
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.agapea.si/en/projects/myconnect",
+  "tamanho": "1600x1067",
   "url": "https://www.agapea.si/wp-content/uploads/2015/05/S3D2572.jpg"
  },
  "sciarts": {
@@ -370,8 +433,13 @@
   "url": "https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg"
  },
  "sommerer-mignonneau": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [
+   "Sommerer Mignonneau Interactive Plant Growing: ValueError: nada encontrado no Wikimedia Commons"
+  ],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Curving_Time_Interactive_Touch_Screen_Installation.jpg",
+  "tamanho": "720x410",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Curving_Time_Interactive_Touch_Screen_Installation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "sougwen-chung": {
   "estado": "mantida",
@@ -385,7 +453,7 @@
   "estado": "erro",
   "falhas": [
    "https://suzeteventurelli.com.br/: ConnectionError: HTTPSConnectionPool(host='suzeteventurelli.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='suzeteventurelli.com.br', port=443): Failed to resolve 'suzeteventurelli.com.br' ([Errno -2] Name o",
-   "http://www.suzeteventurelli.ida.unb.br/: ConnectTimeout: HTTPConnectionPool(host='www.suzeteventurelli.ida.unb.br', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.suzeteventurelli.ida.unb.br', port=80) at 0x70133b5a7ce0>, 'Connection to www.suzete"
+   "http://www.suzeteventurelli.ida.unb.br/: ConnectTimeout: HTTPConnectionPool(host='www.suzeteventurelli.ida.unb.br', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.suzeteventurelli.ida.unb.br', port=80) at 0x7a8bd6db2f30>, 'Connection to www.suzete"
   ]
  },
  "tania-fraga": {
@@ -415,8 +483,13 @@
   "nota": "A imagem encontrada era de outra obra (Sticks and Snow); Red Feathers não tem fonte confirmada."
  },
  "trimpin": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [
+   "Trimpin instrument installation: ValueError: nada encontrado no Wikimedia Commons"
+  ],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sound_arch_2020-105.jpg",
+  "tamanho": "1496x844",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sound_arch_2020-105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "vamoss": {
   "estado": "erro",
@@ -426,11 +499,19 @@
   ]
  },
  "yayoi-kusama": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_Obliteration_Room.jpg",
+  "tamanho": "1024x683",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yayoi_Kusama_Obliteration_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "zach-lieberman": {
-  "estado": "sem-fonte",
-  "nota": ""
+  "estado": "ok",
+  "falhas_antes": [
+   "Zach Lieberman openFrameworks sketch: ValueError: nada encontrado no Wikimedia Commons"
+  ],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Zachary_Lieberman.jpg",
+  "tamanho": "400x300",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Zachary_Lieberman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  }
 }
