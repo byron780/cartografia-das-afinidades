@@ -181,7 +181,7 @@ figcaption i{color:var(--ink);font-style:italic}
 .adm{border-top:2px solid var(--ink);margin-top:32px;padding-top:8px}.adm-h{font-size:24px!important;margin:8px 0 4px!important}
 .adm-it{border-top:1px solid var(--hair);padding:10px 0}.adm-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
 .btn.sm{min-height:36px;padding:0 12px;font-size:14px}#novo .adm select{min-height:36px;padding:4px 8px;font-size:14px;width:auto}
-.cred li{margin:4px 0}.cred span{color:var(--mute);font-size:14px;margin-left:6px}#nvConv{margin:4px 0 18px}#nvConv summary{cursor:pointer;font-weight:600}a.btn{text-decoration:none;display:inline-flex;align-items:center}#qrC{width:200px;height:200px;image-rendering:pixelated;border:1px solid var(--hair);border-radius:8px;display:block;margin:10px 0;background:#fff}.qr-url{font-size:13px;word-break:break-all;color:var(--mute)}
+.cred li{margin:4px 0}.cred span{color:var(--mute);font-size:14px;margin-left:6px}#nvConv{margin:4px 0 18px}#nvConv summary{cursor:pointer;font-weight:600}a.btn{text-decoration:none;display:inline-flex;align-items:center}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}#qrC{width:200px;height:200px;image-rendering:pixelated;border:1px solid var(--hair);border-radius:8px;display:block;margin:10px 0;background:#fff}.qr-url{font-size:13px;word-break:break-all;color:var(--mute)}
 .nv-gate{font-size:15px;padding:12px 14px;border:1px dashed var(--mute);border-radius:10px}.nv-dur{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}.nv-dur select{min-height:44px;width:auto!important}
 #novo input[type=number]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--hair);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
 .redes{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:15px}
@@ -212,7 +212,7 @@ figcaption i{color:var(--ink);font-style:italic}
  <div class="mods" id="mods" role="group" aria-label="Módulos"></div>
  <div class="types" id="types" role="group" aria-label="Tipos de afinidade"></div>
 </div>
-<button class="addbtn" id="bAdd" aria-controls="novo" aria-expanded="false" aria-label="Incluir novo artista" title="Incluir novo artista">+</button>
+<button class="addbtn" id="bAdd" aria-controls="novo" aria-expanded="false" aria-label="Lance-se na rede" title="Lance-se na rede">+</button>
 <div id="tip" role="status"></div>
 <div id="edge" role="dialog" aria-label="Afinidade"><button class="x" data-close="edge" aria-label="Fechar">&times;</button><div id="edgeBody"></div></div>
 <aside id="panel" aria-label="Perfil do artista"><div class="grip" id="grip"></div><button class="x" data-close="panel" aria-label="Fechar perfil" style="z-index:2;position:sticky;float:right;top:8px;margin:0 8px 0 0">&times;</button><div class="in" id="prof"></div></aside>
@@ -233,21 +233,21 @@ figcaption i{color:var(--ink);font-style:italic}
  <div class="row"><button class="btn" id="pReset">Restaurar padrão</button><button class="btn" id="pCopy">Copiar parâmetros</button></div>
  <p class="hint" id="pMsg" aria-live="polite"></p>
 </section>
-<section class="drawer" id="novo" aria-label="Encaixe de artistas">
+<section class="drawer" id="novo" aria-label="Lance-se na rede">
  <button class="x" data-close="novo" aria-label="Fechar">&times;</button>
- <h2 id="nvTitle">Encaixe de artistas</h2>
- <p class="hint" id="nvIntro">Preencha só o que for verificável. A rede lê técnicas, questões e texto, encontra a ilha onde o artista se encaixa e propõe afinidades a partir dos padrões das conexões existentes.</p>
- <div id="nvStatic" hidden><div class="actions"><a class="btn pri" id="nvGo" target="_blank" rel="noopener">Fazer minha inscrição</a></div><p class="nv-note">A inscrição abre numa nova aba e pede login numa conta Claude.</p></div>
+ <h2 id="nvTitle">Lance-se na rede</h2>
+ <p class="hint" id="nvIntro">Conte sobre a sua produção. A rede lê técnicas, questões e texto, encontra a ilha onde você se encaixa e sugere afinidades com outros artistas. Você fica no mapa por 3 meses.</p>
  <details id="nvConv" class="conv"><summary>Convide outros artistas: link e QR code</summary>
-  <p class="hint">Compartilhe o link por mensagem, e-mail ou redes sociais; ele abre direto o formulário de inscrição. O QR code serve para cartazes, catálogos e eventos.</p>
+  <p class="hint">Compartilhe o link por mensagem, e-mail ou redes sociais; ele abre direto a inscrição. O QR code serve para cartazes, catálogos e eventos.</p>
   <canvas id="qrC" width="264" height="264" role="img" aria-label="QR code do link de inscrição"></canvas><p class="qr-url" id="qrUrl"></p>
   <div class="actions"><button class="btn" id="qrShare" type="button" hidden>Compartilhar</button><button class="btn" id="qrCopy" type="button">Copiar link</button><button class="btn" id="qrSave" type="button">Baixar QR code</button></div><p class="nv-note" id="qrMsg" aria-live="polite"></p>
  </details>
  <p class="nv-gate" id="nvGate" hidden></p>
- <div id="nvMine" hidden><p class="nv-note" id="nvMineT"></p><div class="actions"><button class="btn" id="nvWithdraw" type="button">Retirar minha inscrição</button></div></div>
+ <div id="nvMine" hidden><p class="nv-note" id="nvMineT"></p><div class="actions"><button class="btn" id="nvWithdraw" type="button">Sair da rede</button></div></div>
  <form id="nvForm" novalidate>
  <div class="fs">
   <label class="f w">Nome *<input type="text" id="nvNome" required autocomplete="off"></label>
+  <label class="hp" aria-hidden="true">Deixe em branco<input type="text" id="nvSite" tabindex="-1" autocomplete="off"></label>
   <label class="f">Tipo<select id="nvTipo"><option>artista</option><option>dupla</option><option>coletivo</option><option>estúdio</option></select></label>
   <label class="f">Origem<input type="text" id="nvOrigem" autocomplete="off"></label>
   <label class="f">Obra emblemática<input type="text" id="nvObra" autocomplete="off"></label>
@@ -255,8 +255,7 @@ figcaption i{color:var(--ink);font-style:italic}
   <label class="f w">Instagram ou outra rede social<input type="text" id="nvInsta" autocomplete="off" placeholder="@perfil ou https://"></label>
   <label class="f w">Portfólio ou site<input type="url" id="nvPort" autocomplete="off" placeholder="https://"></label>
   <label class="f w">Link sobre a obra registrada<input type="url" id="nvObraLink" autocomplete="off" placeholder="https://"></label>
-  <label class="f w" id="nvFileW" hidden>Imagem da obra<input type="file" id="nvFile" accept="image/*"></label>
-  <label class="f w">Técnicas e ferramentas (separadas por vírgula)<input type="text" id="nvTec" autocomplete="off" placeholder="ex.: TouchDesigner, sensores, projeção"></label>
+    <label class="f w">Técnicas e ferramentas (separadas por vírgula)<input type="text" id="nvTec" autocomplete="off" placeholder="ex.: TouchDesigner, sensores, projeção"></label>
   <label class="f w">Questões (separadas por vírgula)<input type="text" id="nvQ" autocomplete="off" placeholder="ex.: corpo, memória, autoria"></label>
   <label class="f w">Verbete: contexto da produção<textarea id="nvCtx"></textarea></label>
  </div>
@@ -276,25 +275,9 @@ figcaption i{color:var(--ink);font-style:italic}
  </form>
  <div id="nvRes" aria-live="polite"></div>
  <p class="nv-err" id="nvErr" role="alert"></p>
- <div class="actions" id="nvAct" hidden><label id="nvDurW" class="nv-dur">Tempo na rede <select id="nvDur"><option value="0">permanente</option><option value="30">30 dias</option><option value="90">90 dias</option><option value="180">180 dias</option><option value="365">1 ano</option></select></label><button class="btn pri" id="nvAdd" disabled>Incluir na cartografia</button><button class="btn" id="nvLimpar" type="button">Limpar</button></div>
+ <div class="actions" id="nvAct" hidden><button class="btn pri" id="nvAdd" type="button" disabled>Lançar na rede</button><button class="btn" id="nvLimpar" type="button">Limpar</button></div>
  <p class="nv-note" id="nvStore"></p>
- <div id="admArea" class="adm" hidden>
-  <h2 class="adm-h">Área do administrador</h2>
-  <p class="nv-note" id="admMsg" aria-live="polite"></p>
-  <details open><summary>Inscrições na rede (<span id="admInscN">0</span>)</summary><ul id="admInsc" class="plain"></ul></details>
-  <details><summary>Regras de inscrição</summary>
-   <div class="fs"><label class="f w">Dias que uma inscrição fica na rede antes da aprovação<input type="number" id="cfDias" min="1" max="365"></label>
-   <label class="f">Limite de inscrições<input type="number" id="cfLimN" min="0" max="999"></label><label class="f">A cada quantos dias<input type="number" id="cfLimD" min="1" max="365"></label></div>
-   <label class="tog"><input type="checkbox" id="cfAberto"> Inscrições abertas</label>
-   <p class="nv-note">Cada pessoa mantém uma inscrição por vez, ligada à sua conta. Limite 0 deixa sem limite.</p>
-   <div class="actions"><button class="btn pri" id="cfSave" type="button">Salvar regras</button></div><p class="nv-note" id="cfMsg" aria-live="polite"></p></details>
-  <details><summary>Artistas aprovados e prazos</summary><ul id="admAprov" class="plain"></ul></details>
-  <details><summary>Imagens das obras</summary><p class="nv-note" id="admImgN"></p>
-   <p class="hint">Selecione várias imagens de uma vez, com o nome de cada arquivo igual ao nome do artista (por exemplo, Refik Anadol.jpg ou refik-anadol.jpg). A imagem também pode ser enviada pelo perfil de cada artista.</p>
-   <div class="actions"><label class="btn">Escolher imagens<input type="file" id="admImgs" accept="image/*" multiple hidden></label></div><p class="nv-note" id="admImgMsg" aria-live="polite"></p></details>
-  <details><summary>Exportar artistas incluídos</summary><p class="nv-note">Para incorporar de vez à base do site, copie os dados e envie para a próxima atualização.</p><ul id="nvList" class="plain"></ul><div class="actions"><button class="btn" id="nvCopy" type="button">Copiar dados</button></div><p class="nv-note" id="nvCopyMsg" aria-live="polite"></p></details>
- </div>
-</section>
+ </section>
 <section class="drawer" id="about" aria-label="Sobre a instalação">
  <button class="x" data-close="about" aria-label="Fechar">&times;</button>
  <h2>Sobre</h2>
@@ -315,7 +298,8 @@ figcaption i{color:var(--ink);font-style:italic}
   <li>Os nomes ficam esmaecidos em repouso e aparecem ao redor do cursor ou do dedo. O nome do módulo aparece quando o cursor entra na ilha.</li>
   <li>Os fios de afinidade engrossam perto do cursor e afinam à medida que ele se afasta.</li>
   <li>As teclas + e − aproximam e afastam a rede.</li>
-  <li>O botão + no canto inferior esquerdo abre o encaixe de artistas. Quem recebe o convite se inscreve por ali: a inscrição aparece na rede por um prazo definido pela curadoria e só fica de forma permanente com aprovação.</li>
+  <li>O botão + no canto inferior esquerdo abre a inscrição. O artista se lança na rede, que encontra sua ilha e suas afinidades; a inscrição fica no mapa por 3 meses e sai sozinha ao fim do prazo. Cada pessoa mantém uma inscrição por vez.</li>
+  <li>As ilhas se movem sozinhas. Os fios de afinidade ligam e tensionam esse movimento: ilhas conectadas puxam umas às outras. Desligar um tipo de afinidade na legenda solta essa tensão.</li>
   <li>Ao incluir um artista, a rede sugere a ilha onde ele se encaixa, ou a ponte entre ilhas, e as afinidades que emergem dos padrões das conexões existentes; as afinidades sugeridas aparecem marcadas como tal.</li>
  </ul>
  <h3>Acessibilidade</h3>
@@ -371,7 +355,7 @@ function resize(){DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight
 addEventListener('resize',()=>{resize();if(!sel&&!selMod)fitAll(true)});
 
 function centers(){return portrait?{1:[160,1180],2:[260,180],3:[450,760],4:[720,260],5:[660,1320]}:{1:[120,560],2:[470,140],3:[860,560],4:[1380,300],5:[560,960]}}
-function layout(first){for(const n of N){const r=rng(n.id+'o');n.th=r()*Math.PI*2;n.u=Math.sqrt(r());if(first){n.x=0;n.y=0}}retarget();if(first)for(const L of LABS){L.x=L.tx;L.y=L.ty}if(first)for(const n of N){const r=rng(n.id+'p');n.x=n.tx+(r()-.5)*40;n.y=n.ty+(r()-.5)*40}
+function layout(first){for(const n of N){const r=rng(n.id+'o');n.th=r()*Math.PI*2;n.u=Math.sqrt(r());if(first){n.x=0;n.y=0}}retarget();if(first)for(const m of MODS){m.c=[...m.home];m.v=[0,0]}if(first)for(const L of LABS){L.x=L.tx;L.y=L.ty}if(first)for(const n of N){const r=rng(n.id+'p');n.x=n.tx+(r()-.5)*40;n.y=n.ty+(r()-.5)*40}
  for(let i=0;i<(first?460:180);i++)step(0,true)}
 const rr=(m,ux,uy)=>m.rx*m.ry/(Math.hypot(m.ry*ux,m.rx*uy)||1);
 function bgrid(g,ux,uy,lim){if(!g||!g.length)return{span:0,off:[]};const vx=-uy,vy=ux,gp=P.gap*q+8*q;let cw=0,ch=0;for(const n of g){cw=Math.max(cw,n.w);ch=Math.max(ch,n.h)}cw+=gp;ch+=gp*.6;
@@ -390,24 +374,36 @@ function retarget(){const C=centers(),wc=portrait?[450,800]:[800,500],ar=n=>(n.w
   const bw=x1-x0,bh=y1-y0;return Math.log(Math.max(bw,bh*asp))+(portrait?.3:1.5)*ex};
  const rnd=rng('ilhas'+K);let best=null,bs=1e9;
  for(let s=0;s<14;s++){const perm=MODS.map((m,i)=>[rnd(),i]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);const pos=portrait&&s>0&&s<11?MODS.map((m,i)=>[(rnd()-.5)*120*q,perm.indexOf(i)*620*q]):MODS.map(m=>s===0?[(C[m.n][0]-wc[0])*q,(C[m.n][1]-wc[1])*q]:[(rnd()-.5)*1400*q*(asp>1?1:.6),(rnd()-.5)*1400*q*(asp>1?.6:1)]);const sc=run(pos);if(sc<bs){bs=sc;best=pos}}
- const pos=best;let gx=0,gy=0;for(const p of pos){gx+=p[0];gy+=p[1]}gx/=K;gy/=K;MODS.forEach((m,i)=>{m.c=[wc[0]+pos[i][0]-gx,wc[1]+pos[i][1]-gy]});
- for(const n of N)if(n.mods.length===1){const M=MODS[n.mods[0]-1],lobe=.8+.13*Math.sin(3*n.th+M.n)+.07*Math.sin(5*n.th+2*M.n);n.tx=M.c[0]+Math.cos(n.th)*Math.max(0,M.rx-n.w*.5)*n.u*lobe;n.ty=M.c[1]+Math.sin(n.th)*Math.max(0,M.ry-n.h*.5)*n.u*lobe}
- for(const k in BR){const g=BR[k],ms=g[0].mods.map(i=>MODS[i-1]);let px=0,py=0,ux=0,uy=1;for(const m of ms){px+=m.c[0];py+=m.c[1]}px/=ms.length;py/=ms.length;
-  if(ms.length===2){const[A,B]=ms,dx=B.c[0]-A.c[0],dy=B.c[1]-A.c[1],d=Math.hypot(dx,dy)||1;ux=dx/d;uy=dy/d;const ra=rr(A,ux,uy)+mg,rb=rr(B,ux,uy)+mg,t=(ra+d-rb)/2;px=A.c[0]+ux*t;py=A.c[1]+uy*t}
-  else{for(let it=0;it<80;it++)for(const m of MODS){const dx=px-m.c[0],dy=py-m.c[1],e=Math.hypot(dx/(m.rx+mg+30*q),dy/(m.ry+mg+20*q));if(e<1){const s=1/Math.max(e,.05);px=m.c[0]+dx*s+(e<.05?40:0);py=m.c[1]+dy*s}}}
-  const lim=ms.length===2?2.2*Math.min(rr(ms[0],-uy,ux),rr(ms[1],-uy,ux))+40*q:400*q,G=bgrid(g,ux,uy,lim);g.forEach((n,i)=>{n.tx=px+G.off[i][0];n.ty=py+G.off[i][1]})}
- for(const L of LABS){const m=L.m;L.tx=m.c[0];L.ty=m.c[1]-m.ry-mg*.55-L.h*.5}}
+ const pos=best;let gx=0,gy=0;for(const p of pos){gx+=p[0];gy+=p[1]}gx/=K;gy/=K;MODS.forEach((m,i)=>{m.home=[wc[0]+pos[i][0]-gx,wc[1]+pos[i][1]-gy];if(!m.c){m.c=[...m.home];m.v=[0,0]}});
+ for(const n of N)if(n.mods.length===1){const M=MODS[n.mods[0]-1],lobe=.8+.13*Math.sin(3*n.th+M.n)+.07*Math.sin(5*n.th+2*M.n);n.ox=Math.cos(n.th)*Math.max(0,M.rx-n.w*.5)*n.u*lobe;n.oy=Math.sin(n.th)*Math.max(0,M.ry-n.h*.5)*n.u*lobe;n.tx=M.c[0]+n.ox;n.ty=M.c[1]+n.oy}
+ for(const k in BR){const g=BR[k],ms=g[0].mods.map(i=>MODS[i-1]);let px=0,py=0,ux=0,uy=1;for(const m of ms){px+=m.home[0];py+=m.home[1]}px/=ms.length;py/=ms.length;
+  if(ms.length===2){const[A,B]=ms,dx=B.home[0]-A.home[0],dy=B.home[1]-A.home[1],d=Math.hypot(dx,dy)||1;ux=dx/d;uy=dy/d;const ra=rr(A,ux,uy)+mg,rb=rr(B,ux,uy)+mg,t=(ra+d-rb)/2;px=A.home[0]+ux*t;py=A.home[1]+uy*t}
+  else{for(let it=0;it<80;it++)for(const m of MODS){const dx=px-m.home[0],dy=py-m.home[1],e=Math.hypot(dx/(m.rx+mg+30*q),dy/(m.ry+mg+20*q));if(e<1){const s=1/Math.max(e,.05);px=m.home[0]+dx*s+(e<.05?40:0);py=m.home[1]+dy*s}}}
+  const lim=ms.length===2?2.2*Math.min(rr(ms[0],-uy,ux),rr(ms[1],-uy,ux))+40*q:400*q,G=bgrid(g,ux,uy,lim);const hx=ms.reduce((v,m)=>v+m.home[0],0)/ms.length,hy=ms.reduce((v,m)=>v+m.home[1],0)/ms.length,cx=ms.reduce((v,m)=>v+m.c[0],0)/ms.length,cy=ms.reduce((v,m)=>v+m.c[1],0)/ms.length;g.forEach((n,i)=>{n.bo=[px+G.off[i][0]-hx,py+G.off[i][1]-hy];n.bm=ms;n.tx=cx+n.bo[0];n.ty=cy+n.bo[1]})}
+ for(const L of LABS){const m=L.m;L.tx=m.c[0];L.ty=m.c[1]-m.ry-mg*.55-L.h*.5}for(const e of E)e.rest=null}
 function measure(){ctx.setTransform(1,0,0,1,0,0);for(const n of ALL){ctx.font=`${n.wt} ${n.fs}px ${FONT}`;n.w0=ctx.measureText(n.txt).width;}setQ()}
 const minF=()=>W<=700?Math.max(8,P.fonte-2.5):P.fonte;
 function setQ(){const mf=mfE();q=Math.min(1.8,Math.max(1,mf/(15*cam.k)));for(const n of ALL){const nq=Math.min(1.8,Math.max(1,mf/(n.fs*cam.k)));n.w=n.w0*nq;n.h=n.fs*1.25*nq}if(MODS.length&&MODS[0].c)retarget()}
 let qT=0,qk=0,kBase=0,fitted=false;function qLater(){clearTimeout(qT);qT=setTimeout(setQ,260)}
 
-function step(t,warm){const drift=!warm&&!RM.matches&&!P.pausa&&P.movimento>0,amp=.07*P.movimento;
+function homeOf(n){if(n.mods.length===1&&n.ox!=null){const M=MODS[n.mods[0]-1];return[M.home[0]+n.ox,M.home[1]+n.oy]}if(n.bo&&n.bm){let x=0,y=0;for(const m of n.bm){x+=m.home[0];y+=m.home[1]}return[x/n.bm.length+n.bo[0],y/n.bm.length+n.bo[1]]}return[n.tx,n.ty]}
+function islands(t,live){if(!MODS.length||!MODS[0].home)return;const on=Object.values(typeOn).some(Boolean),kh=on?.0006:.0004,A=.05*P.movimento*(on?1:1.25);
+ for(const m of MODS){if(!m.v)m.v=[0,0];m.f=[(m.home[0]-m.c[0])*kh,(m.home[1]-m.c[1])*kh];
+  if(live){const w=1+m.n*.17;m.f[0]+=(Math.sin(t*.00012*w+m.n*2.1)+.45*Math.sin(t*.00029*w+m.n*4.3))*A;m.f[1]+=(Math.cos(t*.0001*w+m.n*1.3)+.45*Math.cos(t*.00025*w+m.n*3.1))*A}}
+ const isl=n=>n.mods.length===1?[MODS[n.mods[0]-1]]:(n.bm||[]);
+ for(const e of E){if(!typeOn[e.t]){e.ten=0;continue}if(e.rest==null){const ha=homeOf(e.a),hb=homeOf(e.b);e.rest=Math.hypot(hb[0]-ha[0],hb[1]-ha[1])}
+  const dx=e.b.x-e.a.x,dy=e.b.y-e.a.y,d=Math.hypot(dx,dy)||1,r0=e.rest*.94,st=d-r0;e.ten=Math.max(0,Math.min(1,st/(e.rest*.12+20)));
+  const ia=isl(e.a),ib=isl(e.b);if(!ia.length||!ib.length||ia.some(m=>ib.includes(m))||st<=0)continue;const f=st*.00005/d;
+  for(const m of ia){m.f[0]+=dx*f/ia.length;m.f[1]+=dy*f/ia.length}for(const m of ib){m.f[0]-=dx*f/ib.length;m.f[1]-=dy*f/ib.length}}
+ for(let i=0;i<MODS.length;i++)for(let j=i+1;j<MODS.length;j++){const a=MODS[i],b=MODS[j],hd=Math.hypot(b.home[0]-a.home[0],b.home[1]-a.home[1]),dx=b.c[0]-a.c[0],dy=b.c[1]-a.c[1],d=Math.hypot(dx,dy)||1,lim=hd*.9;if(d<lim){const f=(lim-d)*.012/d;a.f[0]-=dx*f;a.f[1]-=dy*f;b.f[0]+=dx*f;b.f[1]+=dy*f}}
+ for(const m of MODS){m.v[0]=(m.v[0]+m.f[0])*.92;m.v[1]=(m.v[1]+m.f[1])*.92;m.c[0]+=m.v[0];m.c[1]+=m.v[1]}
+ for(const n of N){if(n.mods.length===1&&n.ox!=null){const M=MODS[n.mods[0]-1];n.tx=M.c[0]+n.ox;n.ty=M.c[1]+n.oy}else if(n.bo&&n.bm){let x=0,y=0;for(const m of n.bm){x+=m.c[0];y+=m.c[1]}n.tx=x/n.bm.length+n.bo[0];n.ty=y/n.bm.length+n.bo[1]}}}
+function step(t,warm){const drift=!warm&&!RM.matches&&!P.pausa&&P.movimento>0,amp=.07*P.movimento;if(!warm)islands(t,drift);
  for(const n of N){const ka=n.mods.length>1?.0032:.0055;let fx=(n.tx-n.x)*ka,fy=(n.ty-n.y)*ka;
   if(drift){fx+=Math.sin(t*.00035*n.sp+n.ph)*amp;fy+=Math.cos(t*.0003*n.sp+n.ph*1.3)*amp}
   if(sel&&n.nbSet&&sel!==n&&sel.nbSet.has(n)){fx+=(sel.x-n.x)*.0018;fy+=(sel.y-n.y)*.0018}
   n.fx=fx;n.fy=fy}
- for(const e of E){const a=e.a,b=e.b,dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,L=e.cross?260:150;if(d>L){const f=(d-L)/d*(e.cross?.0006:.0016);a.fx+=dx*f;a.fy+=dy*f;b.fx-=dx*f;b.fy-=dy*f}}
+ for(const e of E){if(!typeOn[e.t])continue;const a=e.a,b=e.b,dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,L=e.cross?260:150;if(d>L){const f=(d-L)/d*(e.cross?.0006:.0016);a.fx+=dx*f;a.fy+=dy*f;b.fx-=dx*f;b.fy-=dy*f}}
  for(const L of LABS){const m=L.m;let top=1e9,sx=0,c=0;for(const n of m.nodes)if(n.mods.length===1){top=Math.min(top,n.y-n.h/2);sx+=n.x;c++}if(c){L.tx=sx/c;L.ty=top-L.h/2-(6+P.gap*.5)*q}L.fx=(L.tx-L.x)*.03;L.fy=(L.ty-L.y)*.03}
  const mg=(14+P.gap)*q;for(const n of N){if(n.mods.length===1){const M=MODS[n.mods[0]-1],dx=n.x-M.c[0],dy=n.y-M.c[1],e=Math.hypot(dx/Math.max(20,M.rx-n.w*.45),dy/Math.max(12,M.ry-n.h*.5));if(e>1){const k=(1-1/e)*.07;n.fx-=dx*k;n.fy-=dy*k}}else for(const M of MODS){const dx=n.x-M.c[0],dy=n.y-M.c[1],e=Math.hypot(dx/(M.rx+mg+n.w*.45),dy/(M.ry+mg+n.h*.6));if(e<1){const k=(1/Math.max(e,.1)-1)*.06;n.fx+=dx*k;n.fy+=dy*k}}}
  for(const n of ALL){n.vx=(n.vx+n.fx)*.8;n.vy=(n.vy+n.fy)*.8;n.x+=n.vx;n.y+=n.vy}
@@ -450,9 +446,9 @@ function march(F,gw,gh,lv,ox,oy){for(let j=0;j<gh-1;j++){const r0=j*gw,r1=r0+gw;
 
 function edgeState(e){if(selEdge===e||affE===e||hovE===e)return 2;if(sel)return(e.a===sel||e.b===sel)?2:0;if(selEdge)return 0;if(hovN&&(e.a===hovN||e.b===hovN))return 1.5;if(selMod)return(e.a.mods.includes(selMod.n)||e.b.mods.includes(selMod.n))?1.2:0;return 1}
 function edges(t){const wob=!RM.matches,lo=lensOn(),R=P.alcance,SEG=20;ctx.lineCap='round';
- for(const e of E){if(!typeOn[e.t]){e.cp=null;continue}const[ax,ay]=[e.a.sx,e.a.sy],[bx,by]=[e.b.sx,e.b.sy],dx=bx-ax,dy=by-ay,L=Math.hypot(dx,dy)||1,bend=L*(wob?.13*Math.sin(t*.00022+e.ph):.1);
+ for(const e of E){if(!typeOn[e.t]){e.cp=null;continue}const[ax,ay]=[e.a.sx,e.a.sy],[bx,by]=[e.b.sx,e.b.sy],dx=bx-ax,dy=by-ay,L=Math.hypot(dx,dy)||1,bend=L*(wob?.13*Math.sin(t*.00022+e.ph):.1)*(1-.8*(e.ten||0));
   const cx=(ax+bx)/2-dy/L*bend,cy=(ay+by)/2+dx/L*bend;e.cp=[cx,cy];const st=edgeState(e);
-  const fk=P.fios/.6,al=st===2?.95:st===1.5?.6:st===1.2?Math.min(1,.45*fk):st===1?Math.min(1,(dark?.3:.24)*fk):.05*fk,base=st===2?1.7:st>1?1.2:.8;
+  const fk=P.fios/.6,al=st===2?.95:st===1.5?.6:st===1.2?Math.min(1,.45*fk):st===1?Math.min(1,(dark?.3:.24)*fk):.05*fk,base=(st===2?1.7:st>1?1.2:.8)+.45*(e.ten||0);
   const g=ctx.createLinearGradient(ax,ay,bx,by);g.addColorStop(0,rgb(e.a.cur,1));g.addColorStop(1,rgb(e.b.cur,1));ctx.strokeStyle=g;ctx.setLineDash(TYPES[e.t].d);
   const pt=[];let near=0;for(let i=0;i<=SEG;i++){const s=i/SEG,u=1-s,px=u*u*ax+2*u*s*cx+s*s*bx,py=u*u*ay+2*u*s*cy+s*s*by;let f=0;if(lo&&st!==0){const d=Math.hypot(px-lens.x,py-lens.y);f=Math.max(0,1-d/R);f=f*f*(3-2*f)}pt.push([px,py,f]);if(f>near)near=f}
   e.near=(e.near||0)+(near-(e.near||0))*.2;const gp=e.born?Math.max(0,Math.min(1,(performance.now()-e.born)/1500)):1;if(gp<=0)continue;
@@ -520,7 +516,7 @@ function closeEdge(silent){selEdge=null;$('#edge').classList.remove('on')}
 function openArtist(id,fromHash){const n=byId[id];if(!n)return;sel=n;selEdge=null;$('#edge').classList.remove('on');affE=null;renderProfile(n);document.body.classList.add('has-panel');$('#panel').scrollTop=0;if(!fromHash&&document.activeElement&&document.activeElement!==cv)setTimeout(()=>$('#pName')&&$('#pName').focus({preventScroll:true}),60);
  if(location.hash.slice(1)!==id&&!fromHash)location.hash=id;requestAnimationFrame(()=>fitBox([n,...n.nb],false,1.1))}
 function closePanel(keep){document.body.classList.remove('has-panel');$('#panel').classList.remove('tall');sel=null;affE=null;if(location.hash)history.replaceState(null,'',location.pathname+location.search);if(!keep)setTimeout(()=>selMod?fitBox(selMod.nodes):fitAll(),50)}
-addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(id==='inscricao'&&!$('#novo').classList.contains('on')){if(STATIC)location.replace(INSC_URL);else $('#bAdd').click();return}if(id&&byId[id]&&(!sel||sel.id!==id))openArtist(id,true)});
+addEventListener('hashchange',()=>{const id=location.hash.slice(1);if(id==='inscricao'&&!$('#novo').classList.contains('on')){$('#bAdd').click();return}if(id&&byId[id]&&(!sel||sel.id!==id))openArtist(id,true)});
 document.addEventListener('click',ev=>{const g=ev.target.closest('[data-go]');if(g){ev.preventDefault();closeDrawers();openArtist(g.dataset.go);return}
  const c=ev.target.closest('[data-close]');if(c){const w=c.dataset.close;if(w==='panel')closePanel();else if(w==='edge')closeEdge();else{$('#'+w).classList.remove('on');syncAdd()}}
  const mb=ev.target.closest('[data-mod]');if(mb){closePanel(true);toggleMod(MODS[+mb.dataset.mod-1])}});
@@ -604,7 +600,7 @@ function build(d){DATA=d;MODS=d.modulos.map(m=>({...m,nodes:[],count:0}));
  const A=d.artistas,cnt=f=>A.filter(f).length;
  $('#stat').innerHTML=[['Artistas, duplas e coletivos',A.length],['Afinidades com justificativa',E.length],['Afinidades entre módulos distintos',E.filter(e=>e.cross).length],['Verbetes críticos com fonte',cnt(a=>a.critica)],['Contextualizações preliminares',cnt(a=>a.ctxPrelim)],['Com vídeo individual',cnt(a=>a.video&&a.video.u)],['Com premiações registradas',cnt(a=>a.premios&&a.premios.length)],['Com link para imagens da obra',cnt(a=>a.img&&(a.img.src||a.img.pagina))]].map(([k,v])=>`<span>${k}</span><b>${v}</b>`).join('');
  renderIndex('');fitAll(true);setTimeout(()=>{if(!sel&&!selMod)fitAll()},1400);$('#load').classList.add('off');setTimeout(()=>{document.body.classList.add('ui-off');setTimeout(()=>{if(fitted&&!sel&&!selMod)fitAll()},3600)},3200);
- const h=location.hash.slice(1);if(h&&byId[h])setTimeout(()=>openArtist(h,true),300);if(h==='inscricao'){if(STATIC)location.replace(INSC_URL);else setTimeout(()=>$('#bAdd').click(),700)}STORE.init()}
+ const h=location.hash.slice(1);if(h&&byId[h])setTimeout(()=>openArtist(h,true),300);if(h==='inscricao')setTimeout(()=>$('#bAdd').click(),700);STORE.init()}
 
 // ---------- inclusão de artistas: grafo vivo ----------
 function relink(){for(const n of N){n.nb=[];n.nbSet=new Set();n.eIdx=[];n.modNb=new Set()}
@@ -616,7 +612,7 @@ function relink(){for(const n of N){n.nb=[];n.nbSet=new Set();n.eIdx=[];n.modNb=
  themeCheck();measure();
  document.querySelectorAll('#mods button').forEach(b=>{const k=b.querySelector('.k');if(k)k.textContent=MODS[+b.dataset.mod-1].count});
  renderIndex($('#q').value||'');statLine();EMERGE.dirty=true}
-function statLine(){const A=DATA.artistas,cnt=f=>A.filter(f).length;$('#stat').innerHTML=[['Artistas, duplas e coletivos',A.length],['Incluídos pela curadoria no site',cnt(a=>a.novo)],['Afinidades com justificativa',E.length],['Afinidades sugeridas pela rede',E.filter(e=>e.sug).length],['Afinidades entre módulos distintos',E.filter(e=>e.cross).length],['Verbetes críticos com fonte',cnt(a=>a.critica)],['Com vídeo individual',cnt(a=>a.video&&a.video.u)],['Com premiações registradas',cnt(a=>a.premios&&a.premios.length)]].map(([k,v])=>`<span>${k}</span><b>${v}</b>`).join('')}
+function statLine(){const A=DATA.artistas,cnt=f=>A.filter(f).length;$('#stat').innerHTML=[['Artistas, duplas e coletivos',A.length],['Artistas que se lançaram na rede',cnt(a=>a.prov)],['Afinidades com justificativa',E.length],['Afinidades sugeridas pela rede',E.filter(e=>e.sug).length],['Afinidades entre módulos distintos',E.filter(e=>e.cross).length],['Verbetes críticos com fonte',cnt(a=>a.critica)],['Com vídeo individual',cnt(a=>a.video&&a.video.u)],['Com premiações registradas',cnt(a=>a.premios&&a.premios.length)]].map(([k,v])=>`<span>${k}</span><b>${v}</b>`).join('')}
 function graft(arts,conns,anim){const now=performance.now(),added=[];
  for(const a of arts){if(byId[a.id])continue;DATA.artistas.push(a);const r=rng(a.id),r2=rng(a.id+'o');const n={a,id:a.id,i:N.length,mods:a.mod,nb:[],nbSet:new Set(),eIdx:[],modNb:new Set(),x:0,y:0,vx:0,vy:0,ph:r()*6.28,sp:.6+r()*.8,s:1,al:anim?0:.2,cur:null,th:r2()*Math.PI*2,u:Math.sqrt(r2()),born:anim?now:0};N.push(n);byId[n.id]=n;added.push(n)}
  let k=0;for(const c of conns){const a=byId[c.a],b=byId[c.b];if(!a||!b||a===b)continue;if(E.some(e=>(e.a===a&&e.b===b)||(e.a===b&&e.b===a)))continue;DATA.conexoes.push(c);
@@ -626,7 +622,7 @@ function graft(arts,conns,anim){const now=performance.now(),added=[];
  return added}
 function ungraft(id){const n=byId[id];if(!n)return;if(sel===n)closePanel(true);N=N.filter(x=>x!==n);delete byId[id];E=E.filter(e=>e.a!==n&&e.b!==n);
  DATA.artistas=DATA.artistas.filter(a=>a.id!==id);DATA.conexoes=DATA.conexoes.filter(c=>c.a!==id&&c.b!==id);N.forEach((x,i)=>x.i=i);
- if(selEdge&&!E.includes(selEdge))closeEdge();hovE=null;affE=null;if(hovN===n)hovN=null;relink();NV.list()}
+ if(selEdge&&!E.includes(selEdge))closeEdge();hovE=null;affE=null;if(hovN===n)hovN=null;relink()}
 
 // ---------- inteligência emergente de afinidades ----------
 const EMERGE={dirty:true,
@@ -669,13 +665,14 @@ const EMERGE={dirty:true,
    const lf=Math.max(...r.sh.slice(0,4).map(([k])=>this.lift.get(k)||0));const tm=[...new Set(T.concat(Q,Wd))].slice(0,5);r.why=(tm.length?'Em comum: '+tm.join(', ')+'.':'')+(lf>2?' Esses termos já ligam outros artistas na rede.':'')});
   return{mods,aff,mx}}};
 
-// ---------- persistência, inscrições e administração ----------
-const DAY=864e5,SITE_URL='https://claude.ai/artifact/U5p47AzuM5BbZ1UZKUehUt',INSC_URL=SITE_URL+'#inscricao',STATIC=!window.claude;
+// ---------- persistência e inscrições ----------
+const DAY=864e5,PRAZO=90,LIM={n:30,dias:7},STATIC=!window.claude,SITE_URL=STATIC?location.origin+location.pathname:'https://claude.ai/artifact/U5p47AzuM5BbZ1UZKUehUt',INSC_URL=SITE_URL+'#inscricao';
 const fmtD=ms=>ms?new Date(ms).toLocaleDateString('pt-BR'):'';
 const toUrl=u=>{u=String(u||'').trim();if(!u)return'';const h=u.match(/^@([A-Za-z0-9._]{1,30})$/);if(h)return'https://www.instagram.com/'+h[1]+'/';if(/^http:\/\//i.test(u))u='https://'+u.slice(7);if(!/^https:\/\//i.test(u))u='https://'+u.replace(/^\/+/,'');return /^https:\/\/[^\s<>"']+\.[^\s<>"']+$/i.test(u)?u.slice(0,500):''};
 const labU=u=>{let m=u.match(/^https?:\/\/(www\.)?instagram\.com\/p\//);if(m)return'Publicação da obra no Instagram';m=u.match(/^https?:\/\/(www\.)?instagram\.com\/([^/?#]+)/);if(m)return'@'+m[2];if(/facebook\.com/.test(u))return'Facebook';m=u.match(/^https?:\/\/(www\.)?(x|twitter)\.com\/([^/?#]+)/);if(m)return'X (@'+m[3]+')';return u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0]};
-const ADM={on:false,uid:null,canWrite:null,user:null,assets:null,dl:null,cfg:{dias:30,limN:10,limDias:7,aberto:true},insc:[],aprov:[],imgs:{},mine:null};
-const STORE={db:null,mode:'',ready:false,pending:new Set(),local:{artistas:[],conexoes:[]},raw:{art:null,afi:null,ins:null},
+const ME={uid:null,canWrite:null,dl:null,mine:null,insc:[]};
+const TKEY='cartografia-inscricao';
+const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:null,ins:null},
  clean(a){if(!a||typeof a!=='object')return null;const S=(x,l=600)=>String(x??'').trim().slice(0,l),H=u=>/^https:\/\//i.test(String(u||''))?S(u,500):'',L=(x,l)=>Array.isArray(x)?x.map(y=>S(y,l)).filter(Boolean).slice(0,30):[];
   const id=S(a.id,90);if(!/^n-[a-z0-9-]{1,80}$/.test(id))return null;const mod=[...new Set((Array.isArray(a.mod)?a.mod:[]).map(Number).filter(m=>m>=1&&m<=MODS.length))].sort();if(!mod.length||!S(a.nome))return null;
   const cr=a.critica&&S(a.critica.texto)?{texto:S(a.critica.texto,1600),autor:S(a.critica.autor,200),titulo:'',veiculo:S(a.critica.veiculo,300),data:'',links:[]}:null;
@@ -683,51 +680,46 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),local:{artistas:[],co
    fontes:(Array.isArray(a.fontes)?a.fontes:[]).map(f=>({t:S(f&&f.t,200)||'Fonte',u:H(f&&f.u)})).filter(f=>f.u).slice(0,20),redes:(Array.isArray(a.redes)?a.redes:[]).map(r=>({t:S(r&&r.t,80)||'Link',u:H(r&&r.u)})).filter(r=>r.u).slice(0,6),ref:[],
    video:H(a.video&&a.video.u)?{u:H(a.video.u),t:S(a.video.t,200)}:undefined,img:H(a.img&&a.img.pagina)?{pagina:H(a.img.pagina)}:undefined,novo:{data:S(a.novo&&a.novo.data,20)}}},
  cleanC(c){if(!c||typeof c!=='object')return null;const a=String(c.a||''),b=String(c.b||'');if(!a||!b||a===b)return null;return{a,b,tipo:TYPES[c.tipo]?c.tipo:'conceitual',j:String(c.j||'').slice(0,600),origem:c.origem==='sugerida'?'sugerida':'curadoria'}},
- note(t){$('#nvStore').textContent=t},
- loadLocal(){try{const x=JSON.parse(localStorage.getItem('cartografia-novos')||'null');if(x&&Array.isArray(x.artistas))this.local={artistas:x.artistas,conexoes:x.conexoes||[]}}catch(e){}},
- saveLocal(){try{localStorage.setItem('cartografia-novos',JSON.stringify(this.local));return true}catch(e){return false}},
- async init(){if(STATIC){this.mode='static';this.ready=true;return}let db=null;const use=async n=>{try{if(window.claude&&typeof claude.use==='function')return await Promise.race([claude.use(n),new Promise(r=>setTimeout(()=>r(null),12000))])}catch(e){}return null};
-  NV.cfgForm();db=await use('db');
-  if(!db){this.mode='local';ADM.on=true;this.loadLocal();graft(this.local.artistas.map(a=>this.clean(a)).filter(Boolean),this.local.conexoes.map(c=>this.cleanC(c)).filter(Boolean),false);this.ready=true;NV.list();NV.role();NV.admin();
-   {const h=location.hash.slice(1);if(h&&byId[h]&&!sel)openArtist(h,true)}
-   this.note('Sem conexão com o banco da cartografia: as inclusões ficam só neste navegador. Para se inscrever, entre na sua conta Claude.');return}
-  this.db=db;this.mode='db';const u=ADM.user=await use('user');
-  if(u){try{ADM.on=!!(await u.canEdit())}catch(e){}try{ADM.uid=await u.id()}catch(e){}try{ADM.canWrite=await u.can('data.write')}catch(e){}}
-  if(ADM.on)ADM.assets=await use('assets');ADM.dl=await use('downloads');
-  NV.role();
-  const fail=()=>this.note('Não foi possível ler os artistas incluídos. Tente recarregar a página.'),to=setTimeout(()=>{const r=this.raw;if(!r.art||!r.afi||!r.ins)fail()},10000);
+ note(t){$('#nvStore').textContent=t||''},
+ use:async n=>{try{if(window.claude&&typeof claude.use==='function')return await Promise.race([claude.use(n),new Promise(r=>setTimeout(()=>r(null),12000))])}catch(e){}return null},
+ token(){try{const t=JSON.parse(localStorage.getItem(TKEY)||'null');return t&&t.id&&t.token?t:null}catch(e){return null}},
+ async init(){
+  if(STATIC){this.mode='api';await this.poll();setInterval(()=>{if(!document.hidden)this.poll()},120000);return}
+  const db=await this.use('db');if(!db){this.mode='off';this.ready=true;NV.role();return}
+  this.db=db;this.mode='db';const u=await this.use('user');
+  if(u){try{ME.uid=await u.id()}catch(e){}try{ME.canWrite=await u.can('data.write')}catch(e){}}
+  ME.dl=await this.use('downloads');NV.role();
+  const fail=()=>this.note('Não foi possível ler as inscrições. Tente recarregar a página.'),to=setTimeout(()=>{const r=this.raw;if(!r.art||!r.afi||!r.ins)fail()},10000);
   const go=()=>{const r=this.raw;if(r.art&&r.afi&&r.ins){clearTimeout(to);this.sync()}};
   db.collection('artistas').onSnapshot(s=>{this.raw.art=s.docs.map(d=>({...d.data(),_id:d.id}));go()},fail);
   db.collection('afinidades').onSnapshot(s=>{this.raw.afi=s.docs.map(d=>this.cleanC(d.data())).filter(Boolean);go()},fail);
-  db.collection('inscricoes').onSnapshot(s=>{this.raw.ins=s.docs.map(d=>({...d.data(),_id:d.id}));go()},fail);
-  db.doc('config/geral').onSnapshot(s=>{if(s.exists){const c=s.data();ADM.cfg={dias:Math.max(1,+c.dias||30),limN:Math.max(0,+c.limN||0),limDias:Math.max(1,+c.limDias||7),aberto:c.aberto!==false}}NV.cfgForm();NV.role()},()=>{});
-  db.collection('imagens').onSnapshot(s=>{const m={};for(const d of s.docs){const x=d.data();if(x&&typeof x.asset==='string'&&/^[\w-]{1,120}$/.test(x.asset))m[d.id]=x.asset}ADM.imgs=m;this.applyImgs()},()=>{})},
- applyImgs(){for(const n of N){const as=ADM.imgs[n.id];if(as){n.a.img={...(n.a.img||{}),src:'/_blob/'+as}}else if(n.a.img&&n.a.img.src&&n.a.img.src.startsWith('/_blob/')){const{src,...r}=n.a.img;n.a.img=r}}if(sel)renderProfile(sel);NV.imgCount()},
- sync(){const now=Date.now(),r=this.raw,live=[],conns=[...r.afi];ADM.aprov=[];ADM.insc=[];ADM.mine=null;
-  for(const d of r.art){const a=this.clean(d.a);if(!a)continue;const ex=typeof d.expira==='number'?d.expira:null;a.novo={data:a.novo.data,expira:ex};ADM.aprov.push({a,expira:ex,criado:d.criado});if(!ex||ex>now)live.push(a)}
+  db.collection('inscricoes').onSnapshot(s=>{this.raw.ins=s.docs.map(d=>({...d.data(),_id:d.id}));go()},fail)},
+ async poll(){let j=null;try{const r=await fetch('/api/inscricoes',{cache:'no-store'});if(r.ok)j=await r.json();else if(r.status===503)this.mode='off'}catch(e){}
+  if(!j||!Array.isArray(j.itens)){if(this.mode!=='api'||!this.ready){this.mode='off';this.ready=true;NV.role()}return}
+  this.mode='api';this.raw={art:[],afi:[],ins:j.itens.map(x=>({...x,_id:x.a&&x.a.id}))};this.sync()},
+ sync(){const now=Date.now(),r=this.raw,live=[],conns=[...(r.afi||[])],tk=this.token();ME.insc=[];ME.mine=null;
+  for(const d of r.art||[]){const a=this.clean(d.a);if(!a)continue;const ex=typeof d.expira==='number'?d.expira:null;a.novo={data:a.novo.data,expira:ex};if(!ex||ex>now)live.push(a)}
   const ids=new Set(live.map(a=>a.id));
-  for(const d of r.ins){const a=this.clean(d.a);if(!a)continue;const ex=+d.expira||0,item={a,expira:ex,criado:+d.criado||0,uid:d._id,conns:(Array.isArray(d.conns)?d.conns:[]).map(c=>this.cleanC(c)).filter(c=>c&&c.a===a.id)};ADM.insc.push(item);if(d._id===ADM.uid)ADM.mine=item;
+  for(const d of r.ins||[]){const a=this.clean(d.a);if(!a)continue;const ex=+d.expira||0,item={a,expira:ex,criado:+d.criado||0,uid:d._id,conns:(Array.isArray(d.conns)?d.conns:[]).map(c=>this.cleanC(c)).filter(c=>c&&c.a===a.id)};ME.insc.push(item);
+   if(this.mode==='db'?d._id===ME.uid:(tk&&tk.id===a.id))ME.mine=item;
    if(ex>now&&!ids.has(a.id)){a.prov={ate:ex};delete a.novo;live.push(a);ids.add(a.id);conns.push(...item.conns)}}
+  if(this.mode==='api'&&tk&&!ME.mine&&tk.expira<now)try{localStorage.removeItem(TKEY)}catch(e){}
   for(const id of[...this.pending])if(ids.has(id))this.pending.delete(id);
   for(const n of N.slice())if((n.a.novo||n.a.prov)&&!ids.has(n.id)&&!this.pending.has(n.id))ungraft(n.id);
   for(const a of live){const n=byId[a.id];if(n){n.a.prov=a.prov;n.a.novo=a.novo;if(!a.prov)delete n.a.prov;if(!a.novo)delete n.a.novo}}
-  graft(live.filter(a=>!byId[a.id]),conns,this.ready);this.ready=true;this.applyImgs();NV.list();NV.admin();NV.role();statLine();
+  graft(live.filter(a=>!byId[a.id]),conns,this.ready);this.ready=true;NV.role();statLine();
   const h=location.hash.slice(1);if(h&&byId[h]&&!sel)openArtist(h,true)},
- async addDirect(a,conns,dias){if(this.mode==='db'){this.pending.add(a.id);await this.db.collection('artistas').doc(a.id).set({a,criado:Date.now(),expira:dias?Date.now()+dias*DAY:null});for(const c of conns)await this.db.collection('afinidades').doc(c.a+'__'+c.b).set(c);return true}
-  this.local.artistas.push(a);this.local.conexoes.push(...conns);return this.saveLocal()},
- async inscrever(a,conns){const now=Date.now();this.pending.add(a.id);await this.db.collection('inscricoes').doc(ADM.uid).set({a,conns,criado:now,expira:now+ADM.cfg.dias*DAY})},
- async aprovar(uid,dias){const it=ADM.insc.find(x=>x.uid===uid);if(!it)return;const a={...it.a};delete a.prov;a.novo={data:new Date().toLocaleDateString('pt-BR')};
-  await this.db.collection('artistas').doc(a.id).set({a,criado:Date.now(),expira:dias?Date.now()+dias*DAY:null});for(const c of it.conns)await this.db.collection('afinidades').doc(c.a+'__'+c.b).set(c);await this.db.collection('inscricoes').doc(uid).delete()},
- async prazoInsc(uid,dias){const it=ADM.insc.find(x=>x.uid===uid);if(it)await this.db.collection('inscricoes').doc(uid).update({expira:Math.max(it.expira,Date.now())+dias*DAY})},
- async prazoArt(id,dias){await this.db.collection('artistas').doc(id).update({expira:dias?Date.now()+dias*DAY:null})},
- async recusar(uid){await this.db.collection('inscricoes').doc(uid).delete()},
- async remove(id){if(this.mode==='db'){this.pending.delete(id);const it=ADM.insc.find(x=>x.a.id===id);if(it){await this.db.collection('inscricoes').doc(it.uid).delete();return}
-   const cs=DATA.conexoes.filter(c=>c.a===id||c.b===id);await this.db.collection('artistas').doc(id).delete();for(const c of cs)await this.db.collection('afinidades').doc(c.a+'__'+c.b).delete().catch(()=>{})}
-  else{this.local.artistas=this.local.artistas.filter(a=>a.id!==id);this.local.conexoes=this.local.conexoes.filter(c=>c.a!==id&&c.b!==id);this.saveLocal()}},
- async setImg(id,file){const r=await ADM.assets.upload(file);await this.db.collection('imagens').doc(id).set({asset:r.id});ADM.imgs[id]=r.id;this.applyImgs();return r},
- async delImg(id){await this.db.collection('imagens').doc(id).delete();delete ADM.imgs[id];this.applyImgs()}};
+ async inscrever(a,conns,hp){const now=Date.now();this.pending.add(a.id);
+  if(this.mode==='db'){await this.db.collection('inscricoes').doc(ME.uid).set({a,conns,criado:now,expira:now+PRAZO*DAY});return{id:a.id,expira:now+PRAZO*DAY}}
+  const r=await fetch('/api/inscricoes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({a,conns,site:hp||''})});let j={};try{j=await r.json()}catch(e){}
+  if(!r.ok){this.pending.delete(a.id);const e=new Error(j.erro||'falha');e.msg=j.mensagem;throw e}
+  try{localStorage.setItem(TKEY,JSON.stringify({id:j.id,token:j.token,expira:j.expira}))}catch(e){}
+  return j},
+ async retirar(){if(this.mode==='db'){await this.db.collection('inscricoes').doc(ME.uid).delete();return}
+  const t=this.token();if(!t)return;const r=await fetch('/api/inscricoes?id='+encodeURIComponent(t.id),{method:'DELETE',headers:{'X-Token':t.token}});if(!r.ok&&r.status!==404)throw new Error('falha');
+  try{localStorage.removeItem(TKEY)}catch(e){}ungraft(t.id);await this.poll()}};
 
-// ---------- formulário e área do administrador ----------
+// ---------- formulário de inscrição ----------
 const NV={res:null,
  val:id=>$('#'+id).value.trim(),
  lines:t=>t.split(/\n+/).map(x=>x.trim()).filter(Boolean),
@@ -737,80 +729,50 @@ const NV={res:null,
   return{nome:v('nvNome'),tipo:$('#nvTipo').value,origem:v('nvOrigem'),obra:v('nvObra'),ano:v('nvAno'),tec:this.csv(v('nvTec')),q:this.csv(v('nvQ')),ctx:v('nvCtx'),prob:v('nvProb'),redes,
    critica:v('nvCrit')?{texto:v('nvCrit'),autor:v('nvCritA'),veiculo:v('nvCritF')}:null,video:toUrl(v('nvVidU'))?{u:toUrl(v('nvVidU')),t:v('nvVidT')}:null,img:toUrl(v('nvImg'))?{pagina:toUrl(v('nvImg'))}:null,premios:this.lines(v('nvPrem')),fontes:fon}},
  err(t){$('#nvErr').textContent=t||''},
- gate(){if(ADM.on)return'';if(STORE.mode!=='db')return'Para se inscrever, abra o link da cartografia com a sua conta Claude.';if(ADM.canWrite===false)return'Este link não permite inscrições. Peça à curadoria um link com permissão para participar.';
-  if(!ADM.cfg.aberto)return'As inscrições estão fechadas no momento.';if(ADM.mine&&ADM.mine.expira>Date.now())return`Você já tem uma inscrição ativa (${ADM.mine.a.nome}, até ${fmtD(ADM.mine.expira)}). Cada pessoa mantém uma inscrição por vez.`;
-  const since=Date.now()-ADM.cfg.limDias*DAY,n=ADM.insc.filter(x=>x.criado>since).length;if(ADM.cfg.limN&&n>=ADM.cfg.limN)return`O limite de ${ADM.cfg.limN} inscrições a cada ${ADM.cfg.limDias} dias foi atingido. Tente novamente mais tarde.`;return''},
- role(){const g=this.gate();$('#nvGate').textContent=g;$('#nvGate').hidden=!g;$('#nvForm').hidden=!!g;$('#admArea').hidden=!ADM.on;$('#nvDurW').hidden=!ADM.on;$('#nvFileW').hidden=!(ADM.on&&ADM.assets);
-  $('#nvTitle').textContent=ADM.on?'Encaixe de artistas':'Inscrição na cartografia';
-  $('#nvIntro').textContent=ADM.on?'Preencha só o que for verificável. A rede lê técnicas, questões e texto, encontra a ilha onde o artista se encaixa e propõe afinidades a partir dos padrões das conexões existentes. Você revisa tudo antes de incluir.':`Conte sobre sua produção. A rede encontra a ilha onde você se encaixa e sugere afinidades com outros artistas. Sua inscrição aparece no mapa por ${ADM.cfg.dias} dias e só fica de forma permanente se a curadoria aprovar.`;
-  $('#nvAdd').textContent=ADM.on?'Incluir na cartografia':'Enviar inscrição';
-  const m=ADM.mine;$('#nvMine').hidden=!(m&&!ADM.on);if(m&&!ADM.on)$('#nvMineT').textContent=`Sua inscrição: ${m.a.nome}. Visível na rede até ${fmtD(m.expira)}, aguardando a curadoria.`},
+ gate(){const m=STORE.mode;if(!m)return'Abrindo as inscrições…';
+  if(m==='off')return STATIC?'As inscrições ainda não estão abertas neste endereço. Volte em breve.':'Para se lançar na rede, abra o link da cartografia com a sua conta Claude.';
+  if(m==='db'&&ME.canWrite===false)return'Este link não permite inscrições. Peça um link com permissão para participar.';
+  if(ME.mine&&ME.mine.expira>Date.now())return'';
+  const since=Date.now()-LIM.dias*DAY,n=ME.insc.filter(x=>x.criado>since).length;if(m==='db'&&n>=LIM.n)return`A rede recebeu ${LIM.n} inscrições nos últimos ${LIM.dias} dias, o limite por enquanto. Tente novamente em alguns dias.`;return''},
+ role(){const g=this.gate(),m=ME.mine&&ME.mine.expira>Date.now()?ME.mine:null;$('#nvGate').textContent=g;$('#nvGate').hidden=!g;$('#nvForm').hidden=!!g||!!m;if(g||m){$('#nvRes').innerHTML='';$('#nvAct').hidden=true}
+  $('#nvMine').hidden=!m;if(m)$('#nvMineT').innerHTML=`Você já está na rede como <b>${esc(m.a.nome)}</b>, até ${fmtD(m.expira)}. Cada pessoa mantém uma inscrição por vez.`},
  read(){const d=this.draft();this.err('');if(!d.nome){this.err('Informe o nome do artista.');$('#nvNome').focus();return}
   if(DATA.artistas.some(a=>EMERGE.norm(a.nome)===EMERGE.norm(d.nome))){this.err('Este nome já está na cartografia.');return}
-  if(!d.tec.length&&!d.q.length&&d.ctx.length<40){this.err('Para a rede encontrar o lugar do artista, informe técnicas, questões ou um contexto com algumas frases.');return}
+  if(!d.tec.length&&!d.q.length&&d.ctx.length<40){this.err('Para a rede encontrar o seu lugar, informe técnicas, questões ou um contexto com algumas frases.');return}
   const r=this.res=EMERGE.analyze(d),mxs=r.mods[0].s||1,pk=r.mods.filter(x=>x.pick);
   const sug=pk.length>1?`A rede sugere uma ponte entre ${pk.map(x=>pad(x.m.n)+' '+x.m.nome).join(' e ')}.`:pk.length?`A rede sugere a ilha ${pad(pk[0].m.n)} ${pk[0].m.nome}.`:'A rede não encontrou termos em comum; escolha o módulo.';
-  $('#nvRes').innerHTML=`<h3>Onde o artista se encaixa</h3><p class="hint">${esc(sug)} Marque mais de um módulo para criar uma ponte entre ilhas.</p>
+  $('#nvRes').innerHTML=`<h3>Onde você se encaixa</h3><p class="hint">${esc(sug)} Marque mais de um módulo para criar uma ponte entre ilhas.</p>
   ${r.mods.slice().sort((p,q)=>p.m.n-q.m.n).map(x=>`<label class="nv-mod" style="--c:var(--m${x.m.n})"><input type="checkbox" data-nvm="${x.m.n}" ${x.pick?'checked':''}><span class="nm">${pad(x.m.n)} ${esc(x.m.nome)}</span><span class="pc">${Math.round(x.share*100)}%</span><span class="nv-bar"><i style="width:${Math.round(x.s/mxs*100)}%"></i></span></label>${x.terms.length&&x.s>0?`<p class="nv-note" style="margin:-4px 0 6px 30px">${esc(x.terms.join(', '))}</p>`:''}`).join('')}
-  <h3>Afinidades emergentes</h3>${r.aff.length?`<p class="hint">Calculadas a partir dos termos que já ligam artistas na rede. Ajuste o tipo e a justificativa antes de ${ADM.on?'incluir':'enviar'}.</p><ul class="nv-aff">${r.aff.map((x,i)=>`<li style="--c:var(--m${x.nd.mods[0]})"><input type="checkbox" id="nva${i}" data-nva="${i}" ${x.on?'checked':''}><label for="nva${i}" class="who">${esc(x.nd.a.nome)}</label><select data-nvt="${i}" aria-label="Tipo da afinidade com ${esc(x.nd.a.nome)}">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${k===x.t?'selected':''}>${v.n}</option>`).join('')}</select><span class="why">${esc(x.why)}</span><span class="nv-bar" style="grid-column:2/-1"><i style="width:${Math.round(x.s2/r.mx*100)}%"></i></span><textarea data-nvj="${i}" aria-label="Justificativa da afinidade com ${esc(x.nd.a.nome)}">${esc(x.j)}</textarea></li>`).join('')}</ul>`:'<p class="hint">Nenhuma afinidade com força suficiente. O artista entra na ilha sem conexões, e afinidades podem ser incluídas depois.</p>'}`;
+  <h3>Afinidades emergentes</h3>${r.aff.length?`<p class="hint">Calculadas a partir dos termos que já ligam artistas na rede. Ajuste o tipo e a justificativa antes de se lançar.</p><ul class="nv-aff">${r.aff.map((x,i)=>`<li style="--c:var(--m${x.nd.mods[0]})"><input type="checkbox" id="nva${i}" data-nva="${i}" ${x.on?'checked':''}><label for="nva${i}" class="who">${esc(x.nd.a.nome)}</label><select data-nvt="${i}" aria-label="Tipo da afinidade com ${esc(x.nd.a.nome)}">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${k===x.t?'selected':''}>${v.n}</option>`).join('')}</select><span class="why">${esc(x.why)}</span><span class="nv-bar" style="grid-column:2/-1"><i style="width:${Math.round(x.s2/r.mx*100)}%"></i></span><textarea data-nvj="${i}" aria-label="Justificativa da afinidade com ${esc(x.nd.a.nome)}">${esc(x.j)}</textarea></li>`).join('')}</ul>`:'<p class="hint">Nenhuma afinidade com força suficiente. Você entra na ilha sem conexões por enquanto.</p>'}
+  <p class="nv-note">Sua inscrição fica na rede por 3 meses e sai sozinha ao fim do prazo.</p>`;
   $('#nvAct').hidden=false;this.sync()},
  sync(){$('#nvAdd').disabled=!document.querySelector('#nvRes [data-nvm]:checked')},
- uid(nome){const b='n-'+(EMERGE.norm(nome).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'artista');let id=b,i=2;const taken=x=>byId[x]||ADM.insc.some(y=>y.a.id===x)||ADM.aprov.some(y=>y.a.id===x);while(taken(id))id=b+'-'+i++;return id},
+ uid(nome){const b='n-'+(EMERGE.norm(nome).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'artista');let id=b,i=2;while(byId[id]||ME.insc.some(y=>y.a.id===id))id=b+'-'+i++;return id},
  async add(){if(!this.res)return;const g=this.gate();if(g){this.err(g);return}
   const d=this.draft(),mods=[...document.querySelectorAll('#nvRes [data-nvm]:checked')].map(x=>+x.dataset.nvm).sort();if(!mods.length){this.err('Escolha ao menos um módulo.');return}
   const id=this.uid(d.nome),a=STORE.clean({...d,id,mod:mods,novo:{data:new Date().toLocaleDateString('pt-BR')}});if(!a){this.err('Revise os campos: nome e módulo são obrigatórios.');return}
   const conns=[...document.querySelectorAll('#nvRes [data-nva]:checked')].map(x=>{const i=+x.dataset.nva,r=this.res.aff[i];return STORE.cleanC({a:id,b:r.nd.id,tipo:$(`[data-nvt="${i}"]`).value,j:$(`[data-nvj="${i}"]`).value.trim()||r.j,origem:'sugerida'})}).filter(Boolean);
-  const file=ADM.on&&ADM.assets&&$('#nvFile').files[0];$('#nvAdd').disabled=true;this.err('');
-  try{if(ADM.on){const dias=+$('#nvDur').value||0;const ok=await STORE.addDirect(a,conns,dias);if(ok===false)this.err('Incluído nesta visita, mas o navegador não permitiu guardar.')}
-   else{a.prov={ate:Date.now()+ADM.cfg.dias*DAY};delete a.novo;await STORE.inscrever({...a,prov:undefined},conns)}}
-  catch(e){$('#nvAdd').disabled=false;this.err('Não foi possível guardar. Verifique sua conexão e tente de novo.');return}
-  let n=byId[id];if(!n)[n]=graft([a],conns,true);if(file&&n)STORE.setImg(id,file).catch(()=>{});this.reset();closeDrawers();this.list();this.role();if(!n)return;
+  $('#nvAdd').disabled=true;this.err('');delete a.novo;let j;
+  try{j=await STORE.inscrever(a,conns,$('#nvSite').value)}
+  catch(e){$('#nvAdd').disabled=false;this.err(e.msg||'Não foi possível guardar. Verifique sua conexão e tente de novo.');return}
+  const fid=j.id||id;if(fid!==id){a.id=fid;for(const c of conns)c.a=fid}a.prov={ate:j.expira||Date.now()+PRAZO*DAY};
+  let n=byId[fid];if(!n)[n]=graft([a],conns,true);ME.mine={a,expira:a.prov.ate,criado:Date.now(),conns};this.reset();closeDrawers();this.role();if(!n)return;
   setTimeout(()=>fitBox([n,...n.nb],false,1.1),250);setTimeout(()=>openArtist(n.id),2600)},
  reset(){$('#nvForm').reset();$('#nvRes').innerHTML='';$('#nvAct').hidden=true;this.res=null;this.err('')},
- list(){const xs=DATA?DATA.artistas.filter(a=>a.novo&&!a.prov):[];$('#nvList').innerHTML=xs.length?xs.map(a=>`<li><button class="go" data-go="${esc(a.id)}" style="--c:var(--m${a.mod[0]})">${esc(a.nome)}</button></li>`).join(''):'<li class="nv-note">Nenhum ainda.</li>'},
- async names(uids){try{if(ADM.user&&uids.length){const ps=await ADM.user.profiles(uids);return ps||{}}}catch(e){}return{}},
- durSel(cls,data,cur){const o=[[0,'permanente'],[7,'7 dias'],[30,'30 dias'],[90,'90 dias'],[180,'180 dias'],[365,'1 ano']];return`<select class="${cls}" ${data} aria-label="Tempo na rede">${cur===-1?'<option value="-1" selected>prazo atual</option>':''}${o.map(([v,t])=>`<option value="${v}" ${v===cur?'selected':''}>${t}</option>`).join('')}</select>`},
- async admin(){if(!ADM.on||STORE.mode!=='db'){$('#admInsc').innerHTML='<li class="nv-note">Disponível com o banco da cartografia.</li>';return}const now=Date.now();
-  const ins=ADM.insc.slice().sort((p,q)=>q.criado-p.criado),ps=await this.names(ins.map(x=>x.uid));
-  $('#admInscN').textContent=ins.filter(x=>x.expira>now).length;
-  $('#admInsc').innerHTML=ins.length?ins.map(x=>{const ok=x.expira>now,who=(ps[x.uid]&&ps[x.uid].name)||'';return`<li class="adm-it" data-uid="${esc(x.uid)}"><div><button class="go" data-go="${esc(x.a.id)}" style="--c:var(--m${x.a.mod[0]})" ${ok?'':'disabled'}>${esc(x.a.nome)}</button><span class="nv-note"> ${x.a.mod.map(pad).join(' + ')}${who?', enviado por '+esc(who):''}, em ${fmtD(x.criado)}. ${ok?'Na rede até '+fmtD(x.expira):'Expirada em '+fmtD(x.expira)}.</span></div>
-   <div class="adm-row"><label class="nv-note">Aprovar por ${this.durSel('','data-dur',0)}</label><button class="btn sm pri" data-ap="${esc(x.uid)}">Aprovar</button><button class="btn sm" data-px="${esc(x.uid)}">Mais 30 dias</button><button class="btn sm" data-rj="${esc(x.uid)}">Recusar</button></div></li>`}).join(''):'<li class="nv-note">Nenhuma inscrição.</li>';
-  const ap=ADM.aprov.slice().sort((p,q)=>(q.criado||0)-(p.criado||0));
-  $('#admAprov').innerHTML=ap.length?ap.map(x=>{const ok=!x.expira||x.expira>now;return`<li class="adm-it"><div><button class="go" data-go="${esc(x.a.id)}" style="--c:var(--m${x.a.mod[0]})" ${ok?'':'disabled'}>${esc(x.a.nome)}</button><span class="nv-note"> ${x.expira?(ok?'até '+fmtD(x.expira):'expirado em '+fmtD(x.expira)):'permanente'}</span></div><div class="adm-row"><label class="nv-note">Manter por ${this.durSel('','data-pa="'+esc(x.a.id)+'"',x.expira?-1:0)}</label><button class="btn sm" data-rm2="${esc(x.a.id)}">Remover</button></div></li>`}).join(''):'<li class="nv-note">Nenhum ainda.</li>'},
- cfgForm(){const c=ADM.cfg;$('#cfDias').value=c.dias;$('#cfLimN').value=c.limN;$('#cfLimD').value=c.limDias;$('#cfAberto').checked=c.aberto},
- imgCount(){const n=N.filter(x=>x.a.img&&x.a.img.src).length;$('#admImgN').textContent=`${n} de ${N.length} artistas com imagem da obra.`},
  qr(){const c=$('#qrC');if(!c||typeof qrcode!=='function')return;const q=qrcode(0,'M');q.addData(INSC_URL);q.make();const n=q.getModuleCount(),s=8,m=4,W=(n+m*2)*s;c.width=W;c.height=W;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,W);g.fillStyle='#000';for(let r=0;r<n;r++)for(let k=0;k<n;k++)if(q.isDark(r,k))g.fillRect((k+m)*s,(r+m)*s,s,s);$('#qrUrl').textContent=INSC_URL}};
 $('#nvForm').addEventListener('submit',ev=>{ev.preventDefault();NV.read()});
 $('#nvRes').addEventListener('change',ev=>{if(ev.target.matches('[data-nvm]'))NV.sync()});
 $('#nvAdd').onclick=()=>NV.add();$('#nvLimpar').onclick=()=>NV.reset();
-$('#nvWithdraw').onclick=async()=>{const b=$('#nvWithdraw');if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar: retirar inscrição';return}b.disabled=true;try{await STORE.recusar(ADM.uid)}catch(e){$('#nvMineT').textContent='Não foi possível retirar a inscrição.'}b.disabled=false;b.dataset.armed='';b.textContent='Retirar minha inscrição'};
-$('#nvCopy').onclick=async()=>{const xs=DATA.artistas.filter(a=>a.novo&&!a.prov),ids=new Set(xs.map(a=>a.id)),t=JSON.stringify({artistas:xs,conexoes:DATA.conexoes.filter(c=>ids.has(c.a)||ids.has(c.b))},null,1);try{await navigator.clipboard.writeText(t);$('#nvCopyMsg').textContent='Dados copiados.'}catch(e){$('#nvCopyMsg').textContent='O navegador não permitiu copiar.'}};
+$('#nvWithdraw').onclick=async()=>{const b=$('#nvWithdraw');if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar: sair da rede';return}b.disabled=true;try{await STORE.retirar();ME.mine=null;NV.role()}catch(e){$('#nvMineT').textContent='Não foi possível retirar a inscrição.'}b.disabled=false;b.dataset.armed='';b.textContent='Sair da rede'};
 $('#qrCopy').onclick=async()=>{try{await navigator.clipboard.writeText(INSC_URL);$('#qrMsg').textContent='Link copiado.'}catch(e){$('#qrMsg').textContent='O navegador não permitiu copiar; selecione o link acima.'}};
-$('#qrSave').onclick=()=>{const c=$('#qrC');if(ADM.dl){c.toBlob(async b=>{try{await ADM.dl.save({filename:'cartografia-inscricao-qr.png',data:b});$('#qrMsg').textContent='QR code salvo.'}catch(e){$('#qrMsg').textContent='O download não foi concluído.'}},'image/png');return}if(STATIC){const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='cartografia-inscricao-qr.png';document.body.appendChild(a);a.click();a.remove();$('#qrMsg').textContent='QR code baixado.';return}$('#qrMsg').textContent='Para salvar, toque e segure o QR code, ou faça uma captura de tela.'};
-if(navigator.share){const b=$('#qrShare');b.hidden=false;b.onclick=async()=>{try{await navigator.share({title:'Cartografia de Afinidades',text:'Inscreva-se na Cartografia de Afinidades, uma rede de artistas de arte e tecnologia.',url:INSC_URL})}catch(e){if(e&&e.name!=='AbortError')$('#qrMsg').textContent='Não foi possível abrir o compartilhamento; use Copiar link.'}}}
+$('#qrSave').onclick=()=>{const c=$('#qrC');if(ME.dl){c.toBlob(async b=>{try{await ME.dl.save({filename:'cartografia-inscricao-qr.png',data:b});$('#qrMsg').textContent='QR code salvo.'}catch(e){$('#qrMsg').textContent='O download não foi concluído.'}},'image/png');return}if(STATIC){const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='cartografia-inscricao-qr.png';document.body.appendChild(a);a.click();a.remove();$('#qrMsg').textContent='QR code baixado.';return}$('#qrMsg').textContent='Para salvar, toque e segure o QR code, ou faça uma captura de tela.'};
+if(navigator.share){const b=$('#qrShare');b.hidden=false;b.onclick=async()=>{try{await navigator.share({title:'Cartografia de Afinidades',text:'Lance-se na Cartografia de Afinidades, uma rede viva de artistas de arte e tecnologia.',url:INSC_URL})}catch(e){if(e&&e.name!=='AbortError')$('#qrMsg').textContent='Não foi possível abrir o compartilhamento; use Copiar link.'}}}
 $('#nvConv').addEventListener('toggle',()=>{if($('#nvConv').open)NV.qr()});
-if(STATIC){$('#nvForm').hidden=true;$('#nvStatic').hidden=false;$('#nvGo').href=INSC_URL;$('#nvTitle').textContent='Faça parte da rede';$('#nvIntro').textContent='Artistas de arte e tecnologia podem se inscrever na cartografia. A inscrição aparece na rede por um prazo e fica de forma permanente com aprovação da curadoria.'}
-$('#cfSave').onclick=async()=>{const c={dias:Math.max(1,Math.min(365,+$('#cfDias').value||30)),limN:Math.max(0,Math.min(999,+$('#cfLimN').value||0)),limDias:Math.max(1,Math.min(365,+$('#cfLimD').value||7)),aberto:$('#cfAberto').checked};
- try{await STORE.db.doc('config/geral').set(c);ADM.cfg=c;$('#cfMsg').textContent='Regras salvas.'}catch(e){$('#cfMsg').textContent='Não foi possível salvar as regras.'}};
-$('#admArea').addEventListener('click',async ev=>{const b=ev.target.closest('button');if(!b)return;const run=async f=>{b.disabled=true;try{await f()}catch(e){$('#admMsg').textContent='A ação não foi concluída. Tente de novo.'}b.disabled=false};
- if(b.dataset.ap){const sel_=b.closest('.adm-it').querySelector('[data-dur]');await run(()=>STORE.aprovar(b.dataset.ap,+sel_.value||0));$('#admMsg').textContent='Inscrição aprovada.'}
- else if(b.dataset.px)await run(()=>STORE.prazoInsc(b.dataset.px,30));
- else if(b.dataset.rj){if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar recusa';return}await run(()=>STORE.recusar(b.dataset.rj))}
- else if(b.dataset.rm2){if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar remoção';return}await run(()=>STORE.remove(b.dataset.rm2))}});
-$('#admArea').addEventListener('change',async ev=>{const s=ev.target.closest('[data-pa]');if(!s||s.value==='-1')return;try{await STORE.prazoArt(s.dataset.pa,+s.value);$('#admMsg').textContent='Prazo atualizado.'}catch(e){$('#admMsg').textContent='Não foi possível mudar o prazo.'}});
-$('#admImgs').onchange=async ev=>{const fs=[...ev.target.files];if(!fs.length||!ADM.assets)return;const key=s=>EMERGE.norm(s).replace(/[^a-z0-9]+/g,'');const map=new Map();for(const n of N){map.set(key(n.id),n);map.set(key(n.a.nome),n)}
- let ok=0;const miss=[];$('#admImgMsg').textContent='Enviando…';for(const f of fs){const n=map.get(key(f.name.replace(/\.[^.]+$/,'')));if(!n||!/^image\//.test(f.type)){miss.push(f.name);continue}try{await STORE.setImg(n.id,f);ok++}catch(e){miss.push(f.name)}}
- $('#admImgMsg').textContent=`${ok} imagem(ns) aplicada(s).`+(miss.length?` Sem correspondência: ${miss.join(', ')}.`:'');ev.target.value=''};
-$('#bAdd').onclick=()=>{['index','about','ajustes'].forEach(i=>$('#'+i).classList.remove('on'));const d=$('#novo');d.classList.toggle('on');syncAdd();if(d.classList.contains('on')){NV.qr();setTimeout(()=>{const f=$('#nvNome');if(f&&!$('#nvForm').hidden)f.focus()},320)}};
-$('#prof').addEventListener('click',async ev=>{const b=ev.target.closest('[data-rm]');if(b){if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar remoção';return}
-  b.disabled=true;const id=b.dataset.rm;try{await STORE.remove(id)}catch(e){b.disabled=false;b.textContent='Não foi possível remover';return}ungraft(id);closePanel();return}
- const di=ev.target.closest('[data-delimg]');if(di){di.disabled=true;try{await STORE.delImg(di.dataset.delimg)}catch(e){di.disabled=false}}});
-$('#prof').addEventListener('change',async ev=>{const f=ev.target.closest('[data-upimg]');if(!f||!f.files[0])return;const st=$('#upMsg');st.textContent='Enviando imagem…';try{await STORE.setImg(f.dataset.upimg,f.files[0]);}catch(e){const s2=$('#upMsg');if(s2)s2.textContent='Não foi possível enviar a imagem.'}});
+$('#bAdd').onclick=()=>{['index','about','ajustes'].forEach(i=>$('#'+i).classList.remove('on'));const d=$('#novo');d.classList.toggle('on');syncAdd();if(d.classList.contains('on')){NV.role();NV.qr();setTimeout(()=>{const f=$('#nvNome');if(f&&!$('#nvForm').hidden)f.focus()},320)}};
+NV.role();
 function profExtra(a){let h='';
- if(a.prov)h+=`<p class="nv-note">Inscrição recebida pela rede. Visível até ${fmtD(a.prov.ate)}, aguardando aprovação da curadoria. Módulo e afinidades sugeridos pela rede.</p>`;
- else if(a.novo)h+=`<p class="nv-note">Incluído na cartografia${a.novo.data?' em '+esc(a.novo.data):''}${a.novo.expira?', na rede até '+fmtD(a.novo.expira):''}. Módulo e afinidades sugeridos pela rede e revisados na inclusão.</p>`;
- if(ADM.on&&ADM.assets&&STORE.mode==='db')h+=`<div class="rmv"><label class="btn">${a.img&&a.img.src?'Trocar':'Enviar'} imagem da obra<input type="file" accept="image/*" data-upimg="${esc(a.id)}" hidden></label>${ADM.imgs[a.id]?`<button class="btn" data-delimg="${esc(a.id)}">Tirar imagem</button>`:''}</div><p class="nv-note" id="upMsg" aria-live="polite"></p>`;
- if(ADM.on&&(a.novo||a.prov))h+=`<div class="rmv"><button class="btn" data-rm="${esc(a.id)}">${a.prov?'Recusar inscrição':'Remover da cartografia'}</button></div>`;
+ if(a.prov)h+=`<p class="nv-note">Artista que se lançou na rede. Visível até ${fmtD(a.prov.ate)}. Módulo e afinidades sugeridos pela rede.</p>`;
+ else if(a.novo)h+=`<p class="nv-note">Incluído na cartografia${a.novo.data?' em '+esc(a.novo.data):''}${a.novo.expira?', na rede até '+fmtD(a.novo.expira):''}.</p>`;
  return h}
 
 resize();requestAnimationFrame(frame);

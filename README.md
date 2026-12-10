@@ -7,4 +7,8 @@ Rede interativa de artistas de arte e tecnologia em cinco módulos, ligados por 
 - `data/fontes-imagens.json`: páginas candidatas para a imagem de cada obra.
 - `tools/imagens.py` e `.github/workflows/imagens.yml`: rotina que baixa as imagens para `img/` e gera `data/imagens-ok.json` e `data/imagens-relatorio.json`.
 
-As inscrições de novos artistas acontecem no site da Claude; o botão + leva até lá.
+- `api/inscricoes.js`: função da Vercel que recebe as inscrições. Cada inscrição fica 90 dias e sai sozinha. Um IP mantém uma inscrição ativa por vez (guardado só como hash), o mesmo nome não entra duas vezes e há um teto de 40 inscrições por dia.
+
+## Ativar as inscrições
+
+As inscrições precisam de um banco Upstash Redis ligado ao projeto na Vercel (aba Storage). A função lê as variáveis `KV_REST_API_URL` e `KV_REST_API_TOKEN` (ou `UPSTASH_REDIS_REST_URL` e `UPSTASH_REDIS_REST_TOKEN`). Sem elas, o site funciona e o painel avisa que as inscrições ainda não estão abertas.
