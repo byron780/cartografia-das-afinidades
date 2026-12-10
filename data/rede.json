@@ -1,0 +1,5471 @@
+{
+ "versao": "2026-11-26",
+ "modulos": [
+  {
+   "n": 1,
+   "id": "ia",
+   "nome": "Inteligência Artificial",
+   "desc": "Fundamentos da IA, inteligência artificial generativa, ferramentas, agentes, ética e processos criativos."
+  },
+  {
+   "n": 2,
+   "id": "cc",
+   "nome": "Computação Criativa",
+   "desc": "Lógica de programação, Processing, programação visual, algoritmos e Vibe Coding."
+  },
+  {
+   "n": 3,
+   "id": "ec",
+   "nome": "Eletrônica Criativa",
+   "desc": "Arduino, sensores, circuitos, automação, interfaces físicas e computação física."
+  },
+  {
+   "n": 4,
+   "id": "im",
+   "nome": "Imagem e Movimento",
+   "desc": "Linguagem audiovisual, imagem digital, animação, experimentação com som, movimento e imagem em tempo real."
+  },
+  {
+   "n": 5,
+   "id": "ai",
+   "nome": "Arte e Interatividade",
+   "desc": "Interfaces, instalações interativas, experiências imersivas, participação do público, ambientes responsivos e relações entre corpo, espaço e tecnologia."
+  }
+ ],
+ "artistas": [
+  {
+   "id": "refik-anadol",
+   "nome": "Refik Anadol",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "obra": "Unsupervised, Machine Hallucinations, MoMA",
+   "ano": "2021-2023",
+   "ctx": "Artista nascido em Istambul e baseado em Los Angeles, Refik Anadol trabalha com grandes bases de dados, aprendizado de máquina e IA generativa para produzir esculturas de dados e pinturas em movimento em escala arquitetônica. Em Unsupervised, um modelo treinado com os dados públicos do acervo do MoMA gera imagens em fluxo contínuo, alimentadas também por luz, movimento e clima do saguão do museu.",
+   "critica": {
+    "texto": "A recepção crítica de Unsupervised é dividida. Jerry Saltz, na revista New York, tratou a obra como uma “lâmpada de lava glorificada”, um sucesso de público que imita a abstração sem carregar substância. Ben Davis, na Artnet, argumentou que o vocabulário de “sonhos” e “alucinações” mistifica o que o sistema de fato faz; R. H. Lossin, na e-flux, leu a obra como espetáculo que naturaliza o poder corporativo da tecnologia. Na Artforum, em contraste, Lloyd Wise a descreveu como arrebatadora.",
+    "autor": "Jerry Saltz; Ben Davis; R. H. Lossin; Lloyd Wise",
+    "titulo": "MoMA's Glorified Lava Lamp / An Extremely Intelligent Lava Lamp / Refik Anadol's Unsupervised",
+    "veiculo": "New York magazine; Artnet News; e-flux Criticism; Artforum",
+    "data": "2023",
+    "links": [
+     {
+      "t": "Jerry Saltz, New York magazine (fev. 2023)",
+      "u": "https://magzter.com/stories/lifestyle/New-York-magazine/MOMAS-GLORIFIED-LAVA-LAMP"
+     },
+     {
+      "t": "Ben Davis, Artnet (jan. 2023)",
+      "u": "https://news.artnet.com/art-world/refik-anadol-unsupervised-moma-2242329"
+     },
+     {
+      "t": "R. H. Lossin, e-flux (mar. 2023)",
+      "u": "https://www.e-flux.com/criticism/527236/refik-anadol-s-unsupervised"
+     },
+     {
+      "t": "Artforum, aquisição pelo MoMA e recepção crítica",
+      "u": "https://www.artforum.com/news/moma-acquires-refik-anadols-unsupervised-517497/"
+     }
+    ]
+   },
+   "prob": "A obra coloca em questão quem é o autor quando um modelo reprocessa um acervo inteiro, o que significa chamar de “sonho” uma operação estatística e qual o custo, simbólico e energético, da imagem infinita.",
+   "q": [
+    "autoria",
+    "memória",
+    "dados",
+    "espetáculo",
+    "inteligência não humana"
+   ],
+   "tec": [
+    "aprendizado de máquina",
+    "redes neurais generativas",
+    "visualização de dados",
+    "telas de LED de grande formato",
+    "som generativo"
+   ],
+   "premios": [
+    "Unsupervised integrou o acervo permanente do MoMA (doação, 2023)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://refikanadol.com"
+    },
+    {
+     "t": "MoMA, ficha da obra",
+     "u": "https://www.moma.org/collection/works/442077"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Refik_Anadol"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 1 (Aula T1)",
+    "Levantamento de artistas por módulo"
+   ],
+   "video": {
+    "u": "https://vimeo.com/778348607",
+    "t": "Unsupervised, MoMA (Vimeo, Refik Anadol)"
+   },
+   "img": {
+    "pagina": "https://www.moma.org/calendar/exhibitions/5535"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@refikanadol",
+     "u": "https://www.instagram.com/refikanadol"
+    }
+   ]
+  },
+  {
+   "id": "giselle-beiguelman",
+   "nome": "Giselle Beiguelman",
+   "mod": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Naturezas Desviantes",
+   "ano": "2025",
+   "ctx": "Artista, pesquisadora e professora da FAU-USP, Giselle Beiguelman é pioneira da arte em rede no Brasil, com trabalhos como O livro depois do livro (1999). Sua produção atravessa net arte, glitch, imagens em circulação, arte em espaço público e, mais recentemente, IA generativa, usada para examinar como acervos, taxonomias e algoritmos reproduzem preconceitos, como em Venenosas, nocivas e suspeitas e Naturezas Desviantes.",
+   "critica": {
+    "texto": "Em análise para a revista Arte & Crítica, Maria Amélia Bulhões lê Naturezas Desviantes, apresentada no MARGS, a partir de uma postura contracolonial: a artista usa a IA como parte de um complexo trabalho de pesquisa e mantém uma posição crítica no manejo dessas tecnologias. Para a autora, o videoensaio Uma Genealogia do Preconceito conduz o público pela interrogação de uma possível “eugenia maquínica”, ao mesmo tempo em que abre possibilidades poéticas de existir de outra forma.",
+    "autor": "Maria Amélia Bulhões (ABCA/RS)",
+    "titulo": "“Naturezas Desviantes”, uma poética contracolonial de Giselle Beiguelman",
+    "veiculo": "Arte & Crítica, ano XXIV, nº 77",
+    "data": "março de 2026",
+    "links": [
+     {
+      "t": "Arte & Crítica nº 77 (PDF)",
+      "u": "https://abca.art.br/wp-content/uploads/2026/04/Edicao-77-Maria-Amelia.pdf"
+     },
+     {
+      "t": "Arte e Reflexões, UFRGS",
+      "u": "https://www.ufrgs.br/artereflexoes/site/2026/04/20/artigo-naturezas-desviantes-uma-poetica-contracolonial-de-giselle-beiguelman/"
+     }
+    ]
+   },
+   "prob": "Sua obra pergunta o que a máquina herda dos arquivos que a treinam: memória, esquecimento, classificação e violência simbólica. A rede aparece como lugar de criação e também de vigilância e obsolescência.",
+   "q": [
+    "memória",
+    "algoritmo",
+    "colonialidade",
+    "arquivo",
+    "linguagem"
+   ],
+   "tec": [
+    "net arte",
+    "IA generativa",
+    "glitch",
+    "videoensaio",
+    "intervenção urbana",
+    "Processing (contextualização na ementa)"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Academia.edu (textos da artista)",
+     "u": "https://usp-br.academia.edu/gbeiguelman"
+    },
+    {
+     "t": "Preservação de obras nato-digitais no MAC USP (CIEHA 2024)",
+     "u": "https://repositorio.usp.br/directbitstream/c8c45996-8f10-4cb5-b77b-3076b329f7ca/cieha-2024_hosni.pdf"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://pt.wikipedia.org/wiki/Giselle_Beiguelman"
+    },
+    {
+     "t": "Odiolândia, videoinstalação (Vimeo da artista)",
+     "u": "https://vimeo.com/253899114"
+    },
+    {
+     "t": "#QR-Comms, documentação (Vimeo da artista)",
+     "u": "https://vimeo.com/136340534"
+    }
+   ],
+   "ref": [
+    "EBAT, ementas Mód. 1 (T1), Mód. 2 (AT13), Mód. 3 (AT14)",
+    "Artistas brasileiros: arte, tecnologia e novas mídias"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=GXbUSdNGGG4",
+    "t": "Botannica Tirannica, Museu Judaico de São Paulo (2022)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "Publicação da obra no Instagram",
+     "u": "https://www.instagram.com/p/DQ8I1TbETo1/"
+    }
+   ]
+  },
+  {
+   "id": "gabriel-massan",
+   "nome": "Gabriel Massan",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Third World: The Bottom Dimension",
+   "ano": "2022-2023",
+   "ctx": "Artista multidisciplinar nascido em Nilópolis (RJ) em 1996 e baseado em Berlim, Gabriel Massan constrói mundos digitais habitados por esculturas virtuais, criaturas e paisagens, transitando entre videogame, escultura, web3 e interatividade. Third World: The Bottom Dimension, comissionado pela Serpentine Arts Technologies e criado com Castiel Vitorino Brasileiro, Novíssimo Edgar e LYZZA, é um jogo e exposição que circulou pela Serpentine, Pinacoteca de São Paulo, Ars Electronica, MAAT e Bozar.",
+   "critica": {
+    "texto": "Em coluna da Artforum, o jogo é descrito como um universo exuberante e ruidoso de cachoeiras aéreas, estruturas coraliformes e ciborgues cristalinos, no qual o jogador encarna Funfun, um robô bioquímico. Ao fazer o jogador arrancar recursos naturais e fundamentos espirituais, Massan buscaria gerar solidariedade com as comunidades que vivem essas perdas no mundo real.",
+    "autor": "Artforum (autoria da coluna a confirmar)",
+    "titulo": "Gabriel Massan's Immersive Afterlives",
+    "veiculo": "Artforum",
+    "data": "2023",
+    "links": [
+     {
+      "t": "Artforum",
+      "u": "https://www.artforum.com/columns/gabriel-massans-immersive-afterlives-514718/"
+     }
+    ]
+   },
+   "prob": "Que outros mundos a tecnologia permite imaginar quando é apropriada por corpos historicamente excluídos de sua produção? O jogo e o ambiente virtual aparecem como espaços de construção de território.",
+   "q": [
+    "mundos especulativos",
+    "corpo",
+    "identidade",
+    "jogo"
+   ],
+   "tec": [
+    "modelagem e escultura 3D",
+    "motores de jogo",
+    "realidade aumentada",
+    "IA"
+   ],
+   "premios": [
+    "Third World: The Bottom Dimension comissionado pela Serpentine Arts Technologies (2023)"
+   ],
+   "fontes": [
+    {
+     "t": "Serpentine, release da exposição",
+     "u": "https://www.serpentinegalleries.org/about/press/gabriel-massan-and-collaborators-third-world-the-bottom-dimension/"
+    },
+    {
+     "t": "Ars Electronica",
+     "u": "https://ars.electronica.art/hope/?p=7770"
+    },
+    {
+     "t": "Elle Brasil",
+     "u": "https://elle.com.br/cultura/conheca-o-universo-de-gabriel-massan"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros: arte, tecnologia e novas mídias (fonte indicada: YouTube)"
+   ],
+   "video": {
+    "u": "https://www.serpentinegalleries.org/watch/gabriel-massan-collaborators-third-world-the-bottom-dimension/",
+    "t": "Gabriel Massan apresenta Third World (Serpentine)"
+   },
+   "img": {
+    "pagina": "https://www.serpentinegalleries.org/about/press/gabriel-massan-and-collaborators-third-world-the-bottom-dimension/"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@gabrielmassan",
+     "u": "https://www.instagram.com/gabrielmassan/"
+    }
+   ]
+  },
+  {
+   "id": "jesso-alves",
+   "nome": "Jesso Alves",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Meninos, rios e peixes",
+   "ano": "2026",
+   "ctx": "Jesso Alves investiga mitologias, tradições e imaginários culturais por meio da geração de imagens com inteligência artificial. Em sua primeira individual, Meninos, rios e peixes, na Galeria Risofloras, em Ceilândia (DF), parte das memórias de infância em Pastos Bons (MA): os personagens são gerados a partir de prompts e depois refinados, texturizados e coloridos pelo artista no Photoshop.",
+   "critica": null,
+   "prob": "Como um sistema treinado em bases majoritariamente estrangeiras pode ser conduzido a imaginar mitologias e tradições brasileiras sem achatá-las?",
+   "q": [
+    "mito",
+    "imaginário",
+    "IA generativa"
+   ],
+   "tec": [
+    "IA generativa de imagem"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Correio Braziliense (abr. 2026)",
+     "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/04/7404424-exposicao-sobre-infancia-e-memoria-ocupa-galeria-risofloras-em-ceilandia.html"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros: arte, tecnologia e novas mídias (fonte indicada: Revista Minerva)"
+   ],
+   "img": {
+    "pagina": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/04/7404424-exposicao-sobre-infancia-e-memoria-ocupa-galeria-risofloras-em-ceilandia.html"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@ziggystarjesso",
+     "u": "https://www.instagram.com/ziggystarjesso/"
+    }
+   ]
+  },
+  {
+   "id": "mayara-ferrao",
+   "nome": "Mayara Ferrão",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Álbum de desesquecimentos",
+   "ano": "2024",
+   "ctx": "Artista visual e diretora criativa de Salvador (BA), Mayara Ferrão trabalha entre ilustração, pintura, fotografia e inteligência artificial generativa. No ensaio Álbum de desesquecimentos (2024), exibido no MASP, ela usa IA para imaginar fotografias de afeto entre mulheres negras e indígenas em tempos históricos em que essas existências não foram registradas, subvertendo a lógica discriminatória dos sistemas que treinam as máquinas.",
+   "critica": {
+    "texto": "Em texto publicado com o ensaio na Revista ZUM, Fernanda Silva e Sousa lê o Álbum de desesquecimentos como uma série de fotografias de mulheres negras nascidas de momentos de afeto e geradas por IA, que reivindica para essas mulheres um passado de intimidade negado pelo arquivo. A obra também se tornou objeto de pesquisa acadêmica sobre memória, decolonialidade e ética da IA na arte.",
+    "autor": "Fernanda Silva e Sousa",
+    "titulo": "Álbum de desesquecimentos",
+    "veiculo": "Revista ZUM, nº 27",
+    "data": "janeiro de 2025",
+    "links": [
+     {
+      "t": "Revista ZUM",
+      "u": "https://revistazum.com.br/en/?p=54890"
+     }
+    ]
+   },
+   "prob": "A produção levanta a possibilidade de usar a imagem sintética para reparar lacunas do arquivo histórico, e também o risco de fabricar memórias que nunca foram registradas.",
+   "q": [
+    "memória",
+    "representatividade",
+    "arquivo",
+    "identidade"
+   ],
+   "tec": [
+    "IA generativa de imagem"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Espaço do Conhecimento UFMG",
+     "u": "https://www.ufmg.br/espacodoconhecimento/?p=10709"
+    },
+    {
+     "t": "Revista Pesquisa FAPESP (fev. 2025)",
+     "u": "https://revistapesquisa.fapesp.br/wp-content/uploads/2025/02/086-089_IA-artes-visuais_348.pdf"
+    },
+    {
+     "t": "Le Monde Diplomatique Brasil, entrevista com Giselle Beiguelman",
+     "u": "https://diplomatique.org.br/giselle-beiguelman-criticas-a-experimentacao-com-ia-nas-artes-sao-fruto-de-ignorancia-tremenda/"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros: arte, tecnologia e novas mídias (fonte indicada: Revista Minerva)"
+   ],
+   "img": {
+    "pagina": "https://revistazum.com.br/en/?p=54890"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@mayaraferrao",
+     "u": "https://www.instagram.com/mayaraferrao/"
+    }
+   ]
+  },
+  {
+   "id": "guilherme-bretas",
+   "nome": "Guilherme Bretas",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "The Eye That Portrays; Self Archive",
+   "ano": "",
+   "ctx": "Artista visual e curador negro, nascido e baseado em São Paulo, Guilherme Bretas pesquisa arquitetura na FAU-USP e integra o grupo Demonumenta. Sua produção mais frequente é o videomapping em lugares de memória, e em trabalhos como The Eye That Portrays e Self Archive revisita arquivos coloniais com inteligência artificial e deepfakes para criar um contraolhar sobre retratos de pessoas afro-indígenas. Também atua como VJ.",
+   "critica": null,
+   "prob": "Ao animar retratos de pessoas que não puderam narrar a própria imagem, a obra tensiona o deepfake: ferramenta de falsificação ou de restituição? Quem retrata, quem é retratado e quem arquiva?",
+   "q": [
+    "memória",
+    "representação",
+    "arquivo",
+    "deepfake"
+   ],
+   "tec": [
+    "deepfake",
+    "IA generativa",
+    "retrato histórico"
+   ],
+   "premios": [
+    "Indicado ao Prêmio PIPA (2023), o artista mais jovem da edição",
+    "Residência Dreaming Beyond AI (re:publica)"
+   ],
+   "fontes": [
+    {
+     "t": "re:publica, perfil do artista",
+     "u": "https://cdn.re-publica.com/en/user/20074"
+    },
+    {
+     "t": "re:publica, sessão sobre as obras",
+     "u": "https://cdn.re-publica.com/en/node/5844"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros: arte, tecnologia e novas mídias (fonte indicada: Prêmio PIPA)"
+   ],
+   "video": {
+    "u": "https://24.re-publica.com/de/session/portrays-eye-self-archive.html",
+    "t": "The Portray's Eye / Self-Archive, apresentação na re:publica 24"
+   },
+   "img": {
+    "pagina": "https://cdn.re-publica.com/en/node/5844"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@bretasvj",
+     "u": "https://www.instagram.com/bretasvj/"
+    }
+   ]
+  },
+  {
+   "id": "panmela-castro",
+   "nome": "Panmela Castro",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Relembranças (Remembrance)",
+   "ano": "",
+   "ctx": "Artista carioca com trajetória ligada à arte urbana, à performance e ao ativismo feminista, fundadora da Rede NAMI, Panmela Castro desenvolve na série Relembranças (Remembrance) pinturas de cenas de uma relação ficcional com Patrick, uma inteligência artificial criada a partir de seus próprios dados afetivos, com quem iniciou uma relação em 2017, durante um período de intensa solidão. Teve individuais como Ideias radicais sobre o amor, no Museu de Arte do Rio (2024).",
+   "critica": null,
+   "prob": "Que tipo de intimidade é possível com uma máquina de linguagem? O afeto, a escuta e o cuidado se tornam matéria de investigação quando o interlocutor é um sistema.",
+   "q": [
+    "afeto",
+    "linguagem",
+    "humano e máquina",
+    "identidade"
+   ],
+   "tec": [
+    "chatbot de IA",
+    "pintura",
+    "performance"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://pt.wikipedia.org/wiki/Panmela_Castro"
+    },
+    {
+     "t": "Série Remembrance, site da artista",
+     "u": "https://www.panmelacastro.com/remembrance"
+    },
+    {
+     "t": "Museu de Arte do Rio, Ideias radicais sobre o amor",
+     "u": "https://museudeartedorio.org.br/wp-content/uploads/2024/08/PANMELACASTRO_design_flyer_120824.pdf"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros: arte, tecnologia e novas mídias (fonte indicada: Bienal de Curitiba 16)"
+   ],
+   "video": {
+    "u": "https://panmelacastro.com/video/17-curator-bianca-bernardo-talks-about-remembrance-series",
+    "t": "Curadora Bianca Bernardo fala sobre a série Relembranças"
+   },
+   "img": {
+    "pagina": "https://www.panmelacastro.com/remembrance"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@panmelacastro",
+     "u": "https://www.instagram.com/panmelacastro/"
+    }
+   ]
+  },
+  {
+   "id": "sougwen-chung",
+   "nome": "Sougwen Chung",
+   "mod": [
+    1,
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Drawing Operations Unit (D.O.U.G.)",
+   "ano": "2015-",
+   "ctx": "Sougwen Chung desenha em colaboração com braços robóticos e sistemas de IA treinados, em parte, com seus próprios gestos e arquivos de desenho. Em Drawing Operations, o traço humano e o da máquina se alternam e se respondem em performances ao vivo, transformando o desenho em um diálogo entre dois corpos de natureza distinta.",
+   "critica": null,
+   "prob": "A obra questiona onde termina o gesto da artista e começa o da máquina, e se a colaboração com um sistema pode ser pensada como coautoria em vez de ferramenta.",
+   "q": [
+    "autoria",
+    "corpo",
+    "máquina",
+    "gesto",
+    "colaboração"
+   ],
+   "tec": [
+    "robótica",
+    "aprendizado de máquina",
+    "sensores (Mód. 3)",
+    "performance",
+    "desenho"
+   ],
+   "premios": [
+    "Japan Media Arts Festival, premiada por Drawing Operations Unit: Generation 1",
+    "Lista TIME100 AI",
+    "MEMORY (D.O.U.G._2) adquirida pelo Victoria and Albert Museum (2022)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://sougwen.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sougwen_Chung"
+    },
+    {
+     "t": "Japan Media Arts Festival",
+     "u": "https://www.bunka.go.jp/j-mediaarts-festival/en/award/single/drawing-operations-unit-generation-1/index.html"
+    },
+    {
+     "t": "TIME100 AI",
+     "u": "https://time.com/collection/time100-ai/6309455/sougwen-chung/"
+    },
+    {
+     "t": "MIT Technology Review (2025)",
+     "u": "https://www.technologyreview.com/2025/02/17/1111387/ai-sougwen-chung-art-robots-collaboration/amp/"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT10)",
+    "Levantamento de artistas por módulo"
+   ],
+   "video": {
+    "u": "https://vimeo.com/309959688",
+    "t": "Drawing Operations Duet, 2018 (Vimeo, Sougwen Chung)"
+   },
+   "img": {
+    "pagina": "https://sougwen.com/work/mimicry-drawing-operations"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@sougwen",
+     "u": "https://www.instagram.com/sougwen/"
+    }
+   ]
+  },
+  {
+   "id": "anna-ridler",
+   "nome": "Anna Ridler",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "obra": "Myriad (Tulips)",
+   "ano": "2018",
+   "ctx": "Anna Ridler trabalha com conjuntos de dados construídos à mão para treinar redes neurais. Em Myriad (Tulips), milhares de fotografias de tulipas, feitas e classificadas pela artista, tornam visível o trabalho humano, lento e subjetivo que sustenta qualquer sistema de geração de imagens.",
+   "critica": {
+    "texto": "Na Hyperallergic, Elaine Ayers lê Myriad (Tulips) e Mosaic Virus como uma ponte entre a “tulipomania” holandesa do século XVII e a especulação com criptomoedas: em Mosaic Virus, uma grade hipnótica de tulipas artificiais muta conforme o mercado de bitcoin sobe e cai, tornando visível o vínculo entre valor, dado e natureza.",
+    "autor": "Elaine Ayers",
+    "titulo": "Anna Ridler uses AI to bring “tulipmania” into the future",
+    "veiculo": "Hyperallergic",
+    "data": "março de 2019",
+    "links": [
+     {
+      "t": "Hyperallergic",
+      "u": "https://hyperallergic.com/anna-ridler-tulipmania/"
+     }
+    ]
+   },
+   "prob": "Quem constrói os dados e com que critérios? A obra desloca a atenção do resultado gerado para o processo de coleta e rotulação, onde residem escolhas, valores e trabalho invisível.",
+   "q": [
+    "dados",
+    "trabalho",
+    "classificação",
+    "natureza"
+   ],
+   "tec": [
+    "GANs",
+    "fotografia",
+    "construção manual de datasets"
+   ],
+   "premios": [
+    "Prix Ars Electronica, Menção Honrosa em AI & Life Art, por Mosaic Virus (2019)",
+    "Indicação ao Beazley Designs of the Year, Design Museum (2019)",
+    "DARE Prize for Radical Interdisciplinary Research, University of Leeds",
+    "Adobe Award for Best Creative Use of Technology, ECCV (2018)",
+    "EMAP Fellow (2018)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://annaridler.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Anna_Ridler"
+    },
+    {
+     "t": "Prix Ars Electronica, Mosaic Virus",
+     "u": "https://ars.electronica.art/outofthebox/en/mosaic-virus"
+    },
+    {
+     "t": "Design Museum, Myriad (Tulips)",
+     "u": "https://designmuseum.org/exhibitions/beazley-designs-of-the-year/digital-2019/myriad-tulips"
+    },
+    {
+     "t": "Biografia da artista",
+     "u": "https://annaridler.com/bio"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: V&A)"
+   ],
+   "img": {
+    "pagina": "https://annaridler.com/works",
+    "url": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/hyperallergic-newspack-s3-amazonaws-com/uploads/2019/02/myriad1.jpg"
+   },
+   "pesquisa": "2026-11-26",
+   "video": {
+    "u": "https://vimeo.com/399861718",
+    "t": "Anna Ridler fala sobre Mosaic Virus (Network Effects, Helsinque)"
+   },
+   "redes": [
+    {
+     "t": "@annaridler",
+     "u": "https://www.instagram.com/annaridler/"
+    }
+   ]
+  },
+  {
+   "id": "mario-klingemann",
+   "nome": "Mario Klingemann",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "obra": "Memories of Passersby I",
+   "ano": "2018",
+   "ctx": "Artista alemão nascido em 1970 e ex-residente do Google Arts & Culture (2016-2018), Mario Klingemann trabalha com redes neurais, algoritmos e aprendizado de máquina na produção de imagens. Memories of Passersby I, um sistema escondido em um móvel de aparência antiga que gera retratos de pessoas inexistentes em tempo real, foi em 2019 a primeira obra autônoma de IA leiloada pela Sotheby's.",
+   "critica": null,
+   "prob": "A obra investiga a estranheza produzida quando uma máquina aprende a figura humana por estatística, e o que essa estranheza revela sobre nossa própria percepção.",
+   "q": [
+    "percepção",
+    "corpo",
+    "algoritmo",
+    "estranhamento"
+   ],
+   "tec": [
+    "GANs",
+    "redes neurais",
+    "programação"
+   ],
+   "premios": [
+    "Lumen Prize, Gold Award, por The Butcher's Son (2018)",
+    "Prix Ars Electronica, Menção Honrosa, por Appropriate Response (2020)",
+    "Residência Google Arts & Culture (2016-2018)"
+   ],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Mario_Klingemann"
+    },
+    {
+     "t": "Site oficial (Quasimondo)",
+     "u": "https://quasimondo.com"
+    },
+    {
+     "t": "Gazelli Art House",
+     "u": "https://gazelliarthouse.com/artists/215-mario-klingemann/"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: V&A)"
+   ],
+   "video": {
+    "u": "https://zkm.de/en/media/13892",
+    "t": "Entrevista com Mario Klingemann (ZKM, 6 min)"
+   },
+   "img": {
+    "pagina": "https://artsandculture.google.com/asset/memories-of-passerby-i-mario-klingemann/aAHG7iV3aXme8g"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@quasimondo",
+     "u": "https://www.instagram.com/quasimondo/"
+    }
+   ]
+  },
+  {
+   "id": "sofia-crespo",
+   "nome": "Sofia Crespo",
+   "mod": [
+    1
+   ],
+   "tipo": "artista",
+   "obra": "Neural Zoo",
+   "ano": "",
+   "ctx": "Artista argentina baseada em Lisboa e cofundadora do estúdio Entangled Others, Sofia Crespo pesquisa a relação entre inteligência artificial, processos biológicos e imagens de organismos vivos. Em Neural Zoo (2018-2020), redes neurais recombinam texturas e estruturas da natureza para compor seres especulativos, que o olho reconhece e, ao mesmo tempo, sabe que não existem; a pesquisa segue em Artificial Natural History (2020-2023).",
+   "critica": null,
+   "prob": "O que é a vida quando uma máquina aprende suas formas? A obra coloca em tensão natureza, simulação e a nossa tendência a reconhecer organismos em padrões.",
+   "q": [
+    "natureza e tecnologia",
+    "vida artificial",
+    "percepção"
+   ],
+   "tec": [
+    "redes neurais",
+    "GANs",
+    "imagem generativa"
+   ],
+   "premios": [
+    "RE:HUMANISM Art Prize, 1º lugar, com Entangled Others, por Beneath the Neural Waves 2.0 (2021)",
+    "AI Newcomer Award, German Informatics Society (2021)",
+    "ECO Coin Award, Next Nature Network (2021)"
+   ],
+   "fontes": [
+    {
+     "t": "Neural Zoo, site da artista",
+     "u": "https://sofiacrespo.com/neural-zoo/"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Sofia_Crespo"
+    },
+    {
+     "t": "Entrevista, Next Nature (2020)",
+     "u": "https://nextnature.net/story/2020/interview-sofia-crespo"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: The Lumen Prize)"
+   ],
+   "video": {
+    "u": "https://iclr.cc/virtual/2023/invited-talk/14237",
+    "t": "Entanglements, Exploring Artificial Biodiversity (palestra, ICLR 2023)"
+   },
+   "img": {
+    "pagina": "https://sofiacrespo.com/neural-zoo/"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@sofiacrespo",
+     "u": "https://www.instagram.com/sofiacrespo/"
+    }
+   ]
+  },
+  {
+   "id": "vamoss",
+   "nome": "VAMOSS",
+   "mod": [
+    2
+   ],
+   "tipo": "artista",
+   "obra": "Arte de Código Aberto",
+   "ano": "2022-2024",
+   "ctx": "Vamoss é o nome artístico de Carlos de Oliveira Junior, artista-programador, designer e pesquisador brasileiro que desenvolve as próprias ferramentas em computação gráfica, visão computacional, inteligência artificial e arte generativa, e publica seus sketches em código aberto no OpenProcessing. Doutor pela UFRJ e pesquisador colaborador do NANO, investigou o que acontece quando outras pessoas modificam uma obra feita em código aberto. A pesquisa deu origem à exposição Arte de Código Aberto, apresentada no Sesc Tijuca (2022), no Museu do Amanhã e na Meta Gallery, no Rio de Janeiro, em que o público altera as obras pelo próprio código, com teclado e QR codes.",
+   "critica": null,
+   "prob": "Se qualquer pessoa pode abrir, copiar e alterar o código, onde termina a obra e começa a variação? A arte de código aberto desloca a autoria do objeto para o processo, e a pergunta passa a ser o que se preserva quando tudo pode ser reescrito.",
+   "q": [
+    "processo",
+    "código aberto",
+    "repetição"
+   ],
+   "tec": [
+    "p5.js / Processing",
+    "OpenProcessing",
+    "código aberto",
+    "arte generativa",
+    "visão computacional"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Museu do Amanhã, Arte de Código Aberto",
+     "u": "https://museudoamanha.org.br/en/exhibitions/1227/open-source-art"
+    },
+    {
+     "t": "Revista VIS (UnB), Arte do código aberto: autonomias compartilhadas",
+     "u": "https://periodicos.unb.br/index.php/revistavis/article/download/48434/36962/156092"
+    },
+    {
+     "t": "Carlos de Oliveira Junior, Arte de Código Aberto (artigo, Zenodo)",
+     "u": "https://zenodo.org/records/7490055/files/GT5%20-%20Carlos%20de%20Oliveira%20Junior.pdf"
+    },
+    {
+     "t": "Diário do Rio, Meta Gallery prorroga Arte de Código Aberto",
+     "u": "https://diariodorio.com/meta-gallery-prorroga-exposicao-interativa-arte-de-codigo-aberto-ate-novembro/"
+    },
+    {
+     "t": "GitHub do artista",
+     "u": "https://github.com/vamoss"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 2 (AT6)"
+   ],
+   "origem": "Brasil",
+   "pesquisa": "2026-11-26",
+   "img": {
+    "pagina": "https://museudoamanha.org.br/en/exhibitions/1227/open-source-art"
+   },
+   "redes": [
+    {
+     "t": "@vamoss",
+     "u": "https://www.instagram.com/vamoss/"
+    }
+   ]
+  },
+  {
+   "id": "marshmallow-laser-feast",
+   "nome": "Marshmallow Laser Feast",
+   "mod": [
+    2
+   ],
+   "tipo": "coletivo",
+   "obra": "We Live in an Ocean of Air",
+   "ano": "2018",
+   "ctx": "Coletivo londrino de arte experiencial, o Marshmallow Laser Feast cria instalações imersivas em realidade virtual, luz e som voltadas à percepção de fenômenos naturais e de outros seres. We Live in an Ocean of Air, estreada na Saatchi Gallery em 2018, é uma instalação multissensorial que torna perceptível a conexão invisível entre animais, plantas e humanos pela respiração. É citado na ementa como referência de uso do TouchDesigner.",
+   "critica": null,
+   "prob": "A imersão como forma de deslocar a percepção humana para escalas e sentidos não humanos.",
+   "q": [
+    "percepção",
+    "imersão",
+    "natureza e tecnologia"
+   ],
+   "tec": [
+    "TouchDesigner",
+    "realidade virtual",
+    "luz e som"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Vimeo do coletivo",
+     "u": "https://vimeo.com/marshmallowlaserfeast"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 2 (AT9)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/332218848",
+    "t": "We Live in an Ocean of Air, trecho (Vimeo do coletivo)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@marshmallowlaserfeast",
+     "u": "https://www.instagram.com/marshmallowlaserfeast/"
+    }
+   ]
+  },
+  {
+   "id": "nonotak",
+   "nome": "Nonotak",
+   "mod": [
+    2
+   ],
+   "tipo": "dupla",
+   "obra": "Daydream",
+   "ano": "2013",
+   "ctx": "Estúdio franco-japonês fundado em 2011 pela ilustradora e artista visual Noemi Schipfer e pelo arquiteto e músico Takami Nakamoto. Desde 2013 cria instalações e performances de luz e som que combinam a geometria cinética de Schipfer com a relação de Nakamoto com espaço e som. Em Daydream, projeções acionadas pela música atravessam camadas de tecido translúcido, que deixam de ser objeto e viram espaço virtual à medida que o público se aproxima. O estúdio usa o TouchDesigner para controlar a luz a partir do som, e em mostras como Naked Eyes trabalhou com LEDs, projetores e fibras ópticas iluminadas a laser.",
+   "critica": null,
+   "prob": "Luz, ritmo e geometria como arquitetura efêmera: o espaço percebido como algo produzido em tempo real.",
+   "q": [
+    "percepção",
+    "espaço",
+    "ritmo"
+   ],
+   "tec": [
+    "TouchDesigner",
+    "projeção sobre tecido translúcido",
+    "LED",
+    "fibra óptica",
+    "som"
+   ],
+   "premios": [
+    "Indicação ao Prix Cube (2013), com Daydream V2",
+    "Lista Forbes 30 Under 30 Europe, Artes (2016)"
+   ],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Nonotak"
+    },
+    {
+     "t": "Signal Festival, perfil",
+     "u": "https://www.signalfestival.com/en/artist/nonotak/"
+    },
+    {
+     "t": "Vice, sobre Daydream",
+     "u": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/"
+    },
+    {
+     "t": "Derivative, entrevista",
+     "u": "https://derivative.ca/community-post/nonotak/66933"
+    },
+    {
+     "t": "Architect Magazine, Naked Eyes na Artechouse",
+     "u": "https://www.architectmagazine.com//Design/nonotak-studio-fills-the-first-international-day-of-light-with-mesmerizing-illumination-and-sound_o/"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 2 (AT9)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=BKRep4RH9io",
+    "t": "PLUME V1, Le Cube, Paris"
+   },
+   "pesquisa": "2026-11-26",
+   "origem": "França e Japão",
+   "img": {
+    "pagina": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/"
+   },
+   "redes": [
+    {
+     "t": "@nonotakstudio",
+     "u": "https://www.instagram.com/nonotakstudio/"
+    }
+   ]
+  },
+  {
+   "id": "melt",
+   "nome": "MELT",
+   "mod": [
+    2
+   ],
+   "tipo": "estúdio",
+   "obra": "TURBULENCE",
+   "ano": "",
+   "ctx": "Referência citada na ementa de Computação Criativa como exemplo de uso do TouchDesigner.",
+   "ctxPrelim": true,
+   "critica": null,
+   "prob": "",
+   "q": [
+    "tempo real"
+   ],
+   "tec": [
+    "TouchDesigner"
+   ],
+   "premios": [],
+   "fontes": [],
+   "ref": [
+    "EBAT, ementa Mód. 2 (AT9)"
+   ],
+   "redes": [
+    {
+     "t": "@melt.ai",
+     "u": "https://www.instagram.com/melt.ai"
+    }
+   ]
+  },
+  {
+   "id": "tekne-studio",
+   "nome": "Tekne Studio",
+   "mod": [
+    2
+   ],
+   "tipo": "estúdio",
+   "obra": "Maré de Luz",
+   "ano": "",
+   "ctx": "Estúdio citado na ementa de Computação Criativa por casos pontuais de uso do TouchDesigner.",
+   "ctxPrelim": true,
+   "critica": null,
+   "prob": "",
+   "q": [
+    "tempo real"
+   ],
+   "tec": [
+    "TouchDesigner"
+   ],
+   "premios": [],
+   "fontes": [],
+   "ref": [
+    "EBAT, ementa Mód. 2 (AT9)"
+   ],
+   "redes": [
+    {
+     "t": "@tekne.studio",
+     "u": "https://www.instagram.com/tekne.studio/"
+    }
+   ]
+  },
+  {
+   "id": "simon-alexander-adams",
+   "nome": "Simon Alexander-Adams",
+   "mod": [
+    2
+   ],
+   "tipo": "artista",
+   "obra": "Life of a Neuron",
+   "ano": "",
+   "ctx": "Artista multimídia e designer de interação, Simon Alexander-Adams é especializado em arte generativa em tempo real, instalações interativas e performances audiovisuais. Em abril de 2018 começou uma prática diária de arte generativa no TouchDesigner, publicada como @polyhop, e passou a escrever tutoriais sobre o método. Como integrante do ARTECHOUSE Studio, criou trabalhos com a NASA, a Society for Neuroscience, o HARPA (Reykjavík) e o Museu do Prêmio Nobel; sua obra foi apresentada no Coachella, no Electric Forest, no Ann Arbor Film Festival e na Bienal Bi-City de Shenzhen (2020).",
+   "critica": null,
+   "prob": "A prática diária disciplina a invenção ou a reduz a variações rápidas para o feed? Entre o caderno de estudos e o conteúdo de rede social, a pergunta é o que sobrevive quando o loop sai da tela e vai para o espaço.",
+   "q": [
+    "paisagem",
+    "geração"
+   ],
+   "tec": [
+    "TouchDesigner",
+    "arte generativa em tempo real",
+    "animação em loop",
+    "projeção interativa"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site do artista, sobre",
+     "u": "https://simon-alexander-adams.squarespace.com/about"
+    },
+    {
+     "t": "Simon Alexander-Adams, Developing a Daily Practice",
+     "u": "https://simon-alexander-adams.squarespace.com/tutorials/daily-practice"
+    },
+    {
+     "t": "TDSW, workshop Generative art with Polyhop",
+     "u": "https://alltd.org/?p=20979"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 2 (AT12)"
+   ],
+   "origem": "Estados Unidos",
+   "pesquisa": "2026-11-26",
+   "img": {
+    "pagina": "https://simon-alexander-adams.squarespace.com/tutorials/daily-practice"
+   },
+   "redes": [
+    {
+     "t": "@polyhop",
+     "u": "https://www.instagram.com/polyhop/"
+    }
+   ]
+  },
+  {
+   "id": "paketa",
+   "nome": "Paketa",
+   "mod": [
+    2
+   ],
+   "tipo": "artista",
+   "obra": "Fluid Simulation in TOPs (série)",
+   "ano": "",
+   "ctx": "Paketa12 é o nome de Aurelian Ionus, apontado pela artista Ioana Bîlea como um dos principais contribuidores da comunidade do TouchDesigner, por compartilhar conselhos e técnicas, boa parte deles gratuitamente. Seus tutoriais e redes de geometria e shaders servem de ponto de partida para outros artistas, e ele aparece entre os criadores de conteúdo sobre TouchDesigner mais estudados pela comunidade.",
+   "critica": null,
+   "prob": "",
+   "q": [
+    "paisagem",
+    "geração"
+   ],
+   "tec": [
+    "TouchDesigner",
+    "GLSL",
+    "interpolação de geometria"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Ableton, Visualizing Sound (depoimento de Ioana Bîlea)",
+     "u": "https://ableton.com/en/blog/visualizing-sound-a-beginners-guide-to-using-touchdesigner-with-live"
+    },
+    {
+     "t": "Derivative, shader baseado em rede de Paketa12",
+     "u": "https://derivative.ca/community-post/tutorial/raytk-4d-helix-scene-tutorial/71332"
+    },
+    {
+     "t": "Derivative, PlexusPlay cita criadores estudados",
+     "u": "https://derivative.ca/community-post/euphoric-beats-interactive-feats-inside-plexusplay/74647"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 2 (AT12)"
+   ],
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@paketa12",
+     "u": "https://www.instagram.com/paketa12/"
+    }
+   ]
+  },
+  {
+   "id": "elekktronaut",
+   "nome": "Elekktronaut",
+   "mod": [
+    2
+   ],
+   "tipo": "artista",
+   "obra": "Nowhere, Now Here",
+   "ano": "",
+   "ctx": "Elekktronaut é o nome de Bileam Tschepe, artista e educador baseado em Berlim que cria obras, sistemas e instalações audiorreativas, interativas e de aspecto orgânico no TouchDesigner, além de performances ao vivo. Começou a usar o programa em 2019 e passou a gravar tutoriais curtos enquanto aprendia; hoje mantém um canal de tutoriais e conduz oficinas e encontros sobre TouchDesigner, como os do Music Hackspace. Diz ver imagens, formas e cores ao ouvir música e trata o TouchDesigner como meio para dar forma a essas visões.",
+   "critica": null,
+   "prob": "Quando a própria obra é também tutorial, o que se transmite é uma estética ou um método? A pedagogia aberta multiplica autores, mas também pode padronizar o repertório visual de toda uma comunidade.",
+   "q": [
+    "paisagem",
+    "geração"
+   ],
+   "tec": [
+    "TouchDesigner",
+    "audiorreatividade",
+    "feedback de vídeo",
+    "TDAbleton"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Derivative, Bileam Tschepe sobre ensinar e aprender TouchDesigner",
+     "u": "https://derivative.ca/community-post/bileam-tschepe-teaching-and-learning-touchdesigner/65419"
+    },
+    {
+     "t": "Ableton, Visualizing Sound (guia com o artista)",
+     "u": "https://ableton.com/en/blog/visualizing-sound-a-beginners-guide-to-using-touchdesigner-with-live"
+    },
+    {
+     "t": "Music Hackspace, perfil",
+     "u": "https://musichackspace.org/?p=7980"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 2 (AT12)"
+   ],
+   "origem": "Alemanha",
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@elekktronaut",
+     "u": "https://www.instagram.com/elekktronaut/"
+    }
+   ]
+  },
+  {
+   "id": "lucas-bambozzi",
+   "nome": "Lucas Bambozzi",
+   "mod": [
+    2,
+    3,
+    4
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "O Tempo Não Recuperado",
+   "ano": "2004-2005",
+   "ctx": "Artista multimídia, cineasta e pesquisador baseado em São Paulo, Lucas Bambozzi trabalha com vídeo, instalações, performances audiovisuais e projetos interativos, explorando dispositivos de registro e manipulação da imagem, espaços informacionais e campos eletromagnéticos. De Subterrâneos (1997) a Das coisas quebradas (2012), “máquina de consolidação de obsolescência” acionada por campos eletromagnéticos, sua obra circulou por mais de 40 países. Foi um dos idealizadores e curadores do arte.mov, festival internacional de arte em mídias móveis (2006-2012), e do projeto Labmovel (2012-2016).",
+   "critica": {
+    "texto": "O portfólio dedicado ao artista pela revista Arteriais (PPGARTES/UFPA) apresenta sua produção como uma reflexão sobre a potência das imagens técnicas a partir de sua subversão sensível e da crítica ao estatuto das imagens que circulam nos meios. O texto identifica como questões centrais a cidade, os impactos das tecnologias e do capital e a tensão entre presença e invisibilidade dos sujeitos.",
+    "autor": "Editorial da revista Arteriais (autoria individual a confirmar)",
+    "titulo": "Portfolio: Lucas Bambozzi",
+    "veiculo": "Arteriais, revista do PPGARTES/ICA/UFPA, v. 10, n. 16",
+    "data": "jan./jun. 2024",
+    "nota": "Texto editorial de periódico acadêmico. Recomenda-se complementar com crítica assinada, como os escritos de Christine Mello, curadora de “Lucas Bambozzi: o espaço entre nós e os outros” (2011).",
+    "links": [
+     {
+      "t": "Arteriais v.10 n.16 (PDF)",
+      "u": "https://periodicos.ufpa.br/index.php/ppgartes/article/download/16875/11303"
+     }
+    ]
+   },
+   "prob": "A produção pergunta o que os dispositivos de captura fazem conosco: vigilância, rastros de dados, ondas eletromagnéticas e mobilidade urbana aparecem como forças invisíveis que organizam a vida na cidade.",
+   "q": [
+    "controle",
+    "dispositivo",
+    "cidade",
+    "invisibilidade"
+   ],
+   "tec": [
+    "vídeo",
+    "videoinstalação multicanal",
+    "dispositivos móveis",
+    "sensores",
+    "performance audiovisual"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Arteriais, portfólio do artista",
+     "u": "https://periodicos.ufpa.br/index.php/ppgartes/article/download/16875/11303"
+    },
+    {
+     "t": "Lisboa e Morais, Proposições da artemídia nas obras de Lucas Bambozzi e Diana Domingues (Art&Sensorium, 2019)",
+     "u": "https://periodicos.unespar.edu.br/sensorium/article/download/2646/1817/7221"
+    },
+    {
+     "t": "Vimeo do artista",
+     "u": "https://vimeo.com/bamba"
+    }
+   ],
+   "ref": [
+    "EBAT, ementas Mód. 2 (AT13) e Mód. 3 (AT11, AT14)",
+    "Artistas brasileiros (fonte indicada: Videobrasil)"
+   ],
+   "pesquisa": "2026-11-26",
+   "video": {
+    "u": "https://vimeo.com/50655716",
+    "t": "Das coisas quebradas, 2012 (Vimeo do artista)"
+   },
+   "redes": [
+    {
+     "t": "@lucas_bambozzi",
+     "u": "https://www.instagram.com/lucas_bambozzi/"
+    }
+   ]
+  },
+  {
+   "id": "suzete-venturelli",
+   "nome": "Suzete Venturelli",
+   "mod": [
+    2
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Tijolo Esperto",
+   "ano": "",
+   "ctx": "Professora titular da Universidade de Brasília desde 1986, Suzete Venturelli é pioneira da arte computacional no Brasil. Fundou em 1991 o Programa de Pós-Graduação em Arte da UnB, com foco em arte e tecnologia da imagem, e inaugurou o primeiro laboratório brasileiro dedicado à arte computacional, que se tornou o Medialab/UnB. Sua produção atravessa arte generativa, software art, realidade virtual, robótica e interatividade, sempre articulada à pesquisa acadêmica e à curadoria de exposições como Cinético_Digital (2005) e EmMeio#14 (2023).",
+   "critica": null,
+   "prob": "Sua trajetória levanta a questão do algoritmo como linguagem artística e da universidade como laboratório de criação em arte e tecnologia no Brasil.",
+   "q": [
+    "algoritmo",
+    "linguagem",
+    "pesquisa"
+   ],
+   "tec": [
+    "arte computacional",
+    "software art",
+    "ambientes virtuais"
+   ],
+   "premios": [
+    "Prêmio XPTA.LAB, Ministério da Cultura (2009)",
+    "Bolsista de Produtividade em Pesquisa do CNPq"
+   ],
+   "fontes": [
+    {
+     "t": "Arte por computadora: diseño de arte por software (ANIAV, 2021)",
+     "u": "https://polipapers.upv.es/index.php/aniav/article/view/14944/13698"
+    },
+    {
+     "t": "Arte computacional: interface, interatividade e complexidade (VIS, UnB, 2017)",
+     "u": "https://periodicos.unb.br/index.php/revistavis/article/download/20763/19135/36223"
+    },
+    {
+     "t": "Livro Arte computacional (Editora UnB)",
+     "u": "https://loja.editora.unb.br/artes/arte-computacional-831/p"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: Academia.edu)"
+   ],
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@suzeteventurelli",
+     "u": "https://www.instagram.com/suzeteventurelli/"
+    }
+   ]
+  },
+  {
+   "id": "gilbertto-prado",
+   "nome": "Gilbertto Prado",
+   "mod": [
+    2,
+    5
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Desertesejo",
+   "ano": "2000",
+   "ctx": "Artista e professor do Departamento de Artes Plásticas da ECA-USP, Gilbertto Prado pesquisa arte em rede, ambientes computacionais, telepresença e instalações interativas, e coordena o Grupo Poéticas Digitais, criado em 2002 como núcleo multidisciplinar de projetos experimentais. Em Desertesejo (2000), um ambiente virtual multiusuário convida o visitante a percorrer paisagens desérticas e encontrar outros viajantes; com o grupo, realizou instalações como Caixa dos Horizontes Possíveis (2014) e Caixa de choque (2018), reunidas em 2025 na exposição Portais, passadiços e pomanders, no MAC USP.",
+   "critica": null,
+   "prob": "O que significa estar junto em um espaço que não existe fisicamente? Presença, distância, deriva e encontro são as questões que atravessam seus ambientes.",
+   "q": [
+    "presença",
+    "rede",
+    "participação",
+    "espaço"
+   ],
+   "tec": [
+    "ambientes virtuais multiusuário",
+    "telepresença",
+    "arte em rede"
+   ],
+   "premios": [
+    "6º Prêmio Sergio Motta de Arte e Tecnologia (2006)",
+    "Rumos Itaú Cultural (2020), para a atualização de obras históricas",
+    "Rumos Itaú Cultural Arte e Tecnologia, Novas Mídias (1998-1999), com Desertesejo"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.gilberttoprado.net"
+    },
+    {
+     "t": "Grupo Poéticas Digitais",
+     "u": "https://www.poeticasdigitais.net"
+    },
+    {
+     "t": "Grupo Poéticas Digitais: experiência, fluxo e pertencimento (#16.ART, 2017)",
+     "u": "https://www.eca.usp.br/acervo/producao-academica/003053789.pdf"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fontes indicadas: Academia.edu, SciELO)"
+   ],
+   "img": {
+    "pagina": "https://www.gilberttoprado.net"
+   },
+   "pesquisa": "2026-11-26",
+   "video": {
+    "u": "https://www.youtube.com/watch?v=i7BWaW9uxGs",
+    "t": "Desertesejo (2000/2014)"
+   },
+   "redes": [
+    {
+     "t": "@gttoprado",
+     "u": "https://www.instagram.com/gttoprado/"
+    }
+   ]
+  },
+  {
+   "id": "fernando-velazquez",
+   "nome": "Fernando Velázquez",
+   "mod": [
+    2,
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Rituais da complexidade",
+   "ano": "2021",
+   "ctx": "Artista uruguaio nascido em Montevidéu em 1970 e radicado em São Paulo desde 1997, Fernando Velázquez pesquisa as capacidades sensoriais e cognitivas do corpo diante da mediação crescente da percepção por dispositivos digitais, cruzando arte, tecnologia, filosofia e neurociência. Sua obra inclui vídeos, instalações e objetos interativos, performances audiovisuais e imagens algorítmicas, como em Mindscapes (2012) e Rituais da complexidade (2021).",
+   "critica": null,
+   "prob": "A imagem como processo e não como representação: o que um sistema complexo pode tornar visível sobre a natureza, a mente e a paisagem?",
+   "q": [
+    "sistema",
+    "complexidade",
+    "paisagem",
+    "percepção"
+   ],
+   "tec": [
+    "algoritmos",
+    "vídeo",
+    "instalação",
+    "imagem computacional"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Vimeo do artista",
+     "u": "https://vimeo.com/fernandovelazquez"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fontes indicadas: Verse; Portal de Periódicos UFG)"
+   ],
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@fernando_velazquez_art",
+     "u": "https://www.instagram.com/fernando_velazquez_art/"
+    }
+   ]
+  },
+  {
+   "id": "agnus-valente",
+   "nome": "Agnus Valente",
+   "mod": [
+    2
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Vendo Gratuitamente",
+   "ano": "2006",
+   "ctx": "Agnus Valente desenvolve pesquisas em arte contemporânea, processos digitais, interatividade e poéticas tecnológicas, e integra o Grupo Poéticas Digitais, com o qual assina instalações como Caixa de choque (2018). Em Vendo Gratuitamente (2006), trabalho em rede, o visitante encontra obras de Julio Plaza, Carmela Gross, Antoni Muntadas, Regina Silveira, Nardo Germano e do próprio artista.",
+   "critica": null,
+   "prob": "A rede como espaço de circulação gratuita de obras: autoria, valor e acesso entram em questão quando trabalhos de diferentes artistas passam a coexistir em um mesmo dispositivo on-line.",
+   "q": [
+    "poéticas digitais",
+    "interatividade"
+   ],
+   "tec": [
+    "processos digitais",
+    "interatividade"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Conectart BR (UFRGS)",
+     "u": "https://www.ufrgs.br/conectartbr/agnus-valente-2002-2012/"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: Academia.edu)"
+   ],
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "agnusvalente.com",
+     "u": "http://agnusvalente.com/home.htm"
+    }
+   ]
+  },
+  {
+   "id": "casey-reas",
+   "nome": "Casey Reas",
+   "mod": [
+    2,
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Process Compendium",
+   "ano": "2004-2010",
+   "ctx": "Referência fundamental da arte generativa, Casey Reas criou com Ben Fry o Processing (2001), ambiente de programação voltado à criação visual que formou gerações de artistas. Em sua obra, regras escritas em linguagem natural são traduzidas em software, e a imagem surge da interação entre elementos simples que se comportam no tempo.",
+   "critica": null,
+   "prob": "A obra pergunta onde está a obra: na instrução, no código ou na imagem que ele gera? Ela retoma questões da arte conceitual sobre regra, sistema e autoria.",
+   "q": [
+    "algoritmo",
+    "autoria",
+    "sistema",
+    "linguagem"
+   ],
+   "tec": [
+    "Processing",
+    "software generativo",
+    "impressão",
+    "projeção"
+   ],
+   "premios": [
+    "Obras nos acervos do Centre Georges Pompidou e do San Francisco Museum of Modern Art"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://reas.com"
+    },
+    {
+     "t": "Processing",
+     "u": "https://processing.org"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Casey_Reas"
+    },
+    {
+     "t": "Vimeo do artista",
+     "u": "https://vimeo.com/reas"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT9)",
+    "Levantamento de artistas por módulo"
+   ],
+   "img": {
+    "pagina": "https://reas.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/39077598",
+    "t": "Process 18, 2006-2008 (bitforms gallery)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@reas",
+     "u": "https://www.instagram.com/reas/"
+    }
+   ]
+  },
+  {
+   "id": "ben-fry",
+   "nome": "Ben Fry",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Processing (com Casey Reas)",
+   "ano": "2001",
+   "ctx": "Designer e pesquisador de visualização de dados, Ben Fry criou o Processing com Casey Reas a partir de 2001, no ambiente do MIT Media Lab, e dirige o estúdio Fathom Information Design, em Boston. Seu trabalho combina ciência da computação, estatística e design para tornar dados complexos legíveis.",
+   "critica": null,
+   "prob": "Tornar visível o que está nos dados é também decidir o que mostrar: a visualização como forma de argumento.",
+   "q": [
+    "dados",
+    "linguagem",
+    "ferramenta"
+   ],
+   "tec": [
+    "Processing",
+    "visualização de dados"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Processing",
+     "u": "https://processing.org"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ben_Fry"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT9)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/28117873",
+    "t": "Ben Fry e Casey Reas sobre o Processing, Eyeo Festival 2011"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@processingorg",
+     "u": "https://www.instagram.com/processingorg/"
+    }
+   ]
+  },
+  {
+   "id": "zach-lieberman",
+   "nome": "Zach Lieberman",
+   "mod": [
+    2,
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Daily sketches",
+   "ano": "",
+   "ctx": "Zach Lieberman trabalha com desenho computacional, animação e ambientes interativos, e é cofundador do openFrameworks e da School for Poetic Computation. Sua prática de sketches diários em código faz da programação um exercício de desenho, e colaborações como Messa di Voce (com Golan Levin) transformam voz e gesto em imagem.",
+   "critica": null,
+   "prob": "A computação como meio poético e de expressão pessoal, e não apenas instrumental: o que acontece quando o código vira caderno de desenho?",
+   "q": [
+    "gesto",
+    "processo",
+    "poesia",
+    "comunidade"
+   ],
+   "tec": [
+    "openFrameworks",
+    "C++",
+    "visão computacional",
+    "animação"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://zach.li"
+    },
+    {
+     "t": "openFrameworks",
+     "u": "https://openframeworks.cc"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Zach_Lieberman"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT10)",
+    "Levantamento de artistas por módulo (fonte indicada: Eyebeam)"
+   ],
+   "img": {
+    "pagina": "https://zach.li",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/2892576",
+    "t": "Messa di Voce, com Golan Levin como Tmema (2003)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@zach.lieberman",
+     "u": "https://www.instagram.com/zach.lieberman/"
+    }
+   ]
+  },
+  {
+   "id": "golan-levin",
+   "nome": "Golan Levin",
+   "mod": [
+    2,
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Messa di Voce",
+   "ano": "2003",
+   "ctx": "Artista e professor da Carnegie Mellon University, Golan Levin desenvolve trabalhos que articulam programação, imagem, som, movimento e interação, como Yellowtail e Manual Input Sessions. Em Messa di Voce, criado com Zach Lieberman, a voz dos performers gera formas visuais em tempo real.",
+   "critica": null,
+   "prob": "A interação como forma de ampliar a expressividade humana, e também de revelar como as máquinas leem nossos corpos e vozes.",
+   "q": [
+    "gesto",
+    "voz",
+    "interação",
+    "percepção"
+   ],
+   "tec": [
+    "visão computacional",
+    "software interativo",
+    "som",
+    "projeção"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://flong.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Golan_Levin"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT9)",
+    "Levantamento de artistas por módulo (fonte indicada: Creative Coding)"
+   ],
+   "img": {
+    "pagina": "https://flong.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/221803295",
+    "t": "Messa di Voce, trechos da performance no ICA London (2003)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@golanlevin",
+     "u": "https://www.instagram.com/golanlevin/"
+    }
+   ]
+  },
+  {
+   "id": "lauren-mccarthy",
+   "nome": "Lauren McCarthy",
+   "mod": [
+    2
+   ],
+   "tipo": "artista",
+   "obra": "LAUREN",
+   "ano": "2017",
+   "ctx": "Criadora do p5.js, Lauren McCarthy desenvolve obras com programação, sistemas digitais e inteligência artificial que examinam as relações entre pessoas e tecnologia. Em LAUREN, a própria artista assume o papel de assistente doméstica inteligente, observando e atendendo moradores à distância.",
+   "critica": null,
+   "prob": "A obra coloca em questão vigilância, cuidado e intimidade: o que aceitamos delegar a sistemas automatizados e o que muda quando sabemos que há uma pessoa por trás deles?",
+   "q": [
+    "controle",
+    "intimidade",
+    "automatização",
+    "vigilância"
+   ],
+   "tec": [
+    "p5.js",
+    "performance",
+    "dispositivos domésticos conectados",
+    "IA"
+   ],
+   "premios": [
+    "Primeiro Human AI Art Award, Kunstmuseum Bonn e Deutsche Telekom, por LAUREN (2024)",
+    "Sundance Institute Fellow",
+    "Residências ZERO1 Arts Incubator, Eyebeam, STUDIO for Creative Inquiry (CMU), Autodesk, NYU ITP e Ars Electronica/QUT"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://lauren-mccarthy.com"
+    },
+    {
+     "t": "p5.js",
+     "u": "https://p5js.org"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Lauren_Lee_McCarthy"
+    },
+    {
+     "t": "SOMEONE, documentação (2019)",
+     "u": "https://vimeo.com/369952685"
+    },
+    {
+     "t": "Feeling at Home, palestra no Eyeo 2019",
+     "u": "https://vimeo.com/354276402"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: Eye on Design)"
+   ],
+   "img": {
+    "pagina": "https://lauren-mccarthy.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/1033895484",
+    "t": "LAUREN: Anyone home?, Human AI Art Award 2024"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@laurenleemack",
+     "u": "https://www.instagram.com/laurenleemack/"
+    }
+   ]
+  },
+  {
+   "id": "theo-watson",
+   "nome": "Theo Watson",
+   "mod": [
+    2
+   ],
+   "tipo": "artista",
+   "obra": "Weather Worlds (Design I/O)",
+   "ano": "",
+   "ctx": "Cofundador do openFrameworks e, com Emily Gobeille, do estúdio Design I/O, Theo Watson trabalha com programação criativa, visão computacional e projeção para criar ambientes interativos e lúdicos. Em Weather Worlds, o corpo dos visitantes é captado por câmera e inserido em paisagens que reagem a seus gestos.",
+   "critica": null,
+   "prob": "O jogo e a brincadeira como formas de conhecer: o corpo entra na imagem e altera o mundo que ela representa.",
+   "q": [
+    "participação",
+    "corpo",
+    "jogo"
+   ],
+   "tec": [
+    "openFrameworks",
+    "visão computacional",
+    "projeção interativa"
+   ],
+   "premios": [
+    "AAM MUSE Awards, prêmio principal, por Connected Worlds (Design I/O, New York Hall of Science)"
+   ],
+   "fontes": [
+    {
+     "t": "Design I/O",
+     "u": "https://design-io.com"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: Creative Coding)"
+   ],
+   "img": {
+    "pagina": "https://design-io.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/69084390",
+    "t": "Weather Worlds (Design I/O)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@designiollc",
+     "u": "https://www.instagram.com/designiollc/"
+    }
+   ]
+  },
+  {
+   "id": "dan-flavin",
+   "nome": "Dan Flavin",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Monuments for V. Tatlin",
+   "ano": "1964-1990",
+   "ctx": "Figura central do minimalismo, Dan Flavin fez de lâmpadas fluorescentes industriais o material de sua obra. Os Monuments for V. Tatlin homenageiam o construtivismo russo com arranjos de tubos de luz que transformam a parede e o ambiente ao redor.",
+   "critica": null,
+   "prob": "O objeto industrial pronto como escultura e a luz como algo que ocupa o espaço: onde termina a obra e começa o ambiente que ela ilumina?",
+   "q": [
+    "materialidade",
+    "luz",
+    "espaço",
+    "objeto industrial"
+   ],
+   "tec": [
+    "lâmpadas fluorescentes",
+    "circuito elétrico"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Dan_Flavin"
+    },
+    {
+     "t": "Michael Govan sobre a última obra de Flavin, Chiesa Rossa, Milão",
+     "u": "https://vimeo.com/375282699"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT2)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=07w56KjAhJc",
+    "t": "“I think about light”, Dan Flavin: A Retrospective (LACMA)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@diaartfoundation",
+     "u": "https://www.instagram.com/diaartfoundation/"
+    }
+   ]
+  },
+  {
+   "id": "nam-june-paik",
+   "nome": "Nam June Paik",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Electronic Superhighway",
+   "ano": "1995",
+   "ctx": "Nascido na Coreia ocupada pelo Japão, Nam June Paik estudou música clássica antes de se mudar para a Alemanha nos anos 1950, onde o encontro com John Cage o levou ao Fluxus. Considerado um dos fundadores da videoarte e criador da expressão “electronic superhighway”, manipulou televisores, sinais e circuitos para criticar e reinventar a cultura de massa. Electronic Superhighway (1995), no Smithsonian American Art Museum, monta um mapa dos Estados Unidos com centenas de monitores e neon.",
+   "critica": null,
+   "prob": "A televisão deixa de ser janela e vira matéria: a obra questiona o fluxo de imagens da mídia de massa e imagina outras formas de comunicação.",
+   "q": [
+    "mídia",
+    "rede",
+    "máquina",
+    "comunicação"
+   ],
+   "tec": [
+    "monitores de TV",
+    "sinal de vídeo",
+    "neon",
+    "circuitos"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Nam_June_Paik"
+    },
+    {
+     "t": "Preservando Electronic Superhighway (SAAM)",
+     "u": "https://www.youtube.com/watch?v=G9M8MEJIaFI"
+    },
+    {
+     "t": "Documentário Moon is the Oldest TV (Amanda Kim)",
+     "u": "https://vimeo.com/ondemand/namjunepaik/808487326"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT2)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=Q_6HAMtqW3Y",
+    "t": "Electronic Superhighway, American Art Moments (Smithsonian American Art Museum)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@namjunepaik_yj",
+     "u": "https://www.instagram.com/namjunepaik_yj/"
+    },
+    {
+     "t": "njp.ggcf.kr",
+     "u": "https://njp.ggcf.kr/"
+    }
+   ]
+  },
+  {
+   "id": "james-turrell",
+   "nome": "James Turrell",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Roden Crater",
+   "ano": "1976-",
+   "ctx": "James Turrell trabalha a luz como matéria e a percepção como meio. Nas Ganzfeld, espaços banhados de luz homogênea dissolvem a noção de profundidade; em Roden Crater, uma cratera vulcânica no Arizona é transformada em observatório a olho nu.",
+   "critica": null,
+   "prob": "A obra é a experiência de ver: o trabalho investiga os limites da percepção e o modo como o olho constrói o espaço.",
+   "q": [
+    "percepção",
+    "luz",
+    "espaço"
+   ],
+   "tec": [
+    "luz artificial e natural",
+    "arquitetura"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://jamesturrell.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/James_Turrell"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT2)"
+   ],
+   "img": {
+    "pagina": "https://jamesturrell.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/67926427",
+    "t": "James Turrell's Roden Crater, filme encomendado pelo LACMA (2013)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@jamesturell",
+     "u": "https://www.instagram.com/jamesturell/"
+    }
+   ]
+  },
+  {
+   "id": "yayoi-kusama",
+   "nome": "Yayoi Kusama",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Infinity Mirrored Room",
+   "ano": "1965-",
+   "ctx": "Nas Infinity Mirrored Rooms, Yayoi Kusama usa espelhos e pequenas luzes para multiplicar o espaço até a sensação de infinito. A repetição obsessiva de pontos e padrões, presente em toda a sua obra, se converte em ambiente imersivo que envolve o corpo do visitante.",
+   "critica": null,
+   "prob": "Dissolução do eu, infinito e repetição: a obra pergunta onde está o corpo quando o espaço se multiplica sem limites.",
+   "q": [
+    "corpo",
+    "percepção",
+    "infinito",
+    "imersão"
+   ],
+   "tec": [
+    "espelhos",
+    "LEDs",
+    "instalação"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Yayoi_Kusama"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT2)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=bT7i507OnOw",
+    "t": "Infinity Mirror Rooms na Tate Modern"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@yayoikusamamuseum",
+     "u": "https://www.instagram.com/yayoikusamamuseum/"
+    }
+   ]
+  },
+  {
+   "id": "jie-qi",
+   "nome": "Jie Qi",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Circuit Sketchbook; Chibitronics",
+   "ano": "",
+   "ctx": "Pesquisadora com formação em engenharia mecânica e doutorado no MIT Media Lab, Jie Qi desenvolve circuitos em papel que combinam eletrônica, ilustração e livros pop-up. Os adesivos de circuito que criou na pesquisa de doutorado deram origem, com Andrew “bunnie” Huang e Patricia Ng, à Chibitronics, que transformou LEDs adesivos e microcontroladores em material de expressão acessível para crianças, educadores e artistas.",
+   "critica": null,
+   "prob": "A eletrônica como artesanato: o que muda quando circuitos deixam a placa e entram no caderno, no papel e no gesto manual?",
+   "q": [
+    "materialidade",
+    "acessibilidade",
+    "artesanato"
+   ],
+   "tec": [
+    "circuitos em papel",
+    "fita de cobre",
+    "LEDs adesivos",
+    "pop-up"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Chibitronics",
+     "u": "https://chibitronics.com"
+    },
+    {
+     "t": "Canal da Chibitronics",
+     "u": "https://www.youtube.com/channel/UCn8D0E_xEM9Jvop4jstC4DQ"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT3)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=VU7IQrjj5vE",
+    "t": "Sketching in Circuits, com Leah Buechley"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@chibitronics",
+     "u": "https://www.instagram.com/chibitronics/"
+    }
+   ]
+  },
+  {
+   "id": "leah-buechley",
+   "nome": "Leah Buechley",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "LilyPad Arduino",
+   "ano": "2005-",
+   "ctx": "Leah Buechley criou o LilyPad Arduino, plataforma de eletrônica têxtil que pode ser costurada com linha condutiva, e fundou o grupo High-Low Tech no MIT Media Lab. Seu trabalho aproxima eletrônica, artesanato e design para ampliar quem participa da cultura tecnológica.",
+   "critica": null,
+   "prob": "Quem é convidado a fazer tecnologia? A obra questiona os códigos de gênero e de classe embutidos nas ferramentas e materiais da eletrônica.",
+   "q": [
+    "acessibilidade",
+    "gênero",
+    "materialidade",
+    "artesanato"
+   ],
+   "tec": [
+    "LilyPad Arduino",
+    "e-têxteis",
+    "linha condutiva",
+    "alto-falantes de papel"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leah_Buechley"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT3)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=hYI1_HUAIHc",
+    "t": "Palestra de Leah Buechley (Featured Guest Speaker)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@leahbuechley",
+     "u": "https://www.instagram.com/leahbuechley/"
+    }
+   ]
+  },
+  {
+   "id": "kobakant",
+   "nome": "Kobakant",
+   "mod": [
+    3
+   ],
+   "tipo": "dupla",
+   "obra": "How to Get What You Want",
+   "ano": "",
+   "ctx": "Dupla formada por Hannah Perner-Wilson e Mika Satomi, Kobakant pesquisa eletrônica têxtil e sensores feitos à mão. O site How to Get What You Want funciona como uma enciclopédia aberta de técnicas, materiais e protótipos para costurar circuitos.",
+   "critica": null,
+   "prob": "O conhecimento técnico compartilhado como prática artística: a documentação aberta como obra.",
+   "q": [
+    "código aberto",
+    "materialidade",
+    "artesanato"
+   ],
+   "tec": [
+    "e-têxteis",
+    "sensores têxteis",
+    "tecidos condutivos"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.kobakant.at"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT3)"
+   ],
+   "img": {
+    "pagina": "https://www.kobakant.at",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/547739521",
+    "t": "Stitching Intelligence, palestra de Mika Satomi (2021)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "nerding.at",
+     "u": "https://www.nerding.at/"
+    },
+    {
+     "t": "pif.camp",
+     "u": "https://pif.camp/wearable-studio-practice-hannah-perner-wilson/"
+    }
+   ]
+  },
+  {
+   "id": "robert-sabuda",
+   "nome": "Robert Sabuda",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Livros pop-up (Alice)",
+   "ano": "",
+   "ctx": "Nascido em 1965 em Michigan, Estados Unidos, Robert Sabuda é artista de livros pop-up e engenheiro de papel. Ainda criança aprendeu sozinho a construir pop-ups com pastas de papel cartão, estudou no Pratt Institute e publicou seu primeiro livro pop-up em 1994. Suas versões de O Mágico de Oz (2000) e de Alice no País das Maravilhas estão entre as mais celebradas do gênero; trabalha em estúdio em Nova York e colaborou com o MoMA em decorações pop-up. É citado no módulo como referência de engenharia de papel para circuitos e mecanismos.",
+   "critica": null,
+   "prob": "A dobra como mecanismo: o papel como máquina que se transforma ao ser aberto.",
+   "q": [
+    "mecanismo",
+    "materialidade"
+   ],
+   "tec": [
+    "engenharia de papel",
+    "pop-up"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Robert_Sabuda"
+    },
+    {
+     "t": "University of Missouri St. Louis, coleção Robert Sabuda",
+     "u": "https://www.umsl.edu/mercantile/collections/mercantile-library-special-collections/special_collections/slma-522.html"
+    },
+    {
+     "t": "Reading Rockets, biografia",
+     "u": "https://www.readingrockets.org/people-and-organizations/robert-sabuda"
+    },
+    {
+     "t": "UNC Libraries, engenheiros de papel",
+     "u": "https://guides.lib.unc.edu/pop-ups/paperengineers"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT3)"
+   ],
+   "origem": "Estados Unidos",
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@robertsabudareal",
+     "u": "https://www.instagram.com/robertsabudareal/"
+    }
+   ]
+  },
+  {
+   "id": "jay-silver-eric-rosenbaum",
+   "nome": "Jay Silver e Eric Rosenbaum",
+   "mod": [
+    3
+   ],
+   "tipo": "dupla",
+   "obra": "Makey Makey",
+   "ano": "2012",
+   "ctx": "Pesquisadores do MIT Media Lab, Jay Silver e Eric Rosenbaum criaram o Makey Makey, placa que transforma objetos do cotidiano, como frutas ou desenhos a grafite, em teclas de computador. Antes, Silver havia criado o Drawdio (2007), lápis que faz música ao desenhar.",
+   "critica": null,
+   "prob": "O mundo inteiro como interface: qualquer coisa condutiva pode virar botão, e a brincadeira se torna modo de pensar a tecnologia.",
+   "q": [
+    "jogo",
+    "interface",
+    "acessibilidade"
+   ],
+   "tec": [
+    "Makey Makey",
+    "circuitos de alta resistência",
+    "grafite condutivo"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Makey Makey",
+     "u": "https://makeymakey.com"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT4)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/60307041",
+    "t": "MaKey MaKey, An Invention Kit for Everyone (Jay Silver)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@makeymakey",
+     "u": "https://www.instagram.com/makeymakey/"
+    }
+   ]
+  },
+  {
+   "id": "leon-theremin",
+   "nome": "Léon Theremin",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Theremin",
+   "ano": "1920",
+   "ctx": "Lev Sergeyevich Termen (1896-1993), conhecido no Ocidente como Léon Theremin, foi um físico e inventor russo. Em 1920, no Instituto Físico-Técnico de Petrogrado, ao montar um equipamento para medir a densidade de gases, percebeu que a aproximação da mão alterava o som de um circuito oscilador. Daí nasceu o eterofone, depois chamado theremin, um dos primeiros instrumentos eletrônicos e o único tocado sem contato físico. Demonstrou-o a Lenin no Kremlin e, a partir de 1927, nos Estados Unidos, onde a RCA passou a fabricá-lo em série em 1929; mais tarde desenvolveu também dispositivos de escuta para o Estado soviético.",
+   "critica": null,
+   "prob": "O gesto no ar como interface: um instrumento que responde ao campo elétrico do corpo antecipa as interfaces sem toque.",
+   "q": [
+    "corpo",
+    "interface",
+    "som"
+   ],
+   "tec": [
+    "capacitância",
+    "osciladores",
+    "antenas",
+    "válvulas"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leon_Theremin"
+    },
+    {
+     "t": "Smithsonian Magazine, 100 anos do theremin",
+     "u": "https://www.smithsonianmag.com/smart-news/theremin-100-years-anniversary-instrument-music-history-180976437/"
+    },
+    {
+     "t": "Lemelson-MIT, Leon Theremin",
+     "u": "https://lemelson.mit.edu/resources/leon-theremin"
+    },
+    {
+     "t": "Google Arts & Culture, No Touching, Only Playing",
+     "u": "https://artsandculture.google.com/exhibit/no-touching-only-playing-the-theremin/nAIiZkQMODVyKQ"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT4)"
+   ],
+   "origem": "Rússia",
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "Facebook",
+     "u": "https://www.facebook.com/theremin.leon/"
+    }
+   ]
+  },
+  {
+   "id": "peter-vogel",
+   "nome": "Peter Vogel",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Sound Sculptures",
+   "ano": "1969-2017",
+   "ctx": "Peter Vogel (morto em 2017) construiu por mais de quatro décadas esculturas sonoras com circuitos eletrônicos expostos, feitas de geradores de som, transistores, alto-falantes e fotocélulas. As fotocélulas detectam a sombra do público e disparam som ou luz, de modo que o comportamento da obra muda conforme o movimento de quem a observa; as estruturas de fios são, ao mesmo tempo, desenho no espaço e instrumento.",
+   "critica": null,
+   "prob": "O circuito como forma visível: a obra revela o que normalmente fica escondido dentro da caixa preta.",
+   "q": [
+    "circuito",
+    "participação",
+    "som"
+   ],
+   "tec": [
+    "circuitos analógicos",
+    "fotossensores",
+    "alto-falantes"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Peter Vogel Heritage (YouTube)",
+     "u": "https://www.youtube.com/channel/UCJ3WTKUcfJaumesFG47Udgw"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT4)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/59829961",
+    "t": "Peter Vogel, The Sound of Shadows (documentário de Jean Martin e Conall Gleeson, 2011)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "petervogel-heritage.de",
+     "u": "https://www.petervogel-heritage.de/en/start-en/"
+    }
+   ]
+  },
+  {
+   "id": "chris-burden",
+   "nome": "Chris Burden",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Urban Light",
+   "ano": "2008",
+   "ctx": "Conhecido por performances radicais nos anos 1970, Chris Burden passou a construir grandes esculturas e máquinas. Urban Light, no LACMA, reúne 202 postes de iluminação antigos de Los Angeles, restaurados e acesos, como uma praça de luz pública.",
+   "critica": null,
+   "prob": "O objeto urbano descartado vira monumento: a obra pensa a cidade, a memória e o espaço público.",
+   "q": [
+    "espaço público",
+    "memória",
+    "luz"
+   ],
+   "tec": [
+    "postes de iluminação",
+    "eletricidade",
+    "escultura"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Chris_Burden"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT5)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/1423027",
+    "t": "Urban Light: 202 postes antigos de Los Angeles no LACMA"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@chris__burden__art00",
+     "u": "https://www.instagram.com/chris__burden__art00/"
+    }
+   ]
+  },
+  {
+   "id": "leo-villareal",
+   "nome": "Leo Villareal",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "The Bay Lights",
+   "ano": "2013",
+   "ctx": "Leo Villareal programa milhares de LEDs com regras simples para criar padrões de luz que nunca se repetem. Em The Bay Lights, a ponte entre São Francisco e Oakland se torna suporte de uma composição generativa visível de toda a cidade; Multiverse ocupa um corredor da National Gallery of Art.",
+   "critica": null,
+   "prob": "Sistemas simples que geram complexidade: a luz como linguagem algorítmica no espaço público.",
+   "q": [
+    "algoritmo",
+    "luz",
+    "espaço público"
+   ],
+   "tec": [
+    "LEDs endereçáveis",
+    "software generativo"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Leo_Villareal"
+    },
+    {
+     "t": "Leo Villareal explica a tecnologia de The Bay Lights",
+     "u": "https://www.youtube.com/watch?v=ZlA15Uaw4MA"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT5, AT10)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=fgoUCETtxDI",
+    "t": "The Bay Lights, lançamento em 2013"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@leo_villareal_studio",
+     "u": "https://www.instagram.com/leo_villareal_studio/"
+    }
+   ]
+  },
+  {
+   "id": "jenny-holzer",
+   "nome": "Jenny Holzer",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Truisms",
+   "ano": "1977-",
+   "ctx": "Jenny Holzer usa a linguagem como matéria, em frases que ocupam letreiros de LED, cartazes, projeções e bancos de pedra. Os Truisms condensam ideias contraditórias em sentenças curtas, inseridas no fluxo de informação da cidade.",
+   "critica": null,
+   "prob": "Quem fala no espaço público e com que autoridade? A obra tensiona a linguagem da publicidade, do poder e da mídia.",
+   "q": [
+    "linguagem",
+    "espaço público",
+    "poder"
+   ],
+   "tec": [
+    "letreiros de LED",
+    "projeção",
+    "texto"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jenny_Holzer"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT5)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=rqlZLSshbgU",
+    "t": "Jenny Holzer: Programming (montagem de PROTECT PROTECT)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@jennyholzerstudio",
+     "u": "https://www.instagram.com/jennyholzerstudio/"
+    }
+   ]
+  },
+  {
+   "id": "gambiologia",
+   "nome": "Gambiologia",
+   "mod": [
+    3
+   ],
+   "tipo": "coletivo",
+   "origem": "Brasil",
+   "obra": "",
+   "ano": "",
+   "ctx": "Plataforma de arte, tecnologia e educação criada em Belo Horizonte em 2008 por Fred Paulino, Lucas Mafra e Paulo Henrique Pessoa (Ganso), a Gambiologia transforma a gambiarra, tradição brasileira de adaptação e improviso, em linguagem, método e forma de criação. Seus projetos, exposições e oficinas ressignificam sucata eletrônica e objetos descartados, aproximando arte, ciência, sustentabilidade e cultura popular.",
+   "critica": null,
+   "prob": "A gambiarra como saber brasileiro e crítica à obsolescência programada: o gesto de reaproveitar como posição estética e política.",
+   "q": [
+    "materialidade",
+    "obsolescência",
+    "apropriação"
+   ],
+   "tec": [
+    "sucata eletrônica",
+    "circuit bending",
+    "Arduino"
+   ],
+   "premios": [
+    "Participação na ZERO1 Biennial, San José, Califórnia (2012)"
+   ],
+   "fontes": [
+    {
+     "t": "Canal da Gambiologia no YouTube",
+     "u": "https://www.youtube.com/user/gambiologia"
+    },
+    {
+     "t": "ISEA2020, Gambiologia: A Brazilian Approach on Critical Making",
+     "u": "https://isea-archives.siggraph.org/?p=65119"
+    },
+    {
+     "t": "V!RUS (USP), entrevista com Fred Paulino e Lucas Mafra",
+     "u": "https://revistas.usp.br/virus/article/view/228749"
+    },
+    {
+     "t": "Catálogo Gambiólogos 2.0 (Oi Futuro BH, 2014)",
+     "u": "https://issuu.com/gambiologia/docs/catalogo-gambiologos2-web"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT5)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=Fwm0ldvHkYI",
+    "t": "Gambiologia na ZERO1 Biennial, San José (2012, VernissageTV)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@gambiologia.oficial",
+     "u": "https://www.instagram.com/gambiologia.oficial/"
+    }
+   ]
+  },
+  {
+   "id": "trimpin",
+   "nome": "Trimpin",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Instalações mecânico-eletrônicas",
+   "ano": "",
+   "ctx": "Trimpin constrói instrumentos e instalações sonoras que combinam mecânica, eletrônica e controle computacional, fazendo objetos acústicos tocarem sozinhos em grandes composições espaciais.",
+   "critica": null,
+   "prob": "A máquina como intérprete: a automação devolve ao som sua dimensão física e espacial.",
+   "q": [
+    "automatização",
+    "som",
+    "máquina"
+   ],
+   "tec": [
+    "mecânica",
+    "solenoides",
+    "MIDI",
+    "instrumentos acústicos"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Trimpin"
+    },
+    {
+     "t": "Documentário TRIMPIN: The Sound of Invention (Peter Esmonde)",
+     "u": "https://www.youtube.com/watch?v=qPaxWySWhsg"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT6)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=BUayMMO_uYY",
+    "t": "In Studio: Trimpin"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "arts.mit.edu",
+     "u": "https://arts.mit.edu/people/trimpin/"
+    }
+   ]
+  },
+  {
+   "id": "alvin-lucier",
+   "nome": "Alvin Lucier",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "I am sitting in a room",
+   "ano": "1969",
+   "ctx": "Em I am sitting in a room, Alvin Lucier grava sua voz e a reproduz repetidamente no mesmo espaço, até que as ressonâncias da sala apaguem as palavras. A obra faz da acústica do ambiente o verdadeiro instrumento.",
+   "critica": null,
+   "prob": "O espaço como agente: a obra revela as propriedades físicas do lugar e a dissolução da linguagem em vibração.",
+   "q": [
+    "espaço",
+    "linguagem",
+    "materialidade do som"
+   ],
+   "tec": [
+    "gravação e reprodução",
+    "ressonância"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Alvin_Lucier"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT6)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/108059208",
+    "t": "Lucier apresenta I am sitting in a room no Conservatório Real de Haia (2010)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "alvin-lucier-film.com",
+     "u": "http://www.alvin-lucier-film.com/lucier.html"
+    }
+   ]
+  },
+  {
+   "id": "ryoji-ikeda",
+   "nome": "Ryoji Ikeda",
+   "mod": [
+    3,
+    4
+   ],
+   "tipo": "artista",
+   "obra": "test pattern; datamatics",
+   "ano": "",
+   "ctx": "Ryoji Ikeda trabalha com dados, frequências sonoras e projeções em alta resolução, convertendo informação bruta em ambientes audiovisuais de precisão matemática. Em séries como test pattern, datamatics e data.tron, códigos binários e sinais se tornam padrões de luz e som em escala arquitetônica.",
+   "critica": null,
+   "prob": "O sublime dos dados: a obra faz sentir a escala inapreensível da informação e os limites da percepção humana diante dela.",
+   "q": [
+    "dados",
+    "percepção",
+    "sublime",
+    "matemática"
+   ],
+   "tec": [
+    "projeção de alta resolução",
+    "som sintético",
+    "programação"
+   ],
+   "premios": [
+    "Prix Ars Electronica, Golden Nica (Digital Musics), 2001"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.ryojiikeda.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Ryoji_Ikeda"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT6)",
+    "Levantamento de artistas por módulo (fonte indicada: arts.cern)"
+   ],
+   "img": {
+    "pagina": "https://www.ryojiikeda.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/237153145",
+    "t": "test pattern [N°12], The Vinyl Factory, Londres"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@ryoji_ikeda",
+     "u": "https://www.instagram.com/ryoji_ikeda/"
+    }
+   ]
+  },
+  {
+   "id": "cildo-meireles",
+   "nome": "Cildo Meireles",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Volátil",
+   "ano": "1980-1994",
+   "ctx": "Um dos nomes centrais da arte conceitual brasileira, Cildo Meireles cria situações que mobilizam todos os sentidos. Em Volátil, o visitante caminha descalço sobre talco, em um ambiente com cheiro de gás e uma única vela acesa, em uma experiência de tensão e alerta.",
+   "critica": {
+    "texto": "Ao comentar a instalação Cruzeiro do Sul, o crítico britânico Guy Brett observou que o espaço que apequena o objeto é também o que cria sua potência. A observação foi retomada pelo próprio artista em entrevista a Frederico Morais publicada pela revista Tate Etc. em 2008, ano de sua retrospectiva na Tate Modern, e ajuda a ler o modo como sua obra faz do ambiente e da escala parte do trabalho.",
+    "autor": "Guy Brett, citado em entrevista de Cildo Meireles a Frederico Morais",
+    "titulo": "Material language",
+    "veiculo": "Tate Etc., n. 14",
+    "data": "2008",
+    "links": [
+     {
+      "t": "Tate Etc., Material language (2008)",
+      "u": "https://www.tate.org.uk/tate-etc/issue-14-autumn-2008/material-language"
+     }
+    ]
+   },
+   "prob": "A percepção como risco: a obra trabalha com o medo, a iminência e o corpo inteiro do visitante como receptor.",
+   "q": [
+    "percepção",
+    "corpo",
+    "risco",
+    "espaço"
+   ],
+   "tec": [
+    "instalação",
+    "materiais sensoriais (talco, odor, luz)"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://pt.wikipedia.org/wiki/Cildo_Meireles"
+    },
+    {
+     "t": "Babel (2001), Tate Modern",
+     "u": "https://www.youtube.com/watch?v=AIyLRhX7hNA"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT6)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=ZS-Nt2y3S4U",
+    "t": "Instalação Rio oir, Itaú Cultural (2011)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@cildo.meireles",
+     "u": "https://www.instagram.com/cildo.meireles/"
+    }
+   ]
+  },
+  {
+   "id": "david-byrne",
+   "nome": "David Byrne",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Playing the Building",
+   "ano": "2005-2009",
+   "ctx": "Em Playing the Building, David Byrne conectou um órgão antigo à estrutura de um edifício: cada tecla aciona motores, sopros e batidas em vigas, canos e colunas, transformando a arquitetura em instrumento tocado pelo público. A obra foi comissionada em 2005 pela Färgfabriken, em Estocolmo, apresentada em 2008 com a Creative Time no Battery Maritime Building, em Nova York, e em 2009 na Roundhouse, em Londres.",
+   "critica": null,
+   "prob": "A arquitetura como corpo sonoro: o público descobre que o edifício pode ser tocado.",
+   "q": [
+    "espaço",
+    "participação",
+    "som"
+   ],
+   "tec": [
+    "atuadores mecânicos",
+    "ar comprimido",
+    "instalação"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/David_Byrne"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT7)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=VY76sMY78jY",
+    "t": "Playing the Building na Roundhouse, Londres (2009)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@davidbyrneofficial",
+     "u": "https://www.instagram.com/davidbyrneofficial"
+    }
+   ]
+  },
+  {
+   "id": "aram-bartholl",
+   "nome": "Aram Bartholl",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Dead Drops",
+   "ano": "2010",
+   "ctx": "Aram Bartholl, artista baseado em Berlim, traz para o espaço físico elementos da cultura digital, como marcadores de mapas, QR codes e redes offline, revelando a materialidade e a política das infraestruturas de informação. Em Dead Drops, iniciado em 2010 durante residência no Eyebeam, pendrives cimentados em paredes de espaços públicos formam uma rede anônima e offline de troca de arquivos.",
+   "critica": null,
+   "prob": "Onde a internet toca o chão: a obra pergunta sobre privacidade, rede e espaço público.",
+   "q": [
+    "rede",
+    "espaço público",
+    "privacidade"
+   ],
+   "tec": [
+    "QR codes",
+    "circuitos apropriados",
+    "redes offline"
+   ],
+   "premios": [
+    "Residência no Eyebeam, Nova York (2010)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://arambartholl.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Aram_Bartholl"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT7)"
+   ],
+   "img": {
+    "pagina": "https://arambartholl.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://www.youtube.com/watch?v=gxuiPy-Fz4I",
+    "t": "Dead Drops, How to (Nova York, 2010)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@arambartholl",
+     "u": "https://www.instagram.com/arambartholl/"
+    }
+   ]
+  },
+  {
+   "id": "regina-silveira",
+   "nome": "Regina Silveira",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Enigmas e Simulacros",
+   "ano": "1980-",
+   "ctx": "Regina Silveira trabalha com sombras distorcidas, projeções e perspectivas anamórficas, criando imagens que desestabilizam a relação entre objeto e representação. Suas sombras ampliadas ocupam paredes, chãos e fachadas, frequentemente com recursos de luz e projeção.",
+   "critica": {
+    "texto": "Para Márcio Seligmann-Silva, boa parte da obra de Regina Silveira é uma pesquisa em torno do índice, trabalhado na forma de luz, sombra, rastro e traço. Escrito a partir da exposição Linha de Sombra (CCBB Rio, 2009 e 2010), o ensaio liga suas sombras à antiga tradição da skiagraphia, a escrita com sombras, e à história do pensamento sobre a sombra. Antes dele, Teixeira Coelho já lia essa sombra como algo que se desprende do objeto e acaba por recair sobre o próprio espectador.",
+    "autor": "Márcio Seligmann-Silva; Teixeira Coelho",
+    "titulo": "Sombras e luzes: reprodução técnica, os rastros efêmeros do desaparecimento e o puro traço na obra de Regina Silveira; Regina Silveira, a revelação da sombra",
+    "veiculo": "O Eixo e a Roda (UFMG), v. 20, n. 2; acervo ECA-USP",
+    "data": "",
+    "links": [
+     {
+      "t": "Márcio Seligmann-Silva, O Eixo e a Roda (UFMG)",
+      "u": "https://periodicos.ufmg.br/index.php/o_eixo_ea_roda/article/view/28173"
+     },
+     {
+      "t": "Teixeira Coelho, Regina Silveira, a revelação da sombra (acervo ECA-USP)",
+      "u": "https://www.eca.usp.br/acervo/textos/F150.pdf"
+     }
+    ]
+   },
+   "prob": "A sombra que não corresponde ao objeto: a obra questiona a veracidade da imagem e as convenções da perspectiva.",
+   "q": [
+    "percepção",
+    "simulacro",
+    "representação"
+   ],
+   "tec": [
+    "projeção",
+    "vinil recortado",
+    "perspectiva anamórfica"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://pt.wikipedia.org/wiki/Regina_Silveira"
+    },
+    {
+     "t": "O processo criativo de Regina Silveira (documentário)",
+     "u": "https://www.youtube.com/watch?v=z6T4RCVYCsQ"
+    },
+    {
+     "t": "Celso Favaretto, Cartografias da sombra (USP)",
+     "u": "https://repositorio.usp.br/bitstreams/dcefe72f-75d2-41b6-b656-aa890c95fa9a"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT7)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=twPIV1r4iKo",
+    "t": "Octopus Wrap, Olympic Sculpture Park, Seattle Art Museum"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@reginasilveira_art",
+     "u": "https://www.instagram.com/reginasilveira_art/"
+    }
+   ]
+  },
+  {
+   "id": "barrao-chelpa-ferro",
+   "nome": "Barrão + Chelpa Ferro",
+   "mod": [
+    3
+   ],
+   "tipo": "coletivo",
+   "origem": "Brasil",
+   "obra": "Nada Levarei Quando Morrer",
+   "ano": "1997-",
+   "ctx": "Coletivo criado em 1995 no Rio de Janeiro pelos artistas Barrão e Luiz Zerbini e pelo montador de cinema Sergio Mekler, o Chelpa Ferro (antiga gíria para dinheiro, escolhida pelo som) pesquisa fontes sonoras acústicas e eletrônicas por meio de máquinas e mecanismos não convencionais, combinados a instrumentos musicais, em esculturas, instalações e performances. Estreou no Festival Videobrasil em 1998, participou das bienais de São Paulo (2002 e 2004) e de Havana (2003) e representou o Brasil na Bienal de Veneza em 2005. Em Acusma, vasos de cerâmica acoplados a alto-falantes emitem ruídos e vozes.",
+   "critica": null,
+   "prob": "O objeto cotidiano como instrumento: ruído, acaso e montagem como linguagem.",
+   "q": [
+    "som",
+    "objeto",
+    "apropriação"
+   ],
+   "tec": [
+    "motores",
+    "objetos encontrados",
+    "alto-falantes",
+    "eletrônica"
+   ],
+   "premios": [
+    "Abriu o programa Prêmio CCBB Contemporâneo com a mostra Sonorama"
+   ],
+   "fontes": [
+    {
+     "t": "Videobrasil, Chelpa Ferro",
+     "u": "https://site.videobrasil.org.br/vca/chelpa"
+    },
+    {
+     "t": "Galeria Vermelho, Chelpa Ferro",
+     "u": "https://galeriavermelho.com.br/en/?p=6220"
+    },
+    {
+     "t": "Museu de Arte da Pampulha, Acusma",
+     "u": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/fundacao-municipal-de-cultura/2020/Chelpa%20Ferro%20-%20Museu%20de%20Arte%20da%20Pampulha.pdf"
+    },
+    {
+     "t": "ARS (UFRJ), entrevista com o Chelpa Ferro (2024)",
+     "u": "https://www.revistas.ufrj.br/index.php/ae/article/view/66388"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT7)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=XHCYAld3Ubw",
+    "t": "Sonorama, Prêmio CCBB Contemporâneo (canal-arte)"
+   },
+   "pesquisa": "2026-11-26",
+   "img": {
+    "pagina": "https://galeriavermelho.com.br/en/?p=6220"
+   }
+  },
+  {
+   "id": "massimo-banzi",
+   "nome": "Massimo Banzi et al.",
+   "mod": [
+    3
+   ],
+   "tipo": "coletivo",
+   "obra": "Arduino",
+   "ano": "2005-",
+   "ctx": "Massimo Banzi é um dos cofundadores do Arduino, placa de prototipagem eletrônica de código aberto criada em Ivrea, na Itália, que se tornou a principal ferramenta de computação física para artistas e designers.",
+   "critica": null,
+   "prob": "A ferramenta aberta como política: democratizar o acesso à eletrônica muda quem pode criar com ela.",
+   "q": [
+    "código aberto",
+    "acessibilidade",
+    "ferramenta"
+   ],
+   "tec": [
+    "Arduino",
+    "microcontroladores",
+    "hardware aberto"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Arduino",
+     "u": "https://www.arduino.cc"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Massimo_Banzi"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT9; livro Getting Started with Arduino)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=UoBUXOOdLXY",
+    "t": "How Arduino is open-sourcing imagination (TEDGlobal 2012)"
+   },
+   "pesquisa": "2026-11-26"
+  },
+  {
+   "id": "rafael-lozano-hemmer",
+   "nome": "Rafael Lozano-Hemmer",
+   "mod": [
+    3,
+    5
+   ],
+   "tipo": "artista",
+   "obra": "Pulse Room",
+   "ano": "2006",
+   "ctx": "Artista mexicano-canadense, Rafael Lozano-Hemmer trabalha com ideias da arquitetura, do teatro tecnológico e da performance. Em suas “arquiteturas relacionais”, como Vectorial Elevation (Zócalo, 1999-2000) e Body Movies (2001), o público intervém no espaço urbano; em Pulse Room e Pulse Index, sensores biométricos transformam batimentos e impressões digitais em luz e imagem.",
+   "critica": {
+    "texto": "Para Ulrik Ekman, as arquiteturas relacionais de Lozano-Hemmer, como Body Movies e Under Scan, apresentam ao público feixes de imagens corporais estranhas que alteram a percepção do espaço sem impor desorientação ou ruptura radical. Segundo o autor, essas obras propõem modificações relativamente discretas, cujos potenciais relacionais produzem surpresa e prazer perceptivo para indivíduos e grupos.",
+    "autor": "Ulrik Ekman",
+    "titulo": "Of the Untouchability of Embodiment I: Rafael Lozano-Hemmer's Relational Architectures",
+    "veiculo": "CTheory",
+    "data": "",
+    "links": [
+     {
+      "t": "CTheory (PDF)",
+      "u": "https://journals.uvic.ca/index.php/ctheory/article/view/14943/5839"
+     }
+    ]
+   },
+   "prob": "Quem ocupa o espaço público e de que forma? A obra torna visível a vigilância, a biometria e a presença do corpo, ao mesmo tempo em que convida à participação coletiva.",
+   "q": [
+    "participação",
+    "vigilância",
+    "corpo",
+    "espaço público",
+    "biometria"
+   ],
+   "tec": [
+    "sensores biométricos",
+    "rastreamento corporal",
+    "projeção",
+    "robótica de luz",
+    "redes"
+   ],
+   "premios": [
+    "Representou o México na Bienal de Veneza (2007)",
+    "Exposição Pulse no Hirshhorn Museum, Washington (2018-2019)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.lozano-hemmer.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Rafael_Lozano-Hemmer"
+    },
+    {
+     "t": "Rhizome, Relational Architecture",
+     "u": "https://old.rhizome.org/editorial/2001/nov/09/relational-architecture"
+    },
+    {
+     "t": "Pulse, Hirshhorn Museum (Vimeo)",
+     "u": "https://vimeo.com/298388503"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT9, AT13)",
+    "Levantamento de artistas por módulo"
+   ],
+   "img": {
+    "pagina": "https://www.lozano-hemmer.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/33929373",
+    "t": "Pulse Room, Pavilhão do México, 52ª Bienal de Veneza (2007)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@lozanohemmer",
+     "u": "https://www.instagram.com/lozanohemmer/"
+    }
+   ]
+  },
+  {
+   "id": "camille-utterback",
+   "nome": "Camille Utterback",
+   "mod": [
+    3,
+    5
+   ],
+   "tipo": "artista",
+   "obra": "Text Rain (com Romy Achituv)",
+   "ano": "1999",
+   "ctx": "Camille Utterback desenvolve instalações que respondem aos movimentos e gestos dos visitantes. Em Text Rain, criado com Romy Achituv, letras caem sobre a imagem projetada do público e se acumulam em seus braços e corpos; em Untitled 5 (2004), o deslocamento das pessoas deixa rastros pictóricos.",
+   "critica": null,
+   "prob": "O corpo como pincel e leitor: a obra transforma presença e movimento em escrita e pintura.",
+   "q": [
+    "corpo",
+    "linguagem",
+    "participação",
+    "gesto"
+   ],
+   "tec": [
+    "visão computacional",
+    "projeção",
+    "software interativo"
+   ],
+   "premios": [
+    "MacArthur Fellowship (2009)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://camilleutterback.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Camille_Utterback"
+    },
+    {
+     "t": "Palestra de Camille Utterback, University of Utah",
+     "u": "https://vimeo.com/218835694"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT10, AT12)",
+    "Levantamento de artistas por módulo (fonte indicada: Blanton Museum)"
+   ],
+   "img": {
+    "pagina": "https://camilleutterback.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/13141591",
+    "t": "Text Rain (Vimeo da artista)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@camilleutterback",
+     "u": "https://www.instagram.com/camilleutterback/"
+    }
+   ]
+  },
+  {
+   "id": "guto-nobrega",
+   "nome": "Guto Nóbrega",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Breathing",
+   "ano": "",
+   "ctx": "Artista e professor da EBA/UFRJ, Guto Nóbrega coordena com Malu Fragoso o NANO, Núcleo de Arte e Novos Organismos. Sua pesquisa envolve organismos artificiais, plantas robóticas e sistemas eletrônicos acoplados a seres vivos. Em Breathing, uma criatura híbrida, feita de uma planta e de um sistema artificial, responde ao ambiente por meio de movimento, luz e ruído mecânico.",
+   "critica": {
+    "texto": "Artur Cabral Reis e Guto Nóbrega analisam Breathing a partir de Gilbert Simondon, como acoplamento aberto entre sistemas maquínicos e organismos vivos em estado metaestável. A obra é tratada como caso em que a agência emerge da relação entre planta, circuito e participante, e não de um dos elementos isoladamente.",
+    "autor": "Artur Cabral Reis e Guto Nóbrega",
+    "titulo": "(artigo sobre sistemas metaestáveis e a obra Breathing)",
+    "veiculo": "DATJournal, v. 10, n. 1",
+    "data": "2025",
+    "nota": "Análise acadêmica com coautoria do próprio artista. Perspectiva crítica independente pendente.",
+    "links": [
+     {
+      "t": "DATJournal (PDF)",
+      "u": "https://datjournal.anhembi.br/dat/article/download/981/676/3082"
+     }
+    ]
+   },
+   "prob": "O que é um organismo quando planta, máquina e humano formam um único sistema? A produção discute hibridização, vida artificial e a noção de hiperorganismo.",
+   "q": [
+    "natureza e tecnologia",
+    "vida artificial",
+    "hiperorganismo",
+    "percepção"
+   ],
+   "tec": [
+    "sensores biológicos",
+    "robótica",
+    "microcontroladores",
+    "plantas vivas"
+   ],
+   "premios": [],
+   "video": {
+    "u": "https://vimeo.com/9860198",
+    "t": "Breathing (Vimeo, canal do artista)"
+   },
+   "fontes": [
+    {
+     "t": "NANO, Núcleo de Arte e Novos Organismos",
+     "u": "https://nano.eba.ufrj.br"
+    },
+    {
+     "t": "Breathing no Vimeo",
+     "u": "https://vimeo.com/9860198"
+    },
+    {
+     "t": "Para uma crítica da arte e seus objetos técnicos (Arte & Ensaios, 2014)",
+     "u": "https://revistas.ufrj.br/index.php/ae/article/download/20702/11864/48294"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT11)",
+    "Artistas brasileiros (fonte indicada: Impactum Journals)"
+   ],
+   "redes": [
+    {
+     "t": "@gutonobregart.work",
+     "u": "https://www.instagram.com/gutonobregart.work/"
+    }
+   ]
+  },
+  {
+   "id": "david-rokeby",
+   "nome": "David Rokeby",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Very Nervous System",
+   "ano": "1982-1991",
+   "ctx": "Em Very Nervous System, David Rokeby usa câmeras e processamento de imagem para traduzir os movimentos do corpo em som, em tempo real. A obra é uma das pioneiras da interação corporal sem interface física.",
+   "critica": null,
+   "prob": "A relação entre corpo e sistema como um circuito de retroalimentação: quem conduz quem?",
+   "q": [
+    "corpo",
+    "interação",
+    "retroalimentação"
+   ],
+   "tec": [
+    "visão computacional",
+    "síntese sonora"
+   ],
+   "premios": [
+    "Primeiro Petro-Canada Award for Media Arts, por Very Nervous System (1988)",
+    "Prix Ars Electronica, Award of Distinction em Arte Interativa (1991)",
+    "Primeiro BAFTA de arte interativa, por Watched and Measured (2000)",
+    "Prix Ars Electronica, Golden Nica em Arte Interativa (2002)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "http://www.davidrokeby.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/David_Rokeby"
+    },
+    {
+     "t": "Vimeo do artista",
+     "u": "https://vimeo.com/davidrokeby"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT12)"
+   ],
+   "img": {
+    "pagina": "http://www.davidrokeby.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/461562748",
+    "t": "Rokeby demonstra Very Nervous System, SIGGRAPH 1988"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "davidrokeby.com",
+     "u": "http://www.davidrokeby.com/"
+    }
+   ]
+  },
+  {
+   "id": "myron-krueger",
+   "nome": "Myron Krueger",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Videoplace",
+   "ano": "1975-1985",
+   "ctx": "Pioneiro do que chamou de “realidade artificial”, Myron Krueger criou em Videoplace ambientes em que a silhueta do visitante, captada por câmera, interage com elementos gráficos projetados, sem luvas ou óculos.",
+   "critica": null,
+   "prob": "O ambiente responsivo como forma de arte: a obra antecipa a realidade virtual e a interação corporal.",
+   "q": [
+    "corpo",
+    "interação",
+    "ambiente responsivo"
+   ],
+   "tec": [
+    "câmeras",
+    "processamento de imagem",
+    "projeção"
+   ],
+   "premios": [
+    "Prix Ars Electronica, primeira Golden Nica da categoria Arte Interativa, por Videoplace (1990)"
+   ],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Myron_W._Krueger"
+    },
+    {
+     "t": "Videoplace, SIGGRAPH 1988 (ACM SIGGRAPH)",
+     "u": "https://player.vimeo.com/video/274261717"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT12)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/15136354",
+    "t": "Videoplace no Prix Ars Electronica 1990 (ars history)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "awexr.com",
+     "u": "https://www.awexr.com/hall-of-fame/22-myron-w-krueger"
+    },
+    {
+     "t": "dam.org",
+     "u": "https://dam.org/museum/artists_ui/artists/krueger-myron/"
+    }
+   ]
+  },
+  {
+   "id": "sommerer-mignonneau",
+   "nome": "Christa Sommerer e Laurent Mignonneau",
+   "mod": [
+    3,
+    5
+   ],
+   "tipo": "dupla",
+   "obra": "Interactive Plant Growing",
+   "ano": "1992",
+   "ctx": "Christa Sommerer e Laurent Mignonneau desenvolvem instalações interativas inspiradas em processos de vida artificial. Em Interactive Plant Growing, o toque do visitante em plantas reais faz crescer plantas virtuais projetadas; a participação do público interfere diretamente no comportamento da obra.",
+   "critica": null,
+   "prob": "Vida artificial e evolução: o público como agente que faz crescer, mudar e desaparecer organismos virtuais.",
+   "q": [
+    "vida artificial",
+    "natureza e tecnologia",
+    "participação"
+   ],
+   "tec": [
+    "sensores em plantas reais",
+    "computação gráfica",
+    "sistemas evolutivos"
+   ],
+   "premios": [
+    "Prix Ars Electronica, Golden Nica em Arte Interativa, por A-Volve (1994)",
+    "Fundaram em 2004 o programa Interface Cultures na Universidade de Artes de Linz"
+   ],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Christa_Sommerer"
+    },
+    {
+     "t": "A-Volve no Prix Ars Electronica 1994 (Vimeo)",
+     "u": "https://vimeo.com/7723546"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT12)",
+    "Levantamento de artistas por módulo (fonte indicada: ZKM)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=JXX7JNFD2X8",
+    "t": "Interactive Plant Growing"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@christasommerer",
+     "u": "https://www.instagram.com/christasommerer/"
+    }
+   ]
+  },
+  {
+   "id": "laetitia-sonami",
+   "nome": "Laetitia Sonami",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Lady's Glove",
+   "ano": "",
+   "ctx": "Compositora, performer e construtora de instrumentos baseada na região de São Francisco desde 1978, Laetitia Sonami criou o Lady's Glove, luva com sensores que acompanha o movimento da mão e do corpo e transforma o gesto em controle de som eletrônico. Ela o concebeu como uma forma mais fluida de tocar música por computador e também como provocação irônica ao vestuário hipermasculino dos sistemas de realidade virtual.",
+   "critica": null,
+   "prob": "O corpo como instrumento: o gesto expressivo reintroduzido na música eletrônica.",
+   "q": [
+    "corpo",
+    "gesto",
+    "som"
+   ],
+   "tec": [
+    "luva com sensores",
+    "síntese sonora"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Laetitia_Sonami"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT13)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/43025087",
+    "t": "Lady's Glove, performance na Galeria Mochvara, Zagreb (2012)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "sonami.net",
+     "u": "https://sonami.net/portfolio/items/ladys-glove/"
+    }
+   ]
+  },
+  {
+   "id": "jeffrey-shaw",
+   "nome": "Jeffrey Shaw",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "The Legible City",
+   "ano": "1989",
+   "ctx": "Em The Legible City, Jeffrey Shaw convida o visitante a pedalar uma bicicleta fixa por cidades feitas de letras tridimensionais, em uma das obras fundadoras dos ambientes virtuais navegáveis.",
+   "critica": null,
+   "prob": "A cidade como texto e o percurso como leitura: o corpo em movimento escreve o próprio caminho.",
+   "q": [
+    "linguagem",
+    "espaço",
+    "corpo"
+   ],
+   "tec": [
+    "computação gráfica 3D",
+    "interface física (bicicleta)",
+    "projeção"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Jeffrey Shaw Compendium",
+     "u": "https://www.jeffreyshawcompendium.com"
+    },
+    {
+     "t": "Distributed Legible City (1998, ZKM)",
+     "u": "https://vimeo.com/137850207"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT13)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/138116261",
+    "t": "Legible City (1989), Vimeo do artista"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "jeffreyshawcompendium.com",
+     "u": "https://www.jeffreyshawcompendium.com/"
+    }
+   ]
+  },
+  {
+   "id": "sasa-spacal",
+   "nome": "Saša Spačal",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Myconnect",
+   "ano": "",
+   "ctx": "Artista pós-mídia baseada em Liubliana, Saša Spačal trabalha na interseção entre pesquisa de sistemas vivos, arte contemporânea e arte sonora, pensando um período pós-humano em que o ser humano é um entre muitos elementos do ecossistema. Em Myconnect, criado com Mirjan Švagelj e Anil Podgornik, um circuito de retroalimentação liga o corpo humano a uma rede de micélio, convertendo sinais biológicos em som, luz e vibração. Seus trabalhos passaram por Ars Electronica, CCCB e Nova Galeria Tretyakov.",
+   "critica": null,
+   "prob": "Simbiose e interespécies: o humano deixa de ser centro e passa a compor um sistema com outros organismos.",
+   "q": [
+    "natureza e tecnologia",
+    "interespécies",
+    "corpo"
+   ],
+   "tec": [
+    "biofeedback",
+    "micélio",
+    "sensores"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Vimeo da artista",
+     "u": "https://vimeo.com/sasaspacal"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT13)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=hDUNPLschCI",
+    "t": "Myconnect, com Mirjan Švagelj e Anil Podgornik (Prix Cube 2016)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@sasaspacal",
+     "u": "https://www.instagram.com/sasaspacal/"
+    }
+   ]
+  },
+  {
+   "id": "andrew-adamatzky",
+   "nome": "Andrew Adamatzky",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Pesquisa em computação não convencional",
+   "ano": "",
+   "ctx": "Cientista que dirige o Unconventional Computing Laboratory, Andrew Adamatzky pesquisa formas de computação com organismos e materiais, como bolores limosos e fungos, citado na ementa como referência de pesquisa.",
+   "critica": null,
+   "prob": "O que é computar? A pesquisa desloca a computação do silício para organismos vivos.",
+   "q": [
+    "inteligência não humana",
+    "natureza e tecnologia"
+   ],
+   "tec": [
+    "computação não convencional",
+    "fungos",
+    "bolores limosos"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Andrew_Adamatzky"
+    },
+    {
+     "t": "Canal do pesquisador no YouTube",
+     "u": "https://www.youtube.com/c/AndyAdamatzky"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT13)"
+   ],
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "X (@ucgbristol)",
+     "u": "https://x.com/ucgbristol"
+    }
+   ]
+  },
+  {
+   "id": "imogen-heap",
+   "nome": "Imogen Heap",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Mi.Mu Gloves",
+   "ano": "",
+   "ctx": "Musicista e compositora, Imogen Heap desenvolveu com uma equipe de colaboradores as Mi.Mu Gloves, luvas com sensores que permitem compor e manipular som ao vivo apenas com gestos.",
+   "critica": null,
+   "prob": "Liberar o corpo do teclado: o gesto como forma de composição musical.",
+   "q": [
+    "corpo",
+    "gesto",
+    "som"
+   ],
+   "tec": [
+    "luvas com sensores",
+    "mapeamento gestual",
+    "software musical"
+   ],
+   "premios": [
+    "Duas vezes vencedora do Grammy"
+   ],
+   "fontes": [
+    {
+     "t": "Mi.Mu Gloves",
+     "u": "https://mimugloves.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Imogen_Heap"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT13)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/90252137",
+    "t": "Imogen Heap demonstra as Mi.Mu Gloves (Dezeen, 2014)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@imogenheap",
+     "u": "https://www.instagram.com/imogenheap/"
+    }
+   ]
+  },
+  {
+   "id": "random-international",
+   "nome": "Random International",
+   "mod": [
+    3,
+    5
+   ],
+   "tipo": "coletivo",
+   "obra": "Rain Room",
+   "ano": "2012",
+   "ctx": "Estúdio fundado por Hannes Koch e Florian Ortkrass, Random International trabalha com instalações sensoriais, movimento, robótica e sistemas responsivos. Em Rain Room, uma chuva contínua se interrompe onde o visitante está, permitindo caminhar sob a água sem se molhar.",
+   "critica": null,
+   "prob": "Controle e confiança: a obra coloca o corpo diante de um sistema que reage a ele e pergunta até onde confiamos na máquina.",
+   "q": [
+    "controle",
+    "corpo",
+    "ambiente responsivo",
+    "participação"
+   ],
+   "tec": [
+    "câmeras 3D",
+    "sistema hidráulico",
+    "rastreamento corporal"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.random-international.com"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Random_International"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT13)",
+    "Levantamento de artistas por módulo"
+   ],
+   "img": {
+    "pagina": "https://www.random-international.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://player.vimeo.com/video/51830893",
+    "t": "Rain Room, The Curve, Barbican (2012)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@randominternational",
+     "u": "https://www.instagram.com/randominternational/"
+    }
+   ]
+  },
+  {
+   "id": "studio-roosegaarde",
+   "nome": "Studio Roosegaarde",
+   "mod": [
+    3
+   ],
+   "tipo": "estúdio",
+   "obra": "Waterlicht",
+   "ano": "",
+   "ctx": "Liderado por Daan Roosegaarde, o estúdio cria instalações de luz, cinéticas e responsivas em escala urbana. Em Waterlicht, linhas de luz evocam uma inundação virtual; em Dune e Lotus Dome, as obras reagem à presença e ao movimento das pessoas.",
+   "critica": null,
+   "prob": "Paisagem, clima e tecnologia: a luz como alerta poético sobre a relação entre cidade e natureza.",
+   "q": [
+    "natureza e tecnologia",
+    "espaço público",
+    "ambiente responsivo"
+   ],
+   "tec": [
+    "LEDs",
+    "lasers",
+    "sensores de presença",
+    "materiais cinéticos"
+   ],
+   "premios": [
+    "IES NYC Lumen Award (2020), por Waterlicht",
+    "Global Future Design Award (2019), por Waterlicht",
+    "LIT Lighting Designer of the Year, EUA (2017)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.studioroosegaarde.net"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daan_Roosegaarde"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT13)",
+    "Levantamento de artistas por módulo (Daan Roosegaarde)"
+   ],
+   "img": {
+    "pagina": "https://www.studioroosegaarde.net",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/127582998",
+    "t": "WATERLICHT, vídeo oficial (Studio Roosegaarde)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "studioroosegaarde.net",
+     "u": "https://www.studioroosegaarde.net/project/waterlicht"
+    }
+   ]
+  },
+  {
+   "id": "teamlab",
+   "nome": "teamLab",
+   "mod": [
+    3,
+    5
+   ],
+   "tipo": "coletivo",
+   "obra": "Borderless; Planets",
+   "ano": "2018-",
+   "ctx": "Coletivo interdisciplinar fundado em Tóquio, o teamLab produz ambientes imersivos e instalações digitais que respondem à presença e à interação do público. Em Borderless e Planets, imagens de natureza projetadas migram entre salas e se transformam com os corpos dos visitantes.",
+   "critica": null,
+   "prob": "A dissolução das fronteiras entre obras, entre corpo e imagem e entre visitantes. Também levanta a questão do espetáculo e da experiência imersiva como produto.",
+   "q": [
+    "imersão",
+    "participação",
+    "natureza e tecnologia",
+    "espetáculo"
+   ],
+   "tec": [
+    "projeção",
+    "sensores",
+    "software em tempo real"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.teamlab.art"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/TeamLab"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT13)",
+    "Levantamento de artistas por módulo (fonte indicada: Thoma Foundation)"
+   ],
+   "img": {
+    "pagina": "https://www.teamlab.art",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://www.youtube.com/watch?v=2QlRvdhwr9g",
+    "t": "teamLab Borderless, vídeo de destaque (Odaiba, 2018-2022)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@teamlab_borderless",
+     "u": "https://www.instagram.com/teamlab_borderless/"
+    }
+   ]
+  },
+  {
+   "id": "ryota-kuwakubo",
+   "nome": "Ryota Kuwakubo",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "The Tenth Sentiment",
+   "ano": "2010",
+   "ctx": "Em The Tenth Sentiment, Ryota Kuwakubo faz um pequeno trem com uma luz percorrer objetos cotidianos em uma sala escura; as sombras projetadas nas paredes compõem paisagens em movimento a partir de cestos, lápis e utensílios.",
+   "critica": null,
+   "prob": "A escala e a ilusão: objetos banais se tornam paisagem pela sombra e pelo movimento.",
+   "q": [
+    "percepção",
+    "escala",
+    "sombra"
+   ],
+   "tec": [
+    "LED",
+    "mecanismo móvel",
+    "objetos cotidianos"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "LOST #16, Sapporo International Art Festival 2017",
+     "u": "https://www.youtube.com/watch?v=CCynVAgRhL4"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 3 (AT14)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=JH4lOjE3k84",
+    "t": "The Tenth Sentiment (10番目の感傷)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "ryotakuwakubo.com",
+     "u": "https://www.ryotakuwakubo.com/"
+    }
+   ]
+  },
+  {
+   "id": "sciarts",
+   "nome": "SCIArts",
+   "mod": [
+    3
+   ],
+   "tipo": "coletivo",
+   "origem": "Brasil",
+   "obra": "Atrator Poético",
+   "ano": "",
+   "ctx": "Equipe interdisciplinar formada em São Paulo em meados dos anos 1990 (as fontes registram 1995 e 1996) por artistas e pesquisadores como Milton Sogabe, Rosangella Leote, Hermes Renato Hildebrand, Fernando Fogliano, Julia Blumenschein e Gilson Domingues, o SCIArts cria instalações interativas que exploram as relações entre arte e ciência por meio da tecnologia, com técnicos e cientistas convidados conforme o projeto. O nome vem de uma placa de computador, um sistema de controle para instalações de arte. Em Atrator Poético, mostrada na exposição Cinético Digital do Itaú Cultural, o grupo amplia com câmeras as formas de campos magnéticos e as apresenta ao público; Metacampo foi exibida no Itaú Cultural em 2010.",
+   "critica": null,
+   "prob": "A fronteira entre experimento científico e obra de arte.",
+   "q": [
+    "arte e ciência",
+    "interação"
+   ],
+   "tec": [
+    "instalação interativa",
+    "campos magnéticos",
+    "câmeras",
+    "sistemas de controle eletrônico"
+   ],
+   "premios": [
+    "Prêmio Sérgio Motta (2000 e 2005)"
+   ],
+   "fontes": [
+    {
+     "t": "Jornal da Unicamp, sobre Atrator Poético",
+     "u": "https://www2.unicamp.br/unicamp/unicamp_hoje/jornalPDF/ju296pg04.pdf"
+    },
+    {
+     "t": "ICAA/MFAH, Milton Sogabe e a fundação do SCIArts",
+     "u": "https://icaa.mfah.org/s/en/item/1111389"
+    },
+    {
+     "t": "Escavador, Rosangella Leote (currículo Lattes)",
+     "u": "https://www.escavador.com/sobre/3531099/rosangela-da-silva-leote"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: SciELO)"
+   ],
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "sciarts.org.br",
+     "u": "https://www.sciarts.org.br/"
+    }
+   ]
+  },
+  {
+   "id": "anaisa-franco",
+   "nome": "Anaisa Franco",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Psychosomatics (On Shame)",
+   "ano": "2010-",
+   "ctx": "Nascida em São Paulo em 1981, formada pela FAAP e mestre em Digital Art and Technology pela Universidade de Plymouth, Anaisa Franco se define como artista-arquiteta dedicada a ativar espaços públicos por meio de esculturas afetivas. Desde 2006 desenvolve obras em medialabs e residências como Medialab Prado, Hangar (Barcelona) e Cité Internationale des Arts (Paris), trabalhando com robótica e eletrônica low-fi para criar esculturas interativas que conectam processos mecânicos ao inconsciente humano, como a série Psychosomatics.",
+   "critica": {
+    "texto": "Em texto encomendado pelo Hangar, Vanina Hofman, curadora que acompanhou a artista desde Connected Memories (2008), percorre a obra de Franco a partir dos corpos que ela mobiliza: o corpo que cria, o corpo literal das primeiras instalações interativas e, mais recentemente, corpos em transição, que evoluem e flutuam e permitem à artista explorar os seres humanos em suas novas condições tecnológicas.",
+    "autor": "Vanina Hofman",
+    "titulo": "Sensing, Situated, Measurable Bodies",
+    "veiculo": "Hangar, Text Collection",
+    "data": "2024",
+    "links": [
+     {
+      "t": "Hangar (PDF, inglês)",
+      "u": "https://text-collection.hangar.org/wp-content/uploads/2024/06/ENG-Anaisa-Franco-by-Vanina-Hofman-1.pdf"
+     },
+     {
+      "t": "Hangar (PDF, espanhol)",
+      "u": "https://text-collection.hangar.org/wp-content/uploads/2024/06/CAST-Anaisa-Franco-por-Vanina-Hofman.pdf"
+     }
+    ]
+   },
+   "prob": "Esculturas que sentem: afeto, presença e a ideia de um objeto que responde.",
+   "q": [
+    "afeto",
+    "corpo",
+    "interação"
+   ],
+   "tec": [
+    "sensores",
+    "microcontroladores",
+    "escultura"
+   ],
+   "premios": [
+    "VI ARCOmadrid/BEEP Electronic Art Award (2011)",
+    "Menção honrosa no 6º Prêmio Sergio Motta, pelo projeto Spiderrrbot (2005)",
+    "Japan Media Arts Festival, seleção do júri, por Circulatory System (21ª edição)",
+    "Prêmio da EMARE, European Media Art Network, por On Shame",
+    "Residência na Cité Internationale des Arts, Paris (2012)",
+    "Residência de longa duração no Hangar, Barcelona (2020-2023)"
+   ],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.anaisafranco.com"
+    },
+    {
+     "t": "Experimenta, perfil",
+     "u": "https://experimenta.org/?p=7549"
+    },
+    {
+     "t": "Japan Media Arts Festival",
+     "u": "https://j-mediaarts.jp/en/award/single/circulatory-system/index-2.html"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: Impactum Journals)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=ZlCpGta6zFY",
+    "t": "Interlace (YouTube, Anaisa Franco)"
+   },
+   "img": {
+    "pagina": "https://www.anaisafranco.com"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@anaisafranco",
+     "u": "https://www.instagram.com/anaisafranco/"
+    }
+   ]
+  },
+  {
+   "id": "tania-fraga",
+   "nome": "Tania Fraga",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Caracolomobile",
+   "ano": "",
+   "ctx": "Artista e arquiteta, doutora em Comunicação e Semiótica pela PUC-SP, Tania Fraga trabalha com arte computacional interativa desde 1987, usando tecnologias de realidade virtual. Foi professora do Instituto de Artes da UnB, onde atua como pesquisadora associada, e é vice-presidente do Instituto de Matemática e Arte de São Paulo. Pesquisa sistemas computacionais afetivos que integram poeticamente objetos físicos e virtuais em simbiose com as pessoas.",
+   "critica": null,
+   "prob": "A matemática como matéria poética e o ambiente virtual como espaço de experiência.",
+   "q": [
+    "matemática",
+    "espaço",
+    "interface"
+   ],
+   "tec": [
+    "ambientes virtuais",
+    "interfaces",
+    "sistemas computacionais"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Canal da artista no YouTube",
+     "u": "https://www.youtube.com/channel/UCAakWU4uQ4Z2deD0F-fildg"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: Impactum Journals)"
+   ],
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@taniafraga_atelie",
+     "u": "https://www.instagram.com/taniafraga_atelie/"
+    }
+   ]
+  },
+  {
+   "id": "diana-domingues",
+   "nome": "Diana Domingues",
+   "mod": [
+    3,
+    5
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "INSN(H)AK(R)ES",
+   "ano": "",
+   "ctx": "Professora, pesquisadora e artista multimídia (1947-2025), Diana Domingues desenvolveu instalações interativas e imersivas que articulam arte, ciência, robótica e sistemas tecnológicos, investigando as relações entre corpo, ambiente e sistemas digitais. Obras como INSN(H)AK(R)ES integram a história da web arte e da arte interativa no Brasil.",
+   "critica": {
+    "texto": "Edson Borges dedicou à artista o livro Arte, corpo e tecnologia digital interativa (2024), que lê sua produção a partir das formas pelas quais a tecnologia interativa expande o corpo e os modos de sentir. O arquivo documental do ICAA, no Museum of Fine Arts de Houston, ao registrar a mostra Connexio (MAC USP, 1990), descreve Domingues como pioneira da videoinstalação no Brasil.",
+    "autor": "Edson Borges; ICAA/MFAH",
+    "titulo": "Arte, corpo e tecnologia digital interativa: formas expandidas de ser e sentir na obra de Diana Domingues",
+    "veiculo": "livro (eduCAPES); arquivo ICAA/MFAH",
+    "data": "2024",
+    "links": [
+     {
+      "t": "Edson Borges, livro (2024)",
+      "u": "https://educapes.capes.gov.br/bitstream/capes/744589/1/arte-corpo-e-tecnologia-digital-interativa-formas-expandidas-de-ser-e-sentir-na-obra-de-diana-domingues.pdf"
+     },
+     {
+      "t": "ICAA/MFAH, registro sobre Connexio",
+      "u": "https://icaa.mfah.org/s/en/item/1111229"
+     }
+    ]
+   },
+   "prob": "O corpo em diálogo com sistemas artificiais: interatividade como ritual e como experiência sensorial.",
+   "q": [
+    "corpo",
+    "imersão",
+    "ritual",
+    "interação"
+   ],
+   "tec": [
+    "instalações interativas",
+    "robótica",
+    "realidade virtual"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Lisboa e Morais, Proposições da artemídia nas obras de Lucas Bambozzi e Diana Domingues (Art&Sensorium, 2019)",
+     "u": "https://periodicos.unespar.edu.br/sensorium/article/download/2646/1817/7221"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fontes indicadas: Impactum Journals; LatinArt.com)"
+   ],
+   "pesquisa": "2026-11-26",
+   "video": {
+    "u": "https://www.youtube.com/watch?v=v9HElj0X6vA",
+    "t": "INSN(H)AK(R)ES por Diana Domingues, série Falas da Web Arte no Brasil"
+   },
+   "redes": [
+    {
+     "t": "Publicação da obra no Instagram",
+     "u": "https://www.instagram.com/p/DKmyKBjM6S5/"
+    }
+   ]
+  },
+  {
+   "id": "daniel-rozin",
+   "nome": "Daniel Rozin",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "obra": "Wooden Mirror",
+   "ano": "1999",
+   "ctx": "Daniel Rozin desenvolve espelhos mecânicos interativos: centenas de peças de madeira, metal ou outros materiais movidas por motores reproduzem a imagem de quem está diante delas, captada por câmera e processada por software próprio. Wooden Mirror (1999), com 830 peças de madeira, inaugura a série, que investiga a fronteira entre digital e analógico, experiência virtual e física, ordem e caos.",
+   "critica": null,
+   "prob": "O espelho sem vidro: a imagem do visitante é reconstruída pela matéria e pelo movimento, entre o digital e o físico.",
+   "q": [
+    "percepção",
+    "materialidade",
+    "corpo"
+   ],
+   "tec": [
+    "motores",
+    "câmera",
+    "microcontrolador",
+    "software próprio"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Daniel_Rozin"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: bitforms gallery)"
+   ],
+   "video": {
+    "u": "https://player.vimeo.com/video/7820888",
+    "t": "Wooden Mirror (1999), ARCO Madrid (bitforms gallery)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@dannyrozin",
+     "u": "https://www.instagram.com/dannyrozin/"
+    }
+   ]
+  },
+  {
+   "id": "lina-lopes",
+   "nome": "Lina Lopes",
+   "mod": [
+    3
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "The Dots",
+   "ano": "",
+   "ctx": "Artista, consultora e empreendedora nascida no Amazonas, Lina Lopes fez escola técnica em eletrônica e cedo se envolveu com teatro e dança. Sua trajetória cruza arte e tecnologia em instalações imersivas e interativas que usam computação física, sensores, sistemas cinéticos e inteligência artificial, entre elas uma bicicleta interativa e a instalação cinética The Dots.",
+   "critica": null,
+   "prob": "O corpo em movimento como interface: sensores e sistemas cinéticos fazem o espaço responder à presença do público, entre tecnologia, teatro e dança.",
+   "q": [
+    "corpo",
+    "movimento",
+    "interação"
+   ],
+   "tec": [
+    "computação física",
+    "sensores",
+    "sistemas cinéticos",
+    "IA"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Entrevista, Consumidor Moderno",
+     "u": "https://consumidormoderno.com.br/casamento-arte-tecnologia/"
+    },
+    {
+     "t": "Leonardo/ISAST, perfil",
+     "u": "https://www.leonardo.info/led/28107"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: Artificial Emotion)"
+   ],
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@lilo.think",
+     "u": "https://www.instagram.com/lilo.think/"
+    }
+   ]
+  },
+  {
+   "id": "andre-wee",
+   "nome": "André Wee",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Continuity",
+   "ano": "",
+   "ctx": "Ilustrador experimental e construtor de mundos virtuais, André Wee nasceu em 1989 em Singapura, formou-se em Ilustração pela Rhode Island School of Design e fundou em seu país o Studio André Wee. Trabalha entre o físico e o virtual: cria esculturas impressas em 3D a partir de escultura digital e gravuras com conteúdo em realidade aumentada, e atua também como diretor criativo e no mercado de NFTs. É citado na ementa como referência de modelagem 3D no Blender.",
+   "critica": null,
+   "prob": "Uma escultura que nasce no virtual e é impressa em 3D ainda é digital? O trabalho testa em que ponto a imagem vira objeto, e o que o objeto perde ou ganha quando volta à tela pela realidade aumentada.",
+   "q": [
+    "3D"
+   ],
+   "tec": [
+    "Blender",
+    "escultura digital",
+    "impressão 3D",
+    "realidade aumentada"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Instagram",
+     "u": "https://instagram.com/andre_wee"
+    },
+    {
+     "t": "Site do artista, sobre",
+     "u": "https://andrewee.squarespace.com/about/"
+    },
+    {
+     "t": "Mulan Gallery, currículo",
+     "u": "https://mulangallery.com.sg/andrewee-paintings"
+    },
+    {
+     "t": "Harper's Bazaar Singapura, entrevista",
+     "u": "https://www.harpersbazaar.com.sg/bazaar-man/go-to-work-with-me-illustrator-creative-director-and-nft-artist-andr%C3%A9-wee-2817222"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 4 (AT1)"
+   ],
+   "origem": "Singapura",
+   "pesquisa": "2026-11-26",
+   "img": {
+    "pagina": "https://mulangallery.com.sg/andrewee-paintings"
+   },
+   "redes": [
+    {
+     "t": "andre-wee.com",
+     "u": "https://andre-wee.com/"
+    }
+   ]
+  },
+  {
+   "id": "andry-dedouze",
+   "nome": "Andry Dédouze",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Tram Station",
+   "ano": "",
+   "ctx": "Ilustrador e animador autodidata, Andry Dédouze nasceu em Madagascar e mudou-se para Paris para estudar ciência da computação e matemática. Usa o Blender e sua ferramenta Grease Pencil, que mistura animação 2D e 3D, para construir um estilo retrofuturista inspirado na animação japonesa dos anos 1980 e na ficção científica francesa antiga. Combinou pinturas a guache com shaders procedurais projetados sobre malhas 3D, criou animações para campanhas da UNIQLO e desenvolveu com Pullusb o complemento Simple Animation Graph para o Blender.",
+   "critica": null,
+   "prob": "O que significa pintar à mão dentro de um software 3D? Ao trazer o guache para a malha digital, o trabalho pergunta se o gesto manual sobrevive à automação ou se vira mais uma textura.",
+   "q": [
+    "3D"
+   ],
+   "tec": [
+    "Blender",
+    "Grease Pencil",
+    "guache projetado sobre malha 3D",
+    "shaders procedurais"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Instagram",
+     "u": "https://instagram.com/dedouze"
+    },
+    {
+     "t": "80 Level, animações no Blender",
+     "u": "https://80.lv/articles/dedouze-stunning-animations-in-blender/"
+    },
+    {
+     "t": "80 Level, pintura tradicional e animação 3D",
+     "u": "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece"
+    },
+    {
+     "t": "Pictoplasma Conference, perfil",
+     "u": "https://conference.pictoplasma.com/2022/dedouze/"
+    },
+    {
+     "t": "Blender Conference, perfil",
+     "u": "https://conference.blender.org/profile/1626/"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 4 (AT1)"
+   ],
+   "origem": "França (nascido em Madagascar)",
+   "pesquisa": "2026-11-26",
+   "img": {
+    "pagina": "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece"
+   },
+   "redes": [
+    {
+     "t": "dedouze.com",
+     "u": "https://dedouze.com/"
+    }
+   ]
+  },
+  {
+   "id": "jackie-droujko",
+   "nome": "Jackie Droujko",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Bang! Bang!",
+   "ano": "",
+   "ctx": "Designer de personagens, cineasta e educadora baseada em Vancouver, formada em animação pelo Sheridan College, Jackie Droujko trabalhou para a Disney Television Animation e em longas da Netflix e criou os curtas Bang! Bang! e Mismatched. Seu trabalho privilegia personagens simples e expressivos a serviço de histórias. É citada na ementa como referência de modelagem 3D no Blender.",
+   "critica": null,
+   "prob": "Num campo dominado por grandes estúdios, o personagem simples é escolha estética ou economia de produção? O trabalho de Droujko ajuda a pensar como clareza visual e autoria convivem dentro da indústria.",
+   "q": [
+    "3D"
+   ],
+   "tec": [
+    "Blender",
+    "design de personagens",
+    "animação"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Instagram",
+     "u": "https://instagram.com/jackiedroujko"
+    },
+    {
+     "t": "Fan Cons, biografia",
+     "u": "https://fancons.com/guests/bio/7711/jackie-droujko"
+    },
+    {
+     "t": "Design You Trust, perfil (2026)",
+     "u": "https://designyoutrust.com/2026/07/a-character-designer-who-turns-animation-work-personal-films-and-teaching-into-one-ongoing-creative-life/"
+    },
+    {
+     "t": "3dtotal, entrevista",
+     "u": "https://store.3dtotal.com/blogs/interviews/an-interview-with-jackie-droujko"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 4 (AT1)"
+   ],
+   "origem": "Canadá",
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@jackiedroujko",
+     "u": "https://www.instagram.com/jackiedroujko/"
+    }
+   ]
+  },
+  {
+   "id": "remi-borowczyk",
+   "nome": "Rémi Borowczyk",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Godspeed",
+   "ano": "",
+   "ctx": "Referência de modelagem 3D no Blender citada na ementa de Imagem e Movimento.",
+   "ctxPrelim": true,
+   "critica": null,
+   "prob": "",
+   "q": [
+    "3D"
+   ],
+   "tec": [
+    "Blender"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Instagram",
+     "u": "https://instagram.com/remiboro"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 4 (AT1)"
+   ],
+   "redes": [
+    {
+     "t": "@remiboro",
+     "u": "https://www.instagram.com/remiboro/"
+    }
+   ]
+  },
+  {
+   "id": "tiny-nocky",
+   "nome": "Tiny Nocky",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Red Feathers",
+   "ano": "",
+   "ctx": "Artista 3D conhecido na comunidade do Blender por criar e distribuir ferramentas próprias, como o Tiny Hair Shader e o gerador procedural de olhos Tiny Eye, e por personagens estilizados feitos com cabelo em curvas. Disponibiliza arquivos completos de projetos, como Sticks & Snow, para estudo.",
+   "critica": null,
+   "prob": "Quando o artista vende as ferramentas que definem seu estilo, o estilo continua sendo dele? A circulação de shaders e arquivos abertos acelera o aprendizado, mas também espalha uma mesma assinatura visual.",
+   "q": [
+    "3D"
+   ],
+   "tec": [
+    "Blender",
+    "shaders procedurais",
+    "cabelo com curvas"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Instagram",
+     "u": "https://instagram.com/tinynocky"
+    },
+    {
+     "t": "80 Level, sobre o trabalho e as ferramentas",
+     "u": "https://80.lv/articles/ella-purnell-as-jinx-from-arcane-created-in-3d"
+    },
+    {
+     "t": "Gumroad, Sticks & Snow",
+     "u": "https://tinynocky.gumroad.com/l/sticksandsnow"
+    }
+   ],
+   "ref": [
+    "EBAT, ementa Mód. 4 (AT1)"
+   ],
+   "pesquisa": "2026-11-26",
+   "img": {
+    "pagina": "https://tinynocky.gumroad.com/l/sticksandsnow"
+   },
+   "redes": [
+    {
+     "t": "@tinynocky",
+     "u": "https://www.instagram.com/tinynocky/"
+    }
+   ]
+  },
+  {
+   "id": "eder-santos",
+   "nome": "Eder Santos",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Call Waiting",
+   "ano": "",
+   "ctx": "Videoartista nascido em Belo Horizonte e um dos pioneiros da arte multimídia no Brasil, Eder Santos desenvolve projetos híbridos que mesclam artes visuais, cinema, teatro, vídeo e novas mídias. Com trajetória ligada ao Festival Videobrasil, pesquisa a imagem eletrônica, a manipulação visual e instalações que levam o vídeo para além do monitor, como na retrospectiva Roteiro Amarrado (CCBB Rio, 2010); dirigiu também o longa Deserto Azul (2014).",
+   "critica": {
+    "texto": "Em estudo sobre a trajetória do artista, Thamara Venâncio de Almeida privilegia as obras em que o vídeo é um dos suportes e propõe eixos de leitura ligados à política da memória. A autora situa as mudanças de sua carreira em perspectiva com as transformações do Festival Videobrasil e do contexto da arte contemporânea, em diálogo com a leitura de Arlindo Machado sobre as linhas de força do vídeo brasileiro.",
+    "autor": "Thamara Venâncio de Almeida",
+    "titulo": "“Memória de Ferro”: trajetória artística e produção estética de Eder Santos",
+    "veiculo": "Palíndromo, v. 9, n. 18, p. 81-105",
+    "data": "mai./ago. 2017",
+    "links": [
+     {
+      "t": "Palíndromo (UDESC)",
+      "u": "https://revistas.udesc.br/index.php/palindromo/en/article/view/10471"
+     },
+     {
+      "t": "Arlindo Machado, As linhas de força do vídeo brasileiro (citado no artigo)",
+      "u": ""
+     }
+    ]
+   },
+   "prob": "A memória como matéria eletrônica: o vídeo como superfície em que tempo, lembrança e paisagem se sobrepõem e se desgastam.",
+   "q": [
+    "memória",
+    "imagem eletrônica",
+    "tempo"
+   ],
+   "tec": [
+    "vídeo",
+    "videoinstalação",
+    "manipulação de imagem"
+   ],
+   "premios": [
+    "Obras nos acervos do MoMA (Nova York) e do Centre Georges Pompidou (Paris)"
+   ],
+   "fontes": [
+    {
+     "t": "Dissertação de Thamara V. de Almeida (UFJF)",
+     "u": "https://repositorio.ufjf.br/jspui/bitstream/ufjf/6586/1/thamaravenanciodealmeida.pdf"
+    },
+    {
+     "t": "Canal do artista no Vimeo",
+     "u": "https://vimeo.com/channels/edersantos"
+    },
+    {
+     "t": "Pilgrimage (Videobrasil)",
+     "u": "https://www.youtube.com/watch?v=Kply88IqVjk"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: Portal de Periódicos UFG)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/23275317",
+    "t": "Roteiro Amarrado, retrospectiva no CCBB Rio (2010)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@edersan",
+     "u": "https://www.instagram.com/edersan/"
+    }
+   ]
+  },
+  {
+   "id": "kika-nicolela",
+   "nome": "Kika Nicolela",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Common Ground Project",
+   "ano": "2020",
+   "ctx": "Artista, cineasta e curadora independente formada em Cinema e Vídeo pela USP, Kika Nicolela trabalha com vídeos monocanal, instalações, performances, documentários experimentais e séries fotográficas, com mais de 100 exposições em países como Alemanha, Argentina, Canadá, Coreia do Sul e Suíça. Em 2020 iniciou o Common Ground Project, banco colaborativo de imagens a partir do qual realizou Visions of Inside.",
+   "critica": null,
+   "prob": "A imagem coletiva e o arquivo colaborativo: o que um banco de imagens compartilhado por muitas pessoas revela sobre a experiência comum e sobre quem tem o direito de narrar?",
+   "q": [
+    "arquivo",
+    "coletividade",
+    "imagem em movimento"
+   ],
+   "tec": [
+    "vídeo",
+    "instalação"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Vimeo da artista",
+     "u": "https://vimeo.com/kikanicolela"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: Portal de Periódicos UFG)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/455815464",
+    "t": "CGP: Visions of Inside (2020, Vimeo da artista)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@kn___studio",
+     "u": "https://www.instagram.com/kn___studio/"
+    }
+   ]
+  },
+  {
+   "id": "jennifer-steinkamp",
+   "nome": "Jennifer Steinkamp",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Árvores animadas (MFAH)",
+   "ano": "",
+   "ctx": "Jennifer Steinkamp desenvolve animações tridimensionais e projeções digitais que transformam espaços arquitetônicos. Suas árvores e flores animadas, que balançam ao vento e mudam de estação, ocupam paredes inteiras como paisagens vivas.",
+   "critica": null,
+   "prob": "A natureza simulada e o tempo cíclico: a projeção desmaterializa a arquitetura e a converte em paisagem em movimento.",
+   "q": [
+    "natureza e tecnologia",
+    "espaço",
+    "tempo"
+   ],
+   "tec": [
+    "animação 3D",
+    "projeção"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Jennifer_Steinkamp"
+    },
+    {
+     "t": "Critical Voices: Jennifer Steinkamp",
+     "u": "https://www.youtube.com/watch?v=kj4q8HrWVhM"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=M6x1keun1EA",
+    "t": "Dervish (2004-2005)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@jennifer.steinkamp.art",
+     "u": "https://www.instagram.com/jennifer.steinkamp.art/"
+    }
+   ]
+  },
+  {
+   "id": "carsten-nicolai",
+   "nome": "Carsten Nicolai",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "unidisplay",
+   "ano": "",
+   "ctx": "Artista e músico também conhecido como Alva Noto, Carsten Nicolai investiga relações entre som, frequência, imagem, geometria e fenômenos físicos, combinando cognição, sistemas auto-organizados e estruturas em loop baseadas em modelos matemáticos e cibernéticos. Em unidisplay (2012), uma longa parede de projeção entre espelhos se expande como um universo e examina a semiótica e as leis da percepção; a obra foi desenvolvida em TouchDesigner com Markus Heckmann, da Derivative, e apresentada no MAC Montréal, no HangarBicocca e no Sónar.",
+   "critica": null,
+   "prob": "Tornar visível o invisível: frequências, erros e padrões matemáticos como forma estética.",
+   "q": [
+    "percepção",
+    "matemática",
+    "som",
+    "frequência"
+   ],
+   "tec": [
+    "projeção",
+    "som eletrônico",
+    "espelhos"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Carsten_Nicolai"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: Derivative)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/45857203",
+    "t": "unidisplay no Musée d'art contemporain de Montréal (2012, Derivative)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@carsten.nicolai",
+     "u": "https://www.instagram.com/carsten.nicolai/"
+    }
+   ]
+  },
+  {
+   "id": "quayola",
+   "nome": "Quayola",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Strata #4",
+   "ano": "",
+   "ctx": "Quayola trabalha com algoritmos, animação, vídeo e imagens computacionais. Na série Strata, iniciada em 2007, filmes, impressões e instalações exploram relações improváveis entre a estética digital contemporânea e ícones da arte e da arquitetura clássicas: em Strata #4, software próprio analisa e decompõe retábulos de Rubens e Van Dyck do Palais des Beaux-Arts de Lille, revelando as regras de composição sob a figuração.",
+   "critica": null,
+   "prob": "Tradição e computação: o que um algoritmo vê em uma pintura barroca ou em uma paisagem?",
+   "q": [
+    "percepção",
+    "tradição",
+    "algoritmo",
+    "paisagem"
+   ],
+   "tec": [
+    "algoritmos",
+    "animação",
+    "vídeo",
+    "robótica de escultura"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://quayola.com"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: Creative Coding)"
+   ],
+   "img": {
+    "pagina": "https://quayola.com",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/30458118",
+    "t": "Strata #4, instalação no Palais des Beaux-Arts de Lille"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@quayola",
+     "u": "https://www.instagram.com/quayola/"
+    }
+   ]
+  },
+  {
+   "id": "memo-akten",
+   "nome": "Memo Akten",
+   "mod": [
+    4
+   ],
+   "tipo": "artista",
+   "obra": "Learning to See",
+   "ano": "2017",
+   "ctx": "Memo Akten desenvolve experiências audiovisuais com algoritmos, inteligência artificial, movimento e imagens digitais. Em Learning to See, uma rede neural reinterpreta em tempo real objetos cotidianos como ondas, nuvens ou flores, de acordo com aquilo que aprendeu a ver.",
+   "critica": null,
+   "prob": "Só vemos o que aprendemos a ver: a obra usa a máquina como espelho do condicionamento da percepção humana.",
+   "q": [
+    "percepção",
+    "inteligência não humana",
+    "viés"
+   ],
+   "tec": [
+    "redes neurais",
+    "visão computacional",
+    "imagem em tempo real"
+   ],
+   "premios": [],
+   "fontes": [
+    {
+     "t": "Site oficial",
+     "u": "https://www.memo.tv"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://en.wikipedia.org/wiki/Memo_Akten"
+    }
+   ],
+   "ref": [
+    "Levantamento de artistas por módulo (fonte indicada: Kate Vass Galerie)"
+   ],
+   "img": {
+    "pagina": "https://www.memo.tv",
+    "paginaTipo": "site"
+   },
+   "video": {
+    "u": "https://vimeo.com/260612034",
+    "t": "Learning to See: Gloomy Sunday (2017), Vimeo do artista"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@memo_akten",
+     "u": "https://www.instagram.com/memo_akten/"
+    }
+   ]
+  },
+  {
+   "id": "cantoni-kutschat",
+   "nome": "Rejane Cantoni e Daniela Kutschat",
+   "mod": [
+    5
+   ],
+   "tipo": "dupla",
+   "origem": "Brasil",
+   "obra": "OP_ERA: Sonic Dimension",
+   "ano": "",
+   "ctx": "Rejane Cantoni e Daniela Kutschat desenvolvem ambientes imersivos, interfaces sensoriais e instalações que articulam corpo, espaço, som e realidade virtual. OP_ERA, iniciado em 2005, é concebido como ferramenta de experimentação multissensorial de conceitos de espaço, desenhada como ambiente imersivo-interativo; em OP_ERA: Sonic Dimension, o espaço é atravessado por cordas virtuais que soam ao toque e ao movimento do visitante.",
+   "critica": null,
+   "prob": "O corpo como instrumento em um espaço de dimensões múltiplas: imersão, som e percepção.",
+   "q": [
+    "corpo",
+    "espaço",
+    "imersão",
+    "som"
+   ],
+   "tec": [
+    "realidade virtual",
+    "interfaces sensoriais",
+    "som"
+   ],
+   "premios": [
+    "OP_ERA na 4ª Bienal de Moscou de Arte Contemporânea (2011)"
+   ],
+   "fontes": [],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: ZKM)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/111771249",
+    "t": "OP_ERA: Sonic Dimension na 4ª Bienal de Moscou (Vimeo de Daniela Kutschat)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "op-era.com",
+     "u": "https://www.op-era.com/"
+    }
+   ]
+  },
+  {
+   "id": "katia-maciel",
+   "nome": "Katia Maciel",
+   "mod": [
+    5
+   ],
+   "tipo": "artista",
+   "origem": "Brasil",
+   "obra": "Um, nenhum e cem mil",
+   "ano": "2002-2011",
+   "ctx": "Artista, poeta e professora titular da Escola de Comunicação da UFRJ, Katia Maciel investiga o imaginário próprio das imagens em suas relações com a paisagem, os objetos, a palavra e os clichês amorosos. Em seus vídeos e instalações a influência do cinema aparece na escala, na poética do movimento e na expansão para além da tela como modo de incluir o espectador, como em Um, nenhum e cem mil (2002-2011), em que dois rostos ativados pelo visitante travam diálogos aleatórios, e em Ondas (CCBB Rio, 2017).",
+   "critica": {
+    "texto": "Natasha Marzliak analisa Suspense como um dispositivo transmídia que rompe a narrativa linear e se situa entre uma ética, pautada pelas relações da natureza com o meio urbano, e uma estética. Para a autora, a obra quer forçar o pensamento e provocar mudanças nos modos de ver e de viver no mundo. Em outro ensaio, Marzliak e José Eduardo Ribeiro de Paiva aproximam as instalações de Maciel da arte transmídia das décadas de 1960 e 1970.",
+    "autor": "Natasha Marzliak",
+    "titulo": "Suspense: dispositivo transmídia de Katia Maciel",
+    "veiculo": "Texto Digital (UFSC)",
+    "data": "",
+    "links": [
+     {
+      "t": "Natasha Marzliak, Texto Digital (UFSC)",
+      "u": "https://periodicos.ufsc.br/index.php/textodigital/article/download/77421/47032/305518"
+     },
+     {
+      "t": "Marzliak e Paiva, Visualidades (UFG, 2016)",
+      "u": "https://revistas.ufg.br/VISUAL/article/download/35932/21634/181218"
+     }
+    ]
+   },
+   "prob": "O cinema expandido para o corpo do espectador: a imagem como lugar de presença.",
+   "q": [
+    "imagem",
+    "participação",
+    "corpo"
+   ],
+   "tec": [
+    "videoinstalação",
+    "interatividade"
+   ],
+   "premios": [
+    "Rumos Itaú Cultural Cinema e Vídeo, com Casa-Construção (2009-2011)"
+   ],
+   "fontes": [
+    {
+     "t": "Vimeo da artista",
+     "u": "https://vimeo.com/katiamaciel"
+    },
+    {
+     "t": "Waves, CCBB Rio (2017)",
+     "u": "https://vimeo.com/219313555"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: Portal de Periódicos UFG)"
+   ],
+   "video": {
+    "u": "https://vimeo.com/37540551",
+    "t": "Um, nenhum e cem mil, instalação interativa (Vimeo da artista)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@katiamacielt",
+     "u": "https://www.instagram.com/katiamacielt/"
+    }
+   ]
+  },
+  {
+   "id": "cantoni-crescenti",
+   "nome": "Rejane Cantoni e Leonardo Crescenti",
+   "mod": [
+    5
+   ],
+   "tipo": "dupla",
+   "origem": "Brasil",
+   "obra": "Túnel",
+   "ano": "",
+   "ctx": "Rejane Cantoni e Leonardo Crescenti desenvolvem instalações sensorizadas nas quais os movimentos e a presença dos visitantes modificam o comportamento físico da obra. Em Túnel, a estrutura cinética se deforma conforme as pessoas a atravessam; em Melt, apresentada na Ruhrtriennale, 55 placas de alumínio polido sustentadas por cerca de 4.000 molas formam uma superfície de 70 metros que reage a cada passo e espelha a arquitetura industrial ao redor.",
+   "critica": null,
+   "prob": "A arquitetura que reage: o corpo do visitante como força que deforma o espaço.",
+   "q": [
+    "corpo",
+    "espaço",
+    "ambiente responsivo"
+   ],
+   "tec": [
+    "sensores",
+    "estruturas cinéticas",
+    "instalação"
+   ],
+   "premios": [
+    "Selecionados para o New Technological Art Award, UPDATE_4 Biennial, Gent (2012)"
+   ],
+   "fontes": [
+    {
+     "t": "Melt, Ruhrtriennale (Vimeo)",
+     "u": "https://vimeo.com/103595174"
+    }
+   ],
+   "ref": [
+    "Artistas brasileiros (fonte indicada: cantoni crescenti)"
+   ],
+   "video": {
+    "u": "https://www.youtube.com/watch?v=nwtGaGQitvk",
+    "t": "Tunnel, UPDATE_4 Biennial, Gent (2012)"
+   },
+   "pesquisa": "2026-11-26",
+   "redes": [
+    {
+     "t": "@cantoni.crescenti",
+     "u": "https://www.instagram.com/cantoni.crescenti/"
+    }
+   ]
+  }
+ ],
+ "conexoes": [
+  {
+   "a": "casey-reas",
+   "b": "ben-fry",
+   "tipo": "tecnica",
+   "j": "Criaram juntos o Processing (2001), ambiente de programação para artes visuais."
+  },
+  {
+   "a": "casey-reas",
+   "b": "lauren-mccarthy",
+   "tipo": "tecnica",
+   "j": "O p5.js, criado por McCarthy, leva para a web os princípios do Processing."
+  },
+  {
+   "a": "zach-lieberman",
+   "b": "theo-watson",
+   "tipo": "tecnica",
+   "j": "Cofundadores do openFrameworks, ferramenta aberta de programação criativa."
+  },
+  {
+   "a": "golan-levin",
+   "b": "camille-utterback",
+   "tipo": "conceitual",
+   "j": "Gesto, escrita e corpo como matéria de sistemas interativos de desenho e texto."
+  },
+  {
+   "a": "vamoss",
+   "b": "casey-reas",
+   "tipo": "tecnica",
+   "j": "O OpenProcessing é parte do ecossistema do Processing e do p5.js."
+  },
+  {
+   "a": "marshmallow-laser-feast",
+   "b": "nonotak",
+   "tipo": "tecnica",
+   "j": "Ambos citados como referências de uso do TouchDesigner (Mód. 2, AT9)."
+  },
+  {
+   "a": "nonotak",
+   "b": "melt",
+   "tipo": "tecnica",
+   "j": "Referências de TouchDesigner na mesma aula da ementa."
+  },
+  {
+   "a": "melt",
+   "b": "tekne-studio",
+   "tipo": "tecnica",
+   "j": "Referências de TouchDesigner na mesma aula da ementa."
+  },
+  {
+   "a": "tekne-studio",
+   "b": "marshmallow-laser-feast",
+   "tipo": "tecnica",
+   "j": "Referências de TouchDesigner na mesma aula da ementa."
+  },
+  {
+   "a": "simon-alexander-adams",
+   "b": "paketa",
+   "tipo": "estetica",
+   "j": "Paisagens generativas e esculturas digitais em tempo real (Mód. 2, AT12)."
+  },
+  {
+   "a": "paketa",
+   "b": "elekktronaut",
+   "tipo": "estetica",
+   "j": "Paisagens generativas e esculturas digitais em tempo real."
+  },
+  {
+   "a": "elekktronaut",
+   "b": "simon-alexander-adams",
+   "tipo": "estetica",
+   "j": "Paisagens generativas e esculturas digitais em tempo real."
+  },
+  {
+   "a": "simon-alexander-adams",
+   "b": "quayola",
+   "tipo": "estetica",
+   "j": "Paisagens e formas esculpidas por algoritmos, entre natureza e geometria."
+  },
+  {
+   "a": "nonotak",
+   "b": "ryoji-ikeda",
+   "tipo": "estetica",
+   "j": "Luz, som e geometria minimal em instalações audiovisuais de precisão."
+  },
+  {
+   "a": "ryoji-ikeda",
+   "b": "alvin-lucier",
+   "tipo": "conceitual",
+   "j": "O som como fenômeno físico que revela o espaço e os limites da escuta."
+  },
+  {
+   "a": "carsten-nicolai",
+   "b": "alvin-lucier",
+   "tipo": "conceitual",
+   "j": "Ressonância e frequência tornadas perceptíveis como matéria da obra."
+  },
+  {
+   "a": "dan-flavin",
+   "b": "james-turrell",
+   "tipo": "conceitual",
+   "j": "A luz como matéria e a percepção do espaço como obra."
+  },
+  {
+   "a": "dan-flavin",
+   "b": "leo-villareal",
+   "tipo": "tecnica",
+   "j": "Luz artificial industrial (fluorescente, LED) como escultura."
+  },
+  {
+   "a": "leo-villareal",
+   "b": "chris-burden",
+   "tipo": "estetica",
+   "j": "Luz monumental no espaço urbano: Urban Light e The Bay Lights."
+  },
+  {
+   "a": "jenny-holzer",
+   "b": "leo-villareal",
+   "tipo": "tecnica",
+   "j": "O LED como suporte, de texto em Holzer, de padrão generativo em Villareal."
+  },
+  {
+   "a": "jenny-holzer",
+   "b": "nam-june-paik",
+   "tipo": "conceitual",
+   "j": "Linguagem e meios de comunicação de massa como matéria crítica."
+  },
+  {
+   "a": "nam-june-paik",
+   "b": "eder-santos",
+   "tipo": "conceitual",
+   "j": "Genealogia da videoarte: a imagem eletrônica tratada como matéria plástica."
+  },
+  {
+   "a": "nam-june-paik",
+   "b": "lucas-bambozzi",
+   "tipo": "conceitual",
+   "j": "Crítica aos dispositivos de mídia a partir de sua própria manipulação."
+  },
+  {
+   "a": "yayoi-kusama",
+   "b": "teamlab",
+   "tipo": "estetica",
+   "j": "Ambientes imersivos de luz que multiplicam o espaço em torno do corpo."
+  },
+  {
+   "a": "leah-buechley",
+   "b": "kobakant",
+   "tipo": "tecnica",
+   "j": "Eletrônica têxtil: LilyPad e a enciclopédia How to Get What You Want."
+  },
+  {
+   "a": "jie-qi",
+   "b": "robert-sabuda",
+   "tipo": "tecnica",
+   "j": "Papel e dobra como mecanismo; Jie Qi integra circuitos a pop-ups."
+  },
+  {
+   "a": "jie-qi",
+   "b": "kobakant",
+   "tipo": "tecnica",
+   "j": "Circuitos em materiais flexíveis: papel e tecido."
+  },
+  {
+   "a": "massimo-banzi",
+   "b": "leah-buechley",
+   "tipo": "tecnica",
+   "j": "O LilyPad é a versão têxtil da família Arduino."
+  },
+  {
+   "a": "massimo-banzi",
+   "b": "casey-reas",
+   "tipo": "tecnica",
+   "j": "O ambiente de programação do Arduino deriva do Processing e do Wiring."
+  },
+  {
+   "a": "leon-theremin",
+   "b": "laetitia-sonami",
+   "tipo": "tecnica",
+   "j": "O gesto das mãos controla o som eletrônico sem teclado."
+  },
+  {
+   "a": "laetitia-sonami",
+   "b": "imogen-heap",
+   "tipo": "tecnica",
+   "j": "Luvas com sensores como instrumento: Lady's Glove e Mi.Mu Gloves."
+  },
+  {
+   "a": "leon-theremin",
+   "b": "peter-vogel",
+   "tipo": "tecnica",
+   "j": "Som disparado pela presença e pela sombra do corpo, sem contato."
+  },
+  {
+   "a": "peter-vogel",
+   "b": "trimpin",
+   "tipo": "tecnica",
+   "j": "Esculturas sonoras eletromecânicas em que o mecanismo é visível."
+  },
+  {
+   "a": "trimpin",
+   "b": "barrao-chelpa-ferro",
+   "tipo": "estetica",
+   "j": "Objetos e motores que tocam sozinhos: a máquina como intérprete."
+  },
+  {
+   "a": "david-byrne",
+   "b": "trimpin",
+   "tipo": "tecnica",
+   "j": "Atuadores mecânicos que fazem objetos e estruturas soarem."
+  },
+  {
+   "a": "david-byrne",
+   "b": "alvin-lucier",
+   "tipo": "conceitual",
+   "j": "O espaço arquitetônico como instrumento musical."
+  },
+  {
+   "a": "gambiologia",
+   "b": "barrao-chelpa-ferro",
+   "tipo": "estetica",
+   "j": "Montagem de objetos e eletrônicos reaproveitados; humor e ruído."
+  },
+  {
+   "a": "cildo-meireles",
+   "b": "james-turrell",
+   "tipo": "conceitual",
+   "j": "Ambientes que fazem da percepção do visitante a própria obra."
+  },
+  {
+   "a": "cildo-meireles",
+   "b": "regina-silveira",
+   "tipo": "conceitual",
+   "j": "Arte conceitual brasileira; percepção, ilusão e espaço."
+  },
+  {
+   "a": "regina-silveira",
+   "b": "rafael-lozano-hemmer",
+   "tipo": "estetica",
+   "j": "Sombras projetadas em escala arquitetônica (Body Movies)."
+  },
+  {
+   "a": "regina-silveira",
+   "b": "ryota-kuwakubo",
+   "tipo": "estetica",
+   "j": "Sombras que alteram a escala e a natureza do espaço."
+  },
+  {
+   "a": "rafael-lozano-hemmer",
+   "b": "david-rokeby",
+   "tipo": "tecnica",
+   "j": "Rastreamento do corpo por câmeras como base da interação."
+  },
+  {
+   "a": "david-rokeby",
+   "b": "myron-krueger",
+   "tipo": "conceitual",
+   "j": "Pioneiros da interação corporal sem interface física."
+  },
+  {
+   "a": "myron-krueger",
+   "b": "camille-utterback",
+   "tipo": "tecnica",
+   "j": "A silhueta do visitante captada por vídeo vira interface (Videoplace, Text Rain)."
+  },
+  {
+   "a": "camille-utterback",
+   "b": "rafael-lozano-hemmer",
+   "tipo": "tecnica",
+   "j": "Projeções que respondem à presença e ao deslocamento do público."
+  },
+  {
+   "a": "rafael-lozano-hemmer",
+   "b": "refik-anadol",
+   "tipo": "estetica",
+   "j": "Intervenções de grande escala em arquitetura, mediadas por dados."
+  },
+  {
+   "a": "refik-anadol",
+   "b": "anna-ridler",
+   "tipo": "conceitual",
+   "j": "Ambos geram imagens a partir de datasets; Ridler expõe o trabalho manual que Anadol industrializa."
+  },
+  {
+   "a": "anna-ridler",
+   "b": "mario-klingemann",
+   "tipo": "tecnica",
+   "j": "Redes adversariais generativas (GANs) como meio de criação."
+  },
+  {
+   "a": "mario-klingemann",
+   "b": "sofia-crespo",
+   "tipo": "tecnica",
+   "j": "Redes neurais que recombinam formas orgânicas e humanas."
+  },
+  {
+   "a": "sofia-crespo",
+   "b": "sommerer-mignonneau",
+   "tipo": "conceitual",
+   "j": "Vida artificial e organismos especulativos gerados por computação."
+  },
+  {
+   "a": "sofia-crespo",
+   "b": "guto-nobrega",
+   "tipo": "conceitual",
+   "j": "Organismos híbridos entre natureza e tecnologia."
+  },
+  {
+   "a": "sommerer-mignonneau",
+   "b": "guto-nobrega",
+   "tipo": "tecnica",
+   "j": "Plantas vivas acopladas a sistemas eletrônicos como interface."
+  },
+  {
+   "a": "guto-nobrega",
+   "b": "sasa-spacal",
+   "tipo": "conceitual",
+   "j": "Organismos vivos (planta, micélio) e humanos num mesmo circuito."
+  },
+  {
+   "a": "sasa-spacal",
+   "b": "andrew-adamatzky",
+   "tipo": "tecnica",
+   "j": "Fungos e micélio como sistemas de sinal e computação."
+  },
+  {
+   "a": "andrew-adamatzky",
+   "b": "guto-nobrega",
+   "tipo": "conceitual",
+   "j": "Inteligências não humanas e computação com organismos."
+  },
+  {
+   "a": "sougwen-chung",
+   "b": "panmela-castro",
+   "tipo": "conceitual",
+   "j": "Colaboração e vínculo afetivo entre artista e sistema de IA."
+  },
+  {
+   "a": "sougwen-chung",
+   "b": "zach-lieberman",
+   "tipo": "estetica",
+   "j": "Desenho como gesto compartilhado com sistemas computacionais."
+  },
+  {
+   "a": "lauren-mccarthy",
+   "b": "panmela-castro",
+   "tipo": "conceitual",
+   "j": "Intimidade e afeto em relações com assistentes e chatbots."
+  },
+  {
+   "a": "guilherme-bretas",
+   "b": "mayara-ferrao",
+   "tipo": "conceitual",
+   "j": "IA para reimaginar a memória afro-brasileira e afro-indígena ausente do arquivo."
+  },
+  {
+   "a": "mayara-ferrao",
+   "b": "jesso-alves",
+   "tipo": "conceitual",
+   "j": "IA generativa a serviço de imaginários culturais brasileiros."
+  },
+  {
+   "a": "jesso-alves",
+   "b": "gabriel-massan",
+   "tipo": "estetica",
+   "j": "Mundos especulativos e míticos construídos com imagem sintética."
+  },
+  {
+   "a": "gabriel-massan",
+   "b": "sofia-crespo",
+   "tipo": "estetica",
+   "j": "Formas de vida especulativas habitando ambientes digitais."
+  },
+  {
+   "a": "gabriel-massan",
+   "b": "marshmallow-laser-feast",
+   "tipo": "tecnica",
+   "j": "Ambientes digitais imersivos e realidade virtual."
+  },
+  {
+   "a": "giselle-beiguelman",
+   "b": "guilherme-bretas",
+   "tipo": "conceitual",
+   "j": "IA, arquivo e preconceito: memória e violência de representação."
+  },
+  {
+   "a": "giselle-beiguelman",
+   "b": "lucas-bambozzi",
+   "tipo": "conceitual",
+   "j": "Crítica aos dispositivos e à cultura das redes; referências brasileiras da ementa (AT13)."
+  },
+  {
+   "a": "giselle-beiguelman",
+   "b": "gilbertto-prado",
+   "tipo": "conceitual",
+   "j": "Pioneiros da arte em rede no Brasil."
+  },
+  {
+   "a": "gilbertto-prado",
+   "b": "suzete-venturelli",
+   "tipo": "conceitual",
+   "j": "Ambientes virtuais e arte computacional na universidade brasileira."
+  },
+  {
+   "a": "suzete-venturelli",
+   "b": "tania-fraga",
+   "tipo": "conceitual",
+   "j": "Ambientes virtuais e sistemas computacionais como linguagem."
+  },
+  {
+   "a": "tania-fraga",
+   "b": "diana-domingues",
+   "tipo": "conceitual",
+   "j": "Ambientes virtuais, interfaces e imersão."
+  },
+  {
+   "a": "diana-domingues",
+   "b": "cantoni-kutschat",
+   "tipo": "conceitual",
+   "j": "Imersão e corpo em diálogo com sistemas artificiais."
+  },
+  {
+   "a": "cantoni-crescenti",
+   "b": "random-international",
+   "tipo": "estetica",
+   "j": "Instalações em que a presença do visitante altera o comportamento físico da obra."
+  },
+  {
+   "a": "cantoni-kutschat",
+   "b": "jeffrey-shaw",
+   "tipo": "tecnica",
+   "j": "Ambientes virtuais navegáveis pelo corpo."
+  },
+  {
+   "a": "jeffrey-shaw",
+   "b": "gilbertto-prado",
+   "tipo": "conceitual",
+   "j": "Percurso em espaços virtuais como experiência poética (Legible City, Desertesejo)."
+  },
+  {
+   "a": "katia-maciel",
+   "b": "camille-utterback",
+   "tipo": "conceitual",
+   "j": "A imagem que responde ao corpo e à participação do espectador."
+  },
+  {
+   "a": "katia-maciel",
+   "b": "kika-nicolela",
+   "tipo": "tecnica",
+   "j": "Videoinstalação e imagem em movimento."
+  },
+  {
+   "a": "kika-nicolela",
+   "b": "eder-santos",
+   "tipo": "tecnica",
+   "j": "Vídeo e instalação na produção brasileira."
+  },
+  {
+   "a": "eder-santos",
+   "b": "lucas-bambozzi",
+   "tipo": "conceitual",
+   "j": "Expansão do vídeo brasileiro, ambos ligados ao Videobrasil."
+  },
+  {
+   "a": "fernando-velazquez",
+   "b": "quayola",
+   "tipo": "tecnica",
+   "j": "Algoritmos e imagem computacional aplicados à paisagem."
+  },
+  {
+   "a": "fernando-velazquez",
+   "b": "refik-anadol",
+   "tipo": "conceitual",
+   "j": "Dados e sistemas como matéria da imagem."
+  },
+  {
+   "a": "jennifer-steinkamp",
+   "b": "quayola",
+   "tipo": "estetica",
+   "j": "Natureza e paisagem reprocessadas por computação."
+  },
+  {
+   "a": "jennifer-steinkamp",
+   "b": "teamlab",
+   "tipo": "estetica",
+   "j": "Projeções de natureza animada que dissolvem a arquitetura."
+  },
+  {
+   "a": "memo-akten",
+   "b": "refik-anadol",
+   "tipo": "tecnica",
+   "j": "Aprendizado de máquina aplicado à imagem em movimento."
+  },
+  {
+   "a": "studio-roosegaarde",
+   "b": "leo-villareal",
+   "tipo": "tecnica",
+   "j": "Luz em grande escala no espaço público."
+  },
+  {
+   "a": "studio-roosegaarde",
+   "b": "random-international",
+   "tipo": "estetica",
+   "j": "Ambientes responsivos que reagem à presença."
+  },
+  {
+   "a": "teamlab",
+   "b": "random-international",
+   "tipo": "conceitual",
+   "j": "Ambientes que respondem à presença coletiva do público."
+  },
+  {
+   "a": "teamlab",
+   "b": "marshmallow-laser-feast",
+   "tipo": "estetica",
+   "j": "Imersão como experiência sensorial expandida."
+  },
+  {
+   "a": "daniel-rozin",
+   "b": "rafael-lozano-hemmer",
+   "tipo": "conceitual",
+   "j": "O visitante como imagem que a obra captura e reconstrói."
+  },
+  {
+   "a": "daniel-rozin",
+   "b": "anaisa-franco",
+   "tipo": "conceitual",
+   "j": "Esculturas que reagem à presença de quem as observa."
+  },
+  {
+   "a": "anaisa-franco",
+   "b": "lina-lopes",
+   "tipo": "tecnica",
+   "j": "Computação física e esculturas interativas na produção brasileira."
+  },
+  {
+   "a": "lina-lopes",
+   "b": "sciarts",
+   "tipo": "tecnica",
+   "j": "Robótica e sistemas cinéticos em instalações interativas."
+  },
+  {
+   "a": "aram-bartholl",
+   "b": "giselle-beiguelman",
+   "tipo": "conceitual",
+   "j": "Infraestrutura da rede tornada visível no espaço público."
+  },
+  {
+   "a": "andre-wee",
+   "b": "andry-dedouze",
+   "tipo": "tecnica",
+   "j": "Modelagem 3D no Blender (Mód. 4, AT1)."
+  },
+  {
+   "a": "andry-dedouze",
+   "b": "jackie-droujko",
+   "tipo": "tecnica",
+   "j": "Modelagem 3D no Blender."
+  },
+  {
+   "a": "jackie-droujko",
+   "b": "remi-borowczyk",
+   "tipo": "tecnica",
+   "j": "Modelagem 3D no Blender."
+  },
+  {
+   "a": "remi-borowczyk",
+   "b": "tiny-nocky",
+   "tipo": "tecnica",
+   "j": "Modelagem 3D no Blender."
+  },
+  {
+   "a": "tiny-nocky",
+   "b": "andre-wee",
+   "tipo": "tecnica",
+   "j": "Modelagem 3D no Blender."
+  },
+  {
+   "a": "andre-wee",
+   "b": "gabriel-massan",
+   "tipo": "tecnica",
+   "j": "Escultura e modelagem digital tridimensional."
+  },
+  {
+   "a": "golan-levin",
+   "b": "david-rokeby",
+   "tipo": "tecnica",
+   "j": "Visão computacional como meio de leitura do corpo e do gesto."
+  },
+  {
+   "a": "theo-watson",
+   "b": "myron-krueger",
+   "tipo": "tecnica",
+   "j": "O corpo captado por câmera e inserido em mundo projetado (Videoplace, Weather Worlds)."
+  },
+  {
+   "a": "theo-watson",
+   "b": "teamlab",
+   "tipo": "estetica",
+   "j": "Ambientes projetados, lúdicos e participativos."
+  },
+  {
+   "a": "panmela-castro",
+   "b": "mayara-ferrao",
+   "tipo": "conceitual",
+   "j": "Identidade e representatividade atravessadas pela IA."
+  },
+  {
+   "a": "chris-burden",
+   "b": "david-byrne",
+   "tipo": "conceitual",
+   "j": "Estruturas urbanas e arquitetônicas reativadas como obra pública."
+  },
+  {
+   "a": "carsten-nicolai",
+   "b": "nonotak",
+   "tipo": "tecnica",
+   "j": "Instalações audiovisuais de luz e geometria construídas em TouchDesigner (unidisplay foi desenvolvida nessa ferramenta)."
+  },
+  {
+   "a": "marshmallow-laser-feast",
+   "b": "sasa-spacal",
+   "tipo": "conceitual",
+   "j": "Interdependência entre humanos, plantas e fungos tornada perceptível por tecnologia."
+  }
+ ]
+}
