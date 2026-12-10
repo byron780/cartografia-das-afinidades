@@ -60,7 +60,11 @@
   "id": "panmela-castro",
   "candidatos": [
    {
-    "pagina": "https://www.panmelacastro.com/remembrance"
+    "pagina": "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022"
+   },
+   {
+    "imagem": "https://artlogic-res.cloudinary.com/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/panmelacastro/images/view/9a9d9c145b04d1a294579ffc5a62929cj/panmelacastro-panmela-castro-i-think-i-can-say-that-i-like-you-a-lot-da-s-rie-relembran-a-remembrance-series-2022.jpg",
+    "pagina": "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022"
    }
   ]
  },
@@ -219,13 +223,12 @@
   "id": "gilbertto-prado",
   "candidatos": [
    {
-    "pagina": "https://www.itaucultural.org.br/desertesejo"
+    "pagina": "https://isea-archives.siggraph.org/presentation/desertesejo-presented-by-prado",
+    "maior": true
    },
    {
-    "pagina": "https://www.gilberttoprado.net/desertesejo.html"
-   },
-   {
-    "pagina": "https://www.gilberttoprado.net"
+    "pagina": "https://www.gilberttoprado.net/desertesejo.html",
+    "maior": true
    }
   ]
  },
@@ -277,7 +280,10 @@
   "id": "zach-lieberman",
   "candidatos": [
    {
-    "pagina": "https://zach.li"
+    "commons": "Zach Lieberman openFrameworks sketch"
+   },
+   {
+    "commons": "Zach Lieberman"
    }
   ]
  },
@@ -285,13 +291,19 @@
   "id": "golan-levin",
   "candidatos": [
    {
-    "pagina": "https://www.flong.com/archive/projects/messa/index.html"
+    "pagina": "https://www.flong.com/archive/projects/messa/index.html",
+    "maior": true
    },
    {
-    "pagina": "http://www.tmema.org/messa/messa.html"
+    "pagina": "http://www.tmema.org/messa/messa.html",
+    "maior": true
    },
    {
-    "pagina": "https://flong.com"
+    "pagina": "https://flong.com",
+    "maior": true
+   },
+   {
+    "commons": "Messa di Voce Levin"
    }
   ]
  },
@@ -321,10 +333,10 @@
   "id": "dan-flavin",
   "candidatos": [
    {
-    "pagina": "https://www.moma.org/collection/works/81239"
+    "commons": "Flavin monument for V. Tatlin"
    },
    {
-    "pagina": "https://www.diaart.org/collection/collection/flavin-dan-monument-for-v-tatlin-1966-69-1969"
+    "commons": "Dan Flavin Tatlin"
    }
   ]
  },
@@ -354,10 +366,10 @@
   "id": "yayoi-kusama",
   "candidatos": [
    {
-    "pagina": "https://en.wikipedia.org/wiki/Infinity_Mirror_Rooms"
+    "commons": "Kusama Infinity Mirrored Room"
    },
    {
-    "pagina": "https://www.thebroad.org/art/special-exhibitions/infinity-mirror-rooms"
+    "commons": "Yayoi Kusama infinity room"
    }
   ]
  },
@@ -365,10 +377,15 @@
   "id": "jie-qi",
   "candidatos": [
    {
-    "pagina": "https://technolojie.com/circuit-sketchbook/"
+    "pagina": "https://technolojie.com/circuit-sketchbook/",
+    "maior": true
    },
    {
-    "pagina": "https://chibitronics.com/"
+    "pagina": "https://chibitronics.com/",
+    "maior": true
+   },
+   {
+    "commons": "Chibitronics circuit stickers"
    }
   ]
  },
@@ -376,10 +393,7 @@
   "id": "leah-buechley",
   "candidatos": [
    {
-    "pagina": "https://en.wikipedia.org/wiki/LilyPad_Arduino"
-   },
-   {
-    "pagina": "https://www.leahbuechley.com/"
+    "commons": "LilyPad Arduino"
    }
   ]
  },
@@ -387,13 +401,19 @@
   "id": "kobakant",
   "candidatos": [
    {
-    "pagina": "https://www.kobakant.at/?p=222"
+    "pagina": "https://www.kobakant.at/?p=222",
+    "maior": true
    },
    {
-    "pagina": "https://www.kobakant.at"
+    "pagina": "https://www.kobakant.at",
+    "maior": true
    },
    {
-    "pagina": "https://www.nerding.at/"
+    "pagina": "https://www.nerding.at/",
+    "maior": true
+   },
+   {
+    "commons": "Kobakant e-textile"
    }
   ]
  },
@@ -431,7 +451,11 @@
   "id": "peter-vogel",
   "candidatos": [
    {
-    "pagina": "https://www.petervogel-heritage.de/en/start-en/"
+    "pagina": "https://www.petervogel-heritage.de/en/start-en/",
+    "maior": true
+   },
+   {
+    "commons": "Peter Vogel Klangobjekt"
    }
   ]
  },
@@ -461,10 +485,10 @@
   "id": "jenny-holzer",
   "candidatos": [
    {
-    "pagina": "https://en.wikipedia.org/wiki/Truisms_(Holzer)"
+    "commons": "Jenny Holzer Truisms"
    },
    {
-    "pagina": "https://en.wikipedia.org/wiki/Truisms"
+    "commons": "Jenny Holzer"
    }
   ]
  },
@@ -505,13 +529,19 @@
   "id": "ryoji-ikeda",
   "candidatos": [
    {
-    "pagina": "https://www.ryojiikeda.com/project/testpattern/"
+    "pagina": "https://www.ryojiikeda.com/project/testpattern/",
+    "maior": true
    },
    {
-    "pagina": "https://www.ryojiikeda.com/project/datamatics/"
+    "pagina": "https://www.ryojiikeda.com/project/datamatics/",
+    "maior": true
    },
    {
-    "pagina": "https://www.ryojiikeda.com"
+    "pagina": "https://www.ryojiikeda.com",
+    "maior": true
+   },
+   {
+    "commons": "Ryoji Ikeda test pattern"
    }
   ]
  },
@@ -519,10 +549,10 @@
   "id": "cildo-meireles",
   "candidatos": [
    {
-    "pagina": "https://www.inhotim.org.br/item-do-acervo/volatil/"
+    "commons": "Cildo Meireles Volátil"
    },
    {
-    "pagina": "https://www.inhotim.org.br/en/item-do-acervo/volatil/"
+    "commons": "Cildo Meireles Inhotim"
    }
   ]
  },
@@ -530,10 +560,15 @@
   "id": "david-byrne",
   "candidatos": [
    {
-    "pagina": "https://en.wikipedia.org/wiki/Playing_the_Building"
+    "pagina": "https://en.wikipedia.org/wiki/Playing_the_Building",
+    "maior": true
    },
    {
-    "pagina": "https://davidbyrne.com/explore/playing-the-building"
+    "pagina": "https://davidbyrne.com/explore/playing-the-building",
+    "maior": true
+   },
+   {
+    "commons": "Playing the Building Byrne"
    }
   ]
  },
@@ -585,10 +620,15 @@
   "id": "rafael-lozano-hemmer",
   "candidatos": [
    {
-    "pagina": "https://www.lozano-hemmer.com/pulse_room.php"
+    "pagina": "https://www.lozano-hemmer.com/pulse_room.php",
+    "maior": true
    },
    {
-    "pagina": "https://www.lozano-hemmer.com"
+    "pagina": "https://www.lozano-hemmer.com",
+    "maior": true
+   },
+   {
+    "commons": "Pulse Room Lozano-Hemmer"
    }
   ]
  },
@@ -596,10 +636,15 @@
   "id": "camille-utterback",
   "candidatos": [
    {
-    "pagina": "https://camilleutterback.com/projects/text-rain/"
+    "pagina": "https://camilleutterback.com/projects/text-rain/",
+    "maior": true
    },
    {
-    "pagina": "https://camilleutterback.com"
+    "pagina": "https://camilleutterback.com",
+    "maior": true
+   },
+   {
+    "commons": "Text Rain Utterback"
    }
   ]
  },
@@ -607,10 +652,7 @@
   "id": "guto-nobrega",
   "candidatos": [
    {
-    "pagina": "https://www.gutonobrega.com/breathing"
-   },
-   {
-    "pagina": "https://www.gutonobrega.com/"
+    "pagina": "https://vimeo.com/9860198"
    }
   ]
  },
@@ -618,10 +660,15 @@
   "id": "david-rokeby",
   "candidatos": [
    {
-    "pagina": "http://www.davidrokeby.com/vns.html"
+    "pagina": "http://www.davidrokeby.com/vns.html",
+    "maior": true
    },
    {
-    "pagina": "http://www.davidrokeby.com"
+    "pagina": "http://www.davidrokeby.com",
+    "maior": true
+   },
+   {
+    "commons": "David Rokeby Very Nervous System"
    }
   ]
  },
@@ -643,10 +690,10 @@
   "id": "sommerer-mignonneau",
   "candidatos": [
    {
-    "pagina": "http://www.interface.ufg.ac.at/christa-laurent/WORKS/CONCEPTS/PlantsConcept.html"
+    "commons": "Sommerer Mignonneau Interactive Plant Growing"
    },
    {
-    "pagina": "https://www.medienkunstnetz.de/works/interactive-plant-growing/"
+    "commons": "Christa Sommerer Laurent Mignonneau"
    }
   ]
  },
@@ -673,13 +720,19 @@
   "id": "sasa-spacal",
   "candidatos": [
    {
-    "pagina": "https://www.agapea.si/en/projects/myconnect"
+    "pagina": "https://www.agapea.si/en/projects/myconnect",
+    "maior": true
    },
    {
-    "pagina": "https://sasaspacal.net/myconnect/"
+    "pagina": "https://sasaspacal.net/myconnect/",
+    "maior": true
    },
    {
-    "pagina": "https://www.sasaspacal.net/"
+    "pagina": "https://www.sasaspacal.net/",
+    "maior": true
+   },
+   {
+    "commons": "Saša Spačal Myconnect"
    }
   ]
  },
@@ -687,10 +740,15 @@
   "id": "andrew-adamatzky",
   "candidatos": [
    {
-    "pagina": "https://en.wikipedia.org/wiki/Physarum_machine"
+    "pagina": "https://en.wikipedia.org/wiki/Physarum_machine",
+    "maior": true
    },
    {
-    "pagina": "https://en.wikipedia.org/wiki/Andrew_Adamatzky"
+    "pagina": "https://en.wikipedia.org/wiki/Andrew_Adamatzky",
+    "maior": true
+   },
+   {
+    "commons": "Adamatzky Physarum"
    }
   ]
  },
@@ -789,10 +847,8 @@
   "id": "diana-domingues",
   "candidatos": [
    {
-    "pagina": "https://dianadomingues.com.br/"
-   },
-   {
-    "pagina": "https://www.dianadomingues.com.br/"
+    "pagina": "https://www.isea-archives.org/isea2000_presentation_domingues/",
+    "maior": true
    }
   ]
  },
@@ -800,13 +856,19 @@
   "id": "daniel-rozin",
   "candidatos": [
    {
-    "pagina": "https://bitforms.art/archives/rozin/wooden-mirror"
+    "pagina": "https://bitforms.art/archives/rozin/wooden-mirror",
+    "maior": true
    },
    {
-    "pagina": "http://www.smoothware.com/danny/woodenmirror.html"
+    "pagina": "http://www.smoothware.com/danny/woodenmirror.html",
+    "maior": true
    },
    {
-    "pagina": "https://en.wikipedia.org/wiki/Daniel_Rozin"
+    "pagina": "https://en.wikipedia.org/wiki/Daniel_Rozin",
+    "maior": true
+   },
+   {
+    "commons": "Daniel Rozin Wooden Mirror"
    }
   ]
  },
@@ -891,10 +953,7 @@
   "id": "kika-nicolela",
   "candidatos": [
    {
-    "pagina": "https://www.kikanicolela.com/common-ground"
-   },
-   {
-    "pagina": "https://www.kikanicolela.com/"
+    "pagina": "https://transcultures.be/en/2020/05/02/the-common-ground-project-kika-nicolela/"
    }
   ]
  },
@@ -902,10 +961,11 @@
   "id": "jennifer-steinkamp",
   "candidatos": [
    {
-    "pagina": "https://www.mfah.org/art/detail/jennifer-steinkamp"
+    "imagem": "https://static.mfah.com/images/steinkamp---mike-kelley.17831451038043520320.jpg",
+    "pagina": "https://mfah.org/exhibitions/jennifer-steinkamp"
    },
    {
-    "pagina": "https://jsteinkamp.com/"
+    "pagina": "https://mfah.org/exhibitions/jennifer-steinkamp"
    }
   ]
  },
@@ -913,10 +973,15 @@
   "id": "carsten-nicolai",
   "candidatos": [
    {
-    "pagina": "https://www.carstennicolai.de/?c=works&w=unidisplay"
+    "pagina": "https://www.carstennicolai.de/?c=works&w=unidisplay",
+    "maior": true
    },
    {
-    "pagina": "https://www.carstennicolai.de/"
+    "pagina": "https://www.carstennicolai.de/",
+    "maior": true
+   },
+   {
+    "commons": "Carsten Nicolai unidisplay"
    }
   ]
  },
@@ -971,10 +1036,11 @@
   "id": "cantoni-crescenti",
   "candidatos": [
    {
-    "pagina": "https://www.cantonicrescenti.com.br/tunel"
+    "pagina": "https://artsandculture.google.com/asset/t%C3%BAnel/PwFLAHwZFv2Q2w"
    },
    {
-    "pagina": "https://www.cantonicrescenti.com.br/"
+    "pagina": "https://highlike.org/?p=4984",
+    "maior": true
    }
   ]
  }

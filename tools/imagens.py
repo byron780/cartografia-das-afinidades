@@ -44,6 +44,7 @@ class Metas(HTMLParser):
     def __init__(self):
         super().__init__()
         self.achados = {}
+        self.imgs = []
 
     def handle_starttag(self, tag, attrs):
         a = {k.lower(): (v or "") for k, v in attrs}
@@ -53,6 +54,57 @@ class Metas(HTMLParser):
                 self.achados.setdefault(chave, a.get("content", "").strip())
         elif tag == "link" and a.get("rel", "").lower() == "image_src":
             self.achados.setdefault("image_src", a.get("href", "").strip())
+        elif tag in ("img", "source"):
+            cands = [a.get(k, "") for k in ("data-src", "data-lazy-src", "data-original", "src")]
+            for k in ("srcset", "data-srcset"):
+                if a.get(k):
+                    parts = [p.strip().split(" ")[0] for p in a[k].split(",") if p.strip()]
+                    if parts:
+                        cands.insert(0, parts[-1])
+            for c in cands:
+                c = c.strip()
+                if c and not c.startswith("data:"):
+                    self.imgs.append((c, (a.get("alt") or "").lower()))
+                    break
+
+
+RUIDO = re.compile(r"(logo|icon|favicon|sprite|avatar|banner-ad|placeholder|spinner|blank|pixel|badge|emoji|\.svg)", re.I)
+
+
+def maior_imagem(pagina, html_url, metas):
+    vistos, cands = set(), []
+    for src, alt in metas.imgs:
+        u = urljoin(html_url, src)
+        if u in vistos or RUIDO.search(u) or RUIDO.search(alt):
+            continue
+        vistos.add(u)
+        cands.append(u)
+    melhor, area = None, 0
+    for u in cands[:12]:
+        try:
+            im = baixar(u, pagina)
+        except Exception:
+            continue
+        a = im.size[0] * im.size[1]
+        if min(im.size) >= 300 and a > area:
+            melhor, area = (u, im), a
+    if not melhor:
+        raise ValueError("nenhuma imagem grande o bastante na página")
+    return melhor
+
+
+def commons(busca):
+    r = requests.get("https://commons.wikimedia.org/w/api.php", params={
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": busca,
+        "gsrnamespace": "6", "gsrlimit": "8", "prop": "imageinfo", "iiprop": "url|size|mime",
+        "iiurlwidth": "1600"}, headers={"User-Agent": UA_WIKI}, timeout=30)
+    r.raise_for_status()
+    pags = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    for p in pags:
+        ii = (p.get("imageinfo") or [{}])[0]
+        if ii.get("mime") in ("image/jpeg", "image/png") and min(ii.get("width", 0), ii.get("height", 0)) >= 300:
+            return ii.get("thumburl") or ii.get("url"), ii.get("descriptionurl")
+    raise ValueError("nada encontrado no Wikimedia Commons")
 
 
 def imagem_da_pagina(pagina):
@@ -64,8 +116,8 @@ def imagem_da_pagina(pagina):
     for chave in ("og:image:secure_url", "og:image", "twitter:image", "twitter:image:src", "image_src"):
         v = p.achados.get(chave)
         if v:
-            return urljoin(r.url, v)
-    raise ValueError("a página não tem imagem de destaque (og:image)")
+            return urljoin(r.url, v), (r.url, p)
+    return None, (r.url, p)
 
 
 def baixar(url, referer):
@@ -112,10 +164,24 @@ def main():
         for c in cands:
             pagina, direta = c.get("pagina") or "", c.get("imagem") or ""
             try:
-                url = direta or imagem_da_pagina(pagina)
-                im = baixar(url, pagina)
+                if c.get("commons"):
+                    url, pagina = commons(c["commons"])
+                    im = baixar(url, None)
+                elif direta:
+                    url = direta
+                    im = baixar(url, pagina)
+                else:
+                    url, resto = imagem_da_pagina(pagina)
+                    im = None
+                    if url and not c.get("maior"):
+                        try:
+                            im = baixar(url, pagina)
+                        except Exception:
+                            im = None
+                    if im is None:
+                        url, im = maior_imagem(pagina, resto[0], resto[1])
             except Exception as e:  # tenta o próximo candidato
-                falhas.append(f"{pagina or direta}: {type(e).__name__}: {e}"[:300])
+                falhas.append(f"{c.get('commons') or pagina or direta}: {type(e).__name__}: {e}"[:300])
                 continue
             im.save(destino, "JPEG", quality=82, optimize=True, progressive=True)
             host = (urlparse(pagina or direta).hostname or "").removeprefix("www.")
