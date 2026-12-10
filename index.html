@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cartografia de Afinidades</title>
 <meta name="claude:search" content="Rede interativa de artistas de arte e tecnologia organizada em cinco ilhas temáticas, com fios de afinidade técnica, conceitual e estética entre eles. O visitante explora nomes, abre perfis com verbete, vídeo e fontes, e pode incluir novos artistas, que a rede encaixa numa ilha e liga por afinidades sugeridas. Fundo branco, contornos irregulares e nomes em movimento, como um mapa ou grafo vivo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,7 +130,7 @@ figcaption i{color:var(--ink);font-style:italic}
 .btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--hair);font-size:15px}.btn:hover{background:var(--hair)}
 .skip{position:fixed;left:12px;top:-60px;z-index:20;background:var(--bg);color:var(--ink);padding:10px 14px;border-radius:8px;box-shadow:0 2px 12px rgba(0,0,0,.15)}.skip:focus{top:12px}
 .srclink{display:inline-flex;align-items:center;min-height:32px;font-size:14px;margin-top:6px}
-@media(max-width:700px){
+@media(max-width:700px) and (orientation:portrait){
  #ajustes{top:auto;height:58vh;width:100%;border-right:0;border-top:1px solid var(--hair);border-radius:16px 16px 0 0;transform:translateY(102%)}
  #ajustes.on{transform:none}
  .tools button{padding:0 10px;font-size:14px}
@@ -187,7 +187,27 @@ figcaption i{color:var(--ink);font-style:italic}
 .redes{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:15px}
 .go[disabled]{opacity:.5}
 [hidden]{display:none!important}
-@media(max-width:700px){#novo .fs{grid-template-columns:1fr}.addbtn{bottom:auto;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 60px)}.legend{padding-left:clamp(12px,2.4vw,32px)}}
+@media(max-width:700px) and (orientation:portrait){#novo .fs{grid-template-columns:1fr}.addbtn{bottom:auto;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 60px)}.legend{padding-left:clamp(12px,2.4vw,32px)}}
+@media(orientation:landscape) and (max-height:540px){
+ :root{--pw:min(400px,50vw)}
+ .mast{top:8px;left:calc(10px + env(safe-area-inset-left,0px));max-width:40vw}
+ .mast h1{font-size:18px}.mast p{display:none}#modInfo{display:none}
+ .tools{top:4px;right:calc(6px + env(safe-area-inset-right,0px));gap:2px}
+ .tools button{min-height:36px;padding:0 10px;font-size:14px}
+ .zoom{right:calc(6px + env(safe-area-inset-right,0px))}.zoom button{min-height:34px;min-width:34px}
+ .legend{padding:0 calc(8px + env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) calc(54px + env(safe-area-inset-left,0px))}
+ .mods button,.types button{min-height:32px}
+ .addbtn{left:calc(10px + env(safe-area-inset-left,0px));bottom:calc(4px + env(safe-area-inset-bottom,0px));width:32px;height:32px;font-size:20px;border-radius:9px}
+ #panel{top:0;bottom:0;height:auto;width:var(--pw);border-top:0;border-left:1px solid var(--hair);border-radius:0;box-shadow:none;transform:translateX(102%)}
+ #panel .in{padding:14px 18px calc(40px + env(safe-area-inset-bottom,0px)) 18px}
+ #panel h2{font-size:26px}
+ body.has-panel .tools,body.has-panel .zoom,body.has-panel .legend{right:var(--pw)}
+ body.has-panel .mods{display:none}
+ .drawer{width:min(440px,62vw);padding:12px 18px 28px calc(18px + env(safe-area-inset-left,0px))}
+ .drawer h2{font-size:24px}
+ #novo .fs{grid-template-columns:1fr 1fr}
+ #qrC{width:150px;height:150px}
+}
 </style>
 </head>
 <body>
@@ -351,8 +371,8 @@ function themeCheck(){const d=document.documentElement.dataset.theme;dark=d?d===
 new MutationObserver(themeCheck).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',themeCheck);
 
-function resize(){DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;const p=W<H*.9&&W<900;if(DATA&&p!==portrait){portrait=p;layout(false)}portrait=p;view();}
-addEventListener('resize',()=>{resize();if(!sel&&!selMod)fitAll(true)});
+function resize(){DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;const p=W<H*.9&&W<900;if(DATA&&p!==portrait){portrait=p;for(const m of MODS){m.c=null;m.v=[0,0]}layout(false);setTimeout(()=>{if(!sel&&!selMod)fitAll(false)},80)}portrait=p;view();}
+addEventListener('orientationchange',()=>setTimeout(resize,250));addEventListener('resize',()=>{resize();if(!sel&&!selMod)fitAll(true)});
 
 function centers(){return portrait?{1:[160,1180],2:[260,180],3:[450,760],4:[720,260],5:[660,1320]}:{1:[120,560],2:[470,140],3:[860,560],4:[1380,300],5:[560,960]}}
 function layout(first){for(const n of N){const r=rng(n.id+'o');n.th=r()*Math.PI*2;n.u=Math.sqrt(r());if(first){n.x=0;n.y=0}}retarget();if(first)for(const m of MODS){m.c=[...m.home];m.v=[0,0]}if(first)for(const L of LABS){L.x=L.tx;L.y=L.ty}if(first)for(const n of N){const r=rng(n.id+'p');n.x=n.tx+(r()-.5)*40;n.y=n.ty+(r()-.5)*40}
@@ -382,7 +402,7 @@ function retarget(){const C=centers(),wc=portrait?[450,800]:[800,500],ar=n=>(n.w
   const lim=ms.length===2?2.2*Math.min(rr(ms[0],-uy,ux),rr(ms[1],-uy,ux))+40*q:400*q,G=bgrid(g,ux,uy,lim);const hx=ms.reduce((v,m)=>v+m.home[0],0)/ms.length,hy=ms.reduce((v,m)=>v+m.home[1],0)/ms.length,cx=ms.reduce((v,m)=>v+m.c[0],0)/ms.length,cy=ms.reduce((v,m)=>v+m.c[1],0)/ms.length;g.forEach((n,i)=>{n.bo=[px+G.off[i][0]-hx,py+G.off[i][1]-hy];n.bm=ms;n.tx=cx+n.bo[0];n.ty=cy+n.bo[1]})}
  for(const L of LABS){const m=L.m;L.tx=m.c[0];L.ty=m.c[1]-m.ry-mg*.55-L.h*.5}for(const e of E)e.rest=null}
 function measure(){ctx.setTransform(1,0,0,1,0,0);for(const n of ALL){ctx.font=`${n.wt} ${n.fs}px ${FONT}`;n.w0=ctx.measureText(n.txt).width;}setQ()}
-const minF=()=>W<=700?Math.max(8,P.fonte-2.5):P.fonte;
+const minF=()=>(W<=700||H<=540)?Math.max(8,P.fonte-2.5):P.fonte;
 function setQ(){const mf=mfE();q=Math.min(1.8,Math.max(1,mf/(15*cam.k)));for(const n of ALL){const nq=Math.min(1.8,Math.max(1,mf/(n.fs*cam.k)));n.w=n.w0*nq;n.h=n.fs*1.25*nq}if(MODS.length&&MODS[0].c)retarget()}
 let qT=0,qk=0,kBase=0,fitted=false;function qLater(){clearTimeout(qT);qT=setTimeout(setQ,260)}
 
@@ -411,12 +431,12 @@ function step(t,warm){const drift=!warm&&!RM.matches&&!P.pausa&&P.movimento>0,am
   if(ox>0&&oy>0){if(ox<oy*1.6){const s=(dx<0?-1:1)*ox*.5;a.x-=s;b.x+=s}else{const s=(dy<0?-1:1)*oy*.5;a.y-=s;b.y+=s}}}}}
 
 // camera
-function avail(){const pan=document.body.classList.contains('has-panel'),mob=W<=700;let x=0,y=0,w=W,h=H;if(pan){if(mob){h=H-($('#panel').offsetHeight||H*.64)}else w=W-$('#panel').offsetWidth}
+function avail(){const pan=document.body.classList.contains('has-panel'),mob=W<=700&&H>=W;let x=0,y=0,w=W,h=H;if(pan){if(mob){h=H-($('#panel').offsetHeight||H*.64)}else w=W-$('#panel').offsetWidth}
  const top=pan&&mob?64:document.body.classList.contains('ui-off')?(mob?70:76):Math.max(mob?70:90,$('.mast').getBoundingClientRect().bottom+(mob?22:14)),bot=pan&&mob?8:($('.legend').offsetHeight+12);return{x:x+16,y:y+top,w:w-32,h:Math.max(80,h-top-bot)}}
 function view(){const a=avail();tgt.cx=a.x+a.w/2;tgt.cy=a.y+a.h/2}
 function fitBox(list,snap,maxK=1.6,minK=.2){fitted=false;if(!list.length)return;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;for(const n of list){x0=Math.min(x0,n.x-n.w/2);x1=Math.max(x1,n.x+n.w/2);y0=Math.min(y0,n.y-n.h/2);y1=Math.max(y1,n.y+n.h/2)}
  const a=avail(),p=36;tgt.k=Math.max(minK,Math.min(maxK,a.w/(x1-x0+p*2),a.h/(y1-y0+p*2)));tgt.x=(x0+x1)/2;tgt.y=(y0+y1)/2;if((y1-y0+p*2)*tgt.k>a.h)tgt.y=y0-p+a.h/2/tgt.k;tgt.cx=a.x+a.w/2;tgt.cy=a.y+a.h/2;if(snap||RM.matches)Object.assign(cam,tgt)}
-const fitAll=s=>{const m=(14+P.gap)*q;fitBox(ALL.map(n=>({x:n.x,y:n.y,w:n.w+m*2,h:n.h+m*2})),s,1.2,W<=700?minF()/15:.2);kBase=tgt.k*q;fitted=true};
+const fitAll=s=>{const m=(14+P.gap)*q;fitBox(ALL.map(n=>({x:n.x,y:n.y,w:n.w+m*2,h:n.h+m*2})),s,1.2,(W<=700||H<=540)?minF()/15:.2);kBase=tgt.k*q;fitted=true};
 const mfE=()=>kBase?Math.min(minF(),15*kBase):minF();
 const toS=n=>[(n.x-cam.x)*cam.k+cam.cx,(n.y-cam.y)*cam.k+cam.cy];
 

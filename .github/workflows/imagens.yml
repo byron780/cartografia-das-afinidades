@@ -21,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -33,5 +35,5 @@ jobs:
           git add img data/imagens-ok.json data/imagens-relatorio.json
           if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
           git commit -m "imagens das obras atualizadas"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main
           git push
