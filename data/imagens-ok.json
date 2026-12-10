@@ -99,6 +99,16 @@
   "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg",
   "w": 1280
  },
+ "casey-reas": {
+  "chave": "99ad73e948d2",
+  "fonte": "https://reas.com/process",
+  "h": 1200,
+  "host": "reas.com",
+  "leg": "Imagem: reas.com",
+  "src": "img/casey-reas.jpg",
+  "url": "https://freight.cargo.site/w/1200/i/U2588336390681352196285628009108/p418-1-resized.jpg",
+  "w": 1200
+ },
  "chris-burden": {
   "chave": "e0c523d8a5b7",
   "fonte": "https://en.wikipedia.org/wiki/Urban_Light",
@@ -128,16 +138,6 @@
   "src": "img/daniel-rozin.jpg",
   "url": "http://www.smoothware.com/danny/woodenmirrormuseum.jpg",
   "w": 1000
- },
- "david-byrne": {
-  "chave": "8645c1193eb3",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg",
-  "h": 1200,
-  "host": "commons.wikimedia.org",
-  "leg": "Imagem: commons.wikimedia.org",
-  "src": "img/david-byrne.jpg",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg/1920px-Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "w": 1600
  },
  "david-rokeby": {
   "chave": "e42bcdfb03fc",
@@ -439,16 +439,6 @@
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960",
   "w": 960
  },
- "nonotak": {
-  "chave": "ea3556441118",
-  "fonte": "https://trendland.com/light-installation-by-nonotak/",
-  "h": 853,
-  "host": "trendland.com",
-  "leg": "Imagem: trendland.com",
-  "src": "img/nonotak.jpg",
-  "url": "https://trendland.com/wp-content/uploads/2016/04/light-installation-by-nonotak.jpg",
-  "w": 1280
- },
  "panmela-castro": {
   "chave": "b0e9e499832a",
   "fonte": "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022",
@@ -458,6 +448,16 @@
   "src": "img/panmela-castro.jpg",
   "url": "https://artlogic-res.cloudinary.com/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/panmelacastro/images/view/9a9d9c145b04d1a294579ffc5a62929cj/panmelacastro-panmela-castro-i-think-i-can-say-that-i-like-you-a-lot-da-s-rie-relembran-a-remembrance-series-2022.jpg",
   "w": 1600
+ },
+ "peter-vogel": {
+  "chave": "9f2d4442aaf6",
+  "fonte": "https://www.petervogel-heritage.de/en/installations/",
+  "h": 1000,
+  "host": "petervogel-heritage.de",
+  "leg": "Imagem: petervogel-heritage.de",
+  "src": "img/peter-vogel.jpg",
+  "url": "https://www.petervogel-heritage.de/_pvgl/wp-content/uploads/2019/05/SO-II.jpg",
+  "w": 1499
  },
  "quayola": {
   "chave": "f10906ca04a0",
@@ -518,16 +518,6 @@
   "src": "img/ryoji-ikeda.jpg",
   "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg",
   "w": 800
- },
- "ryota-kuwakubo": {
-  "chave": "8b3756c807ba",
-  "fonte": "https://mymodernmet.com/moving-shadow-art",
-  "h": 700,
-  "host": "mymodernmet.com",
-  "leg": "Imagem: mymodernmet.com",
-  "src": "img/ryota-kuwakubo.jpg",
-  "url": "https://mymodernmet.com/wp/wp-content/uploads/2026/09/liang-wang-feat-big.jpg",
-  "w": 1170
  },
  "sasa-spacal": {
   "chave": "f0cbe27be767",
@@ -628,16 +618,6 @@
   "src": "img/trimpin.jpg",
   "url": "https://wpcdn.web.wsu.edu/wp-museum/uploads/sites/3189/2018/04/2018-WEB-BANNER-TRIMPIN-scaled.jpg",
   "w": 1600
- },
- "yayoi-kusama": {
-  "chave": "a4a840a14b5e",
-  "fonte": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_Obliteration_Room.jpg",
-  "h": 683,
-  "host": "commons.wikimedia.org",
-  "leg": "Imagem: commons.wikimedia.org",
-  "src": "img/yayoi-kusama.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yayoi_Kusama_Obliteration_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "w": 1024
  },
  "zach-lieberman": {
   "chave": "2b8ef0678977",
