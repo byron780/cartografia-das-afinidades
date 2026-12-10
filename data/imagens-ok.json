@@ -9,6 +9,16 @@
   "url": "http://static1.squarespace.com/static/54f1f533e4b013baf4017e1c/t/6a96c0ee8eda8b2051874fcb/1788264687002/logo+Anaisa+Franco+studio-NEW4+%282%29.png?format=1500w",
   "w": 1523
  },
+ "andre-wee": {
+  "chave": "4965cbbe3c4d",
+  "fonte": "https://andre-wee.com/",
+  "h": 1600,
+  "host": "andre-wee.com",
+  "leg": "Imagem: andre-wee.com",
+  "src": "img/andre-wee.jpg",
+  "url": "https://images.squarespace-cdn.com/content/v1/51a04026e4b04862007e25c7/1649263625042-TXVQ4W7Q4Z6EP17HSA3K/AndreWee_RforRafflesHotel.png",
+  "w": 1600
+ },
  "andry-dedouze": {
   "chave": "4a10610add0d",
   "fonte": "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece",
@@ -59,6 +69,36 @@
   "url": "https://processing.org/img/banner.png",
   "w": 1280
  },
+ "camille-utterback": {
+  "chave": "1040bcb32fab",
+  "fonte": "https://camilleutterback.com/projects/text-rain/",
+  "h": 720,
+  "host": "camilleutterback.com",
+  "leg": "Imagem: camilleutterback.com",
+  "src": "img/camille-utterback.jpg",
+  "url": "https://camilleutterback.com/wp2022/wp-content/gallery/text-rain/textrain2.jpg",
+  "w": 960
+ },
+ "cantoni-crescenti": {
+  "chave": "a183b2a4648f",
+  "fonte": "https://artsandculture.google.com/asset/t%C3%BAnel/PwFLAHwZFv2Q2w",
+  "h": 512,
+  "host": "artsandculture.google.com",
+  "leg": "Imagem: artsandculture.google.com",
+  "src": "img/cantoni-crescenti.jpg",
+  "url": "https://lh3.googleusercontent.com/ci/AL18g_SCrbxWDntCDt3WP0_GcwvqhDHcIMBXVyN1RhKGFDKmQYOBY_JWdjGeJwv3s9rAanIrubS13Xw",
+  "w": 341
+ },
+ "carsten-nicolai": {
+  "chave": "6b468ba7c23e",
+  "fonte": "https://www.carstennicolai.de/?c=works&w=unidisplay",
+  "h": 709,
+  "host": "carstennicolai.de",
+  "leg": "Imagem: carstennicolai.de",
+  "src": "img/carsten-nicolai.jpg",
+  "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg",
+  "w": 1280
+ },
  "casey-reas": {
   "chave": "921b4484a02f",
   "fonte": "https://reas.com",
@@ -78,6 +118,26 @@
   "src": "img/chris-burden.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Urban_Light_assemblage_sculpture_by_Chris_Burden.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "w": 273
+ },
+ "daniel-rozin": {
+  "chave": "5f16b594e1fd",
+  "fonte": "http://www.smoothware.com/danny/woodenmirror.html",
+  "h": 813,
+  "host": "smoothware.com",
+  "leg": "Imagem: smoothware.com",
+  "src": "img/daniel-rozin.jpg",
+  "url": "http://www.smoothware.com/danny/woodenmirrormuseum.jpg",
+  "w": 1000
+ },
+ "david-rokeby": {
+  "chave": "83cda9c91a75",
+  "fonte": "http://www.davidrokeby.com/vns.html",
+  "h": 527,
+  "host": "davidrokeby.com",
+  "leg": "Imagem: davidrokeby.com",
+  "src": "img/david-rokeby.jpg",
+  "url": "http://www.davidrokeby.com/VNS_Potsdam_web.jpg",
+  "w": 800
  },
  "elekktronaut": {
   "chave": "5d79cdc3fb82",
@@ -109,6 +169,16 @@
   "url": "http://www.gambiologia.net/blog/wp-content/uploads/2016/09/GMB_brasao_360px.png",
   "w": 360
  },
+ "gilbertto-prado": {
+  "chave": "29e0cfe30691",
+  "fonte": "https://www.gilberttoprado.net/desertesejo.html",
+  "h": 360,
+  "host": "gilberttoprado.net",
+  "leg": "Imagem: gilberttoprado.net",
+  "src": "img/gilbertto-prado.jpg",
+  "url": "https://www.gilberttoprado.net/images/gttooutrosprojetos_0006s_0012_layer%2060.jpg?crc=4083603996",
+  "w": 615
+ },
  "giselle-beiguelman": {
   "chave": "510f9653442b",
   "fonte": "https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma",
@@ -118,6 +188,26 @@
   "src": "img/giselle-beiguelman.jpg",
   "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma&k=323cf5832956b3c8b11c3d866bfbd064&v=33c157dd",
   "w": 1600
+ },
+ "golan-levin": {
+  "chave": "ce30c2901414",
+  "fonte": "https://www.flong.com/archive/projects/messa/index.html",
+  "h": 318,
+  "host": "flong.com",
+  "leg": "Imagem: flong.com",
+  "src": "img/golan-levin.jpg",
+  "url": "https://www.flong.com/archive/storage/images/projects/messa.jpg",
+  "w": 665
+ },
+ "guto-nobrega": {
+  "chave": "e21959aef284",
+  "fonte": "https://vimeo.com/9860198",
+  "h": 476,
+  "host": "vimeo.com",
+  "leg": "Imagem: vimeo.com",
+  "src": "img/guto-nobrega.jpg",
+  "url": "https://i.vimeocdn.com/video/50037229-fd9aae9aebfe03470786a6224c891f1e334784975da936a338fccd7102128fba-d?f=webp&amp;region=us",
+  "w": 640
  },
  "imogen-heap": {
   "chave": "9f56bfcd8818",
@@ -179,6 +269,36 @@
   "url": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/04/23/675x450/1_07-jpg-66415282.jpeg?20260423152226?20260423152226",
   "w": 675
  },
+ "jie-qi": {
+  "chave": "d9211c50d083",
+  "fonte": "https://technolojie.com/circuit-sketchbook/",
+  "h": 768,
+  "host": "technolojie.com",
+  "leg": "Imagem: technolojie.com",
+  "src": "img/jie-qi.jpg",
+  "url": "http://farm4.staticflickr.com/3722/10284880713_bb70edc1da_o.jpg",
+  "w": 1024
+ },
+ "kika-nicolela": {
+  "chave": "fd8dd540a146",
+  "fonte": "https://transcultures.be/en/2020/05/02/the-common-ground-project-kika-nicolela/",
+  "h": 574,
+  "host": "transcultures.be",
+  "leg": "Imagem: transcultures.be",
+  "src": "img/kika-nicolela.jpg",
+  "url": "https://transcultures.be/wp-content/uploads/2020/04/The_COMMON_GROUND_PROJECT-Banner-Kika-Nicolela-Pepinieres_Europeenes_de_Creation-Transcultures-2020-1024x574.jpg",
+  "w": 1024
+ },
+ "kobakant": {
+  "chave": "481d5d2feccb",
+  "fonte": "https://www.kobakant.at/?p=222",
+  "h": 633,
+  "host": "kobakant.at",
+  "leg": "Imagem: kobakant.at",
+  "src": "img/kobakant.jpg",
+  "url": "http://farm9.staticflickr.com/8181/8066858093_6ac1f1b542_b.jpg",
+  "w": 950
+ },
  "laetitia-sonami": {
   "chave": "09fbf03fad3d",
   "fonte": "https://sonami.net/portfolio/items/ladys-glove/",
@@ -218,6 +338,16 @@
   "src": "img/leon-theremin.jpg",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Etherwave_Theremin_Kit.jpg/1280px-Etherwave_Theremin_Kit.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
   "w": 1280
+ },
+ "lucas-bambozzi": {
+  "chave": "33b617189484",
+  "fonte": "https://www.lucasbambozzi.net/projetos/o-tempo-nao-recuperado",
+  "h": 1333,
+  "host": "lucasbambozzi.net",
+  "leg": "Imagem: lucasbambozzi.net",
+  "src": "img/lucas-bambozzi.jpg",
+  "url": "https://lucasbambozzi.net/wp-content/uploads/2009/08/startscreen_1800x1500.jpg",
+  "w": 1600
  },
  "mario-klingemann": {
   "chave": "d480c9bbeb94",
@@ -299,6 +429,16 @@
   "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/08/VICE-logo-e1792090408907.jpeg?w=1200",
   "w": 1200
  },
+ "panmela-castro": {
+  "chave": "b0e9e499832a",
+  "fonte": "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022",
+  "h": 1600,
+  "host": "panmelacastro.com",
+  "leg": "Imagem: panmelacastro.com",
+  "src": "img/panmela-castro.jpg",
+  "url": "https://artlogic-res.cloudinary.com/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/panmelacastro/images/view/9a9d9c145b04d1a294579ffc5a62929cj/panmelacastro-panmela-castro-i-think-i-can-say-that-i-like-you-a-lot-da-s-rie-relembran-a-remembrance-series-2022.jpg",
+  "w": 1600
+ },
  "quayola": {
   "chave": "f10906ca04a0",
   "fonte": "https://quayola.com/work/strata-4",
@@ -308,6 +448,16 @@
   "src": "img/quayola.jpg",
   "url": "https://quayola.com/wp-content/uploads/2019/03/Quayola_Strata-4-1-rotated.jpg",
   "w": 1600
+ },
+ "rafael-lozano-hemmer": {
+  "chave": "9a5c4b62ec30",
+  "fonte": "https://www.lozano-hemmer.com",
+  "h": 510,
+  "host": "lozano-hemmer.com",
+  "leg": "Imagem: lozano-hemmer.com",
+  "src": "img/rafael-lozano-hemmer.jpg",
+  "url": "https://www.lozano-hemmer.com/images/splash/rotate/splash_zoom_pavilion.jpg",
+  "w": 675
  },
  "random-international": {
   "chave": "72997e67cc29",
@@ -348,6 +498,36 @@
   "src": "img/robert-sabuda.jpg",
   "url": "https://www.robertsabuda.com/uploads/2/3/7/2/23729156/alice-cards-setup_orig.jpg",
   "w": 918
+ },
+ "ryoji-ikeda": {
+  "chave": "946c91069a29",
+  "fonte": "https://www.ryojiikeda.com/project/testpattern/",
+  "h": 609,
+  "host": "ryojiikeda.com",
+  "leg": "Imagem: ryojiikeda.com",
+  "src": "img/ryoji-ikeda.jpg",
+  "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg",
+  "w": 800
+ },
+ "sasa-spacal": {
+  "chave": "67d3fc7608a1",
+  "fonte": "https://www.agapea.si/en/projects/myconnect",
+  "h": 1067,
+  "host": "agapea.si",
+  "leg": "Imagem: agapea.si",
+  "src": "img/sasa-spacal.jpg",
+  "url": "https://www.agapea.si/wp-content/uploads/2015/05/S3D2572.jpg",
+  "w": 1600
+ },
+ "sciarts": {
+  "chave": "22db75a50785",
+  "fonte": "https://www.sciarts.org.br/",
+  "h": 400,
+  "host": "sciarts.org.br",
+  "leg": "Imagem: sciarts.org.br",
+  "src": "img/sciarts.jpg",
+  "url": "https://www.sciarts.org.br/image/robo01.jpg",
+  "w": 300
  },
  "simon-alexander-adams": {
   "chave": "8c80c1fafb94",

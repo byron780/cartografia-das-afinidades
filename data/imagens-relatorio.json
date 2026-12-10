@@ -2,160 +2,125 @@
  "agnus-valente": {
   "estado": "erro",
   "falhas": [
-   "http://agnusvalente.com/home.htm: ValueError: a página não tem imagem de destaque (og:image)"
+   "http://agnusvalente.com/home.htm: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "alvin-lucier": {
   "estado": "erro",
   "falhas": [
-   "https://en.wikipedia.org/wiki/I_Am_Sitting_in_a_Room: ValueError: a página não tem imagem de destaque (og:image)",
-   "http://www.alvin-lucier-film.com/lucier.html: ValueError: a página não tem imagem de destaque (og:image)"
+   "https://en.wikipedia.org/wiki/I_Am_Sitting_in_a_Room: ValueError: nenhuma imagem grande o bastante na página",
+   "http://www.alvin-lucier-film.com/lucier.html: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "anaisa-franco": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://www.anaisafranco.com/psychosomatics: HTTPError: 404 Client Error: Not Found for url: https://www.anaisafranco.com/psychosomatics"
-  ],
-  "pagina": "https://www.anaisafranco.com",
-  "tamanho": "1523x348",
+  "estado": "mantida",
   "url": "http://static1.squarespace.com/static/54f1f533e4b013baf4017e1c/t/6a96c0ee8eda8b2051874fcb/1788264687002/logo+Anaisa+Franco+studio-NEW4+%282%29.png?format=1500w"
  },
  "andre-wee": {
-  "estado": "erro",
-  "falhas": [
-   "https://andre-wee.com/: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://mulangallery.com.sg/andrewee-paintings: HTTPError: 404 Client Error: Not Found for url: https://www.mulangallery.com.sg/andrewee-paintings"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://andre-wee.com/",
+  "tamanho": "1600x1600",
+  "url": "https://images.squarespace-cdn.com/content/v1/51a04026e4b04862007e25c7/1649263625042-TXVQ4W7Q4Z6EP17HSA3K/AndreWee_RforRafflesHotel.png"
  },
  "andrew-adamatzky": {
   "estado": "erro",
   "falhas": [
    "https://en.wikipedia.org/wiki/Physarum_machine: HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Physarum_machine",
-   "https://en.wikipedia.org/wiki/Andrew_Adamatzky: ValueError: a página não tem imagem de destaque (og:image)"
+   "https://en.wikipedia.org/wiki/Andrew_Adamatzky: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "andry-dedouze": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece",
-  "tamanho": "1200x630",
+  "estado": "mantida",
   "url": "https://cdn.80.lv/api/upload/meta/33792/images/66418f2e2d479/contain_1200x630.jpg"
  },
  "anna-ridler": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://annaridler.com/myriad-tulips",
-  "tamanho": "512x341",
+  "estado": "mantida",
   "url": "https://annaridler.com/thumbnails/works/myriad-tulips.webp"
  },
  "aram-bartholl": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://arambartholl.com/dead-drops/",
-  "tamanho": "1200x800",
+  "estado": "mantida",
   "url": "https://arambartholl.com/wp-content/uploads/2018/03/aram_bartholl_dead_drops_2010_01-e1526384395486-1200x800.jpg"
  },
  "barrao-chelpa-ferro": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://galeriavermelho.com.br/en/?p=6220",
-  "tamanho": "1600x1068",
+  "estado": "mantida",
   "url": "https://galeriavermelho.com.br/wp-content/uploads/2022/05/8_aquario_suave_sonora_chelpa_ferro_2014_edouard_fraipont.jpg"
  },
  "ben-fry": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://processing.org/",
-  "tamanho": "1280x640",
+  "estado": "mantida",
   "url": "https://processing.org/img/banner.png"
  },
  "camille-utterback": {
-  "estado": "erro",
-  "falhas": [
-   "https://camilleutterback.com/projects/text-rain/: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://camilleutterback.com: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://camilleutterback.com/projects/text-rain/",
+  "tamanho": "960x720",
+  "url": "https://camilleutterback.com/wp2022/wp-content/gallery/text-rain/textrain2.jpg"
  },
  "cantoni-crescenti": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.cantonicrescenti.com.br/tunel: ConnectionError: HTTPSConnectionPool(host='www.cantonicrescenti.com.br', port=443): Max retries exceeded with url: /tunel (Caused by NameResolutionError(\"HTTPSConnection(host='www.cantonicrescenti.com.br', port=443): Failed to resolve 'www.cantonicrescenti.",
-   "https://www.cantonicrescenti.com.br/: ConnectionError: HTTPSConnectionPool(host='www.cantonicrescenti.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.cantonicrescenti.com.br', port=443): Failed to resolve 'www.cantonicrescenti.com.br' (["
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://artsandculture.google.com/asset/t%C3%BAnel/PwFLAHwZFv2Q2w",
+  "tamanho": "341x512",
+  "url": "https://lh3.googleusercontent.com/ci/AL18g_SCrbxWDntCDt3WP0_GcwvqhDHcIMBXVyN1RhKGFDKmQYOBY_JWdjGeJwv3s9rAanIrubS13Xw"
  },
  "cantoni-kutschat": {
   "estado": "erro",
   "falhas": [
-   "https://www.op-era.com/: ValueError: a página não tem imagem de destaque (og:image)",
+   "https://www.op-era.com/: ValueError: nenhuma imagem grande o bastante na página",
    "http://www.op-era.com/sonic.html: HTTPError: 404 Client Error: Not Found for url: https://www.op-era.com/sonic.html"
   ]
  },
  "carsten-nicolai": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.carstennicolai.de/?c=works&w=unidisplay: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.carstennicolai.de/: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.carstennicolai.de/?c=works&w=unidisplay",
+  "tamanho": "1280x709",
+  "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg"
  },
  "casey-reas": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://reas.com/compendium_text/: HTTPError: 404 Client Error: Not Found for url: https://reas.com/compendium_text/",
-   "https://reas.com/process_compendium/: HTTPError: 404 Client Error: Not Found for url: https://reas.com/process_compendium/"
-  ],
-  "pagina": "https://reas.com",
-  "tamanho": "1000x625",
+  "estado": "mantida",
   "url": "https://freight.cargo.site/w/1000/i/V3157304300426291867012352559764/screenshot-2515750994.jpg"
  },
  "chris-burden": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://en.wikipedia.org/wiki/Urban_Light",
-  "tamanho": "273x365",
+  "estado": "mantida",
   "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Urban_Light_assemblage_sculpture_by_Chris_Burden.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
  },
  "cildo-meireles": {
   "estado": "erro",
-  "falhas": [
-   "https://www.inhotim.org.br/item-do-acervo/volatil/: HTTPError: 404 Client Error: Not Found for url: https://www.inhotim.org.br/item-do-acervo/volatil/",
-   "https://www.inhotim.org.br/en/item-do-acervo/volatil/: HTTPError: 404 Client Error: Not Found for url: https://www.inhotim.org.br/en/item-do-acervo/volatil/"
-  ]
+  "falhas": []
  },
  "dan-flavin": {
   "estado": "erro",
-  "falhas": [
-   "https://www.moma.org/collection/works/81239: HTTPError: 403 Client Error: Forbidden for url: https://www.moma.org/collection/works/81239",
-   "https://www.diaart.org/collection/collection/flavin-dan-monument-for-v-tatlin-1966-69-1969: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "falhas": []
  },
  "daniel-rozin": {
-  "estado": "erro",
-  "falhas": [
-   "https://bitforms.art/archives/rozin/wooden-mirror: HTTPError: 404 Client Error: Not Found for url: https://www.bitforms.art/archives/rozin/wooden-mirror",
-   "http://www.smoothware.com/danny/woodenmirror.html: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://en.wikipedia.org/wiki/Daniel_Rozin: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "estado": "ok",
+  "falhas_antes": [
+   "https://bitforms.art/archives/rozin/wooden-mirror: HTTPError: 404 Client Error: Not Found for url: https://www.bitforms.art/archives/rozin/wooden-mirror"
+  ],
+  "pagina": "http://www.smoothware.com/danny/woodenmirror.html",
+  "tamanho": "1000x813",
+  "url": "http://www.smoothware.com/danny/woodenmirrormuseum.jpg"
  },
  "david-byrne": {
   "estado": "erro",
   "falhas": [
-   "https://en.wikipedia.org/wiki/Playing_the_Building: ValueError: a página não tem imagem de destaque (og:image)",
+   "https://en.wikipedia.org/wiki/Playing_the_Building: ValueError: nenhuma imagem grande o bastante na página",
    "https://davidbyrne.com/explore/playing-the-building: HTTPError: 404 Client Error: Not Found for url: https://davidbyrne.com/explore/playing-the-building"
   ]
  },
  "david-rokeby": {
-  "estado": "erro",
-  "falhas": [
-   "http://www.davidrokeby.com/vns.html: ValueError: a página não tem imagem de destaque (og:image)",
-   "http://www.davidrokeby.com: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "http://www.davidrokeby.com/vns.html",
+  "tamanho": "800x527",
+  "url": "http://www.davidrokeby.com/VNS_Potsdam_web.jpg"
  },
  "diana-domingues": {
   "estado": "erro",
   "falhas": [
-   "https://dianadomingues.com.br/: ConnectionError: HTTPSConnectionPool(host='dianadomingues.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='dianadomingues.com.br', port=443): Failed to resolve 'dianadomingues.com.br' ([Errno -2] Name or servic",
-   "https://www.dianadomingues.com.br/: ConnectionError: HTTPSConnectionPool(host='www.dianadomingues.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.dianadomingues.com.br', port=443): Failed to resolve 'www.dianadomingues.com.br' ([Errno -2"
+   "https://www.isea-archives.org/isea2000_presentation_domingues/: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "eder-santos": {
@@ -166,10 +131,7 @@
   ]
  },
  "elekktronaut": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://elekktronaut.com/",
-  "tamanho": "1024x1600",
+  "estado": "mantida",
   "url": "https://www.elekktronaut.com/e_logo_main.jpg"
  },
  "fernando-velazquez": {
@@ -180,219 +142,157 @@
   ]
  },
  "gabriel-massan": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.serpentinegalleries.org/whats-on/gabriel-massan-third-world-the-bottom-dimension/",
-  "tamanho": "1200x627",
+  "estado": "mantida",
   "url": "https://d37zoqglehb9o7.cloudfront.net/uploads/2022/10/FILM_ARTEFACT_PLACE.0180-2-1200x627.jpeg"
  },
  "gambiologia": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.gambiologia.net/",
-  "tamanho": "360x360",
+  "estado": "mantida",
   "url": "http://www.gambiologia.net/blog/wp-content/uploads/2016/09/GMB_brasao_360px.png"
  },
  "gilbertto-prado": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.itaucultural.org.br/desertesejo: HTTPError: 404 Client Error: Not Found for url: https://www.itaucultural.org.br/desertesejo",
-   "https://www.gilberttoprado.net/desertesejo.html: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.gilberttoprado.net: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
- },
- "giselle-beiguelman": {
   "estado": "ok",
   "falhas_antes": [
-   "https://www.margs.rs.gov.br/naturezas-desviantes/: HTTPError: 404 Client Error: Not Found for url: https://margs.rs.gov.br/naturezas-desviantes/"
+   "https://isea-archives.siggraph.org/presentation/desertesejo-presented-by-prado: HTTPError: 404 Client Error: Not Found for url: https://isea-archives.siggraph.org/presentation/desertesejo-presented-by-prado"
   ],
-  "pagina": "https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma",
-  "tamanho": "1600x800",
+  "pagina": "https://www.gilberttoprado.net/desertesejo.html",
+  "tamanho": "615x360",
+  "url": "https://www.gilberttoprado.net/images/gttooutrosprojetos_0006s_0012_layer%2060.jpg?crc=4083603996"
+ },
+ "giselle-beiguelman": {
+  "estado": "mantida",
   "url": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/77934/giselle-beiguelman-naturezas-desviantes-at-ma&k=323cf5832956b3c8b11c3d866bfbd064&v=33c157dd"
  },
  "golan-levin": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.flong.com/archive/projects/messa/index.html: ValueError: a página não tem imagem de destaque (og:image)",
-   "http://www.tmema.org/messa/messa.html: ConnectionError: HTTPConnectionPool(host='www.tmema.org', port=80): Max retries exceeded with url: /messa/messa.html (Caused by NameResolutionError(\"HTTPConnection(host='www.tmema.org', port=80): Failed to resolve 'www.tmema.org' ([Errno -2] Name or service not",
-   "https://flong.com: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.flong.com/archive/projects/messa/index.html",
+  "tamanho": "665x318",
+  "url": "https://www.flong.com/archive/storage/images/projects/messa.jpg"
  },
  "guilherme-bretas": {
   "estado": "erro",
   "falhas": [
-   "https://cdn.re-publica.com/en/node/5844: ConnectTimeout: HTTPSConnectionPool(host='cdn.re-publica.com', port=443): Max retries exceeded with url: /en/node/5844 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.re-publica.com', port=443) at 0x79d7144ccaa0>, 'Connection to cdn.re-publica.com t"
+   "https://cdn.re-publica.com/en/node/5844: ConnectTimeout: HTTPSConnectionPool(host='cdn.re-publica.com', port=443): Max retries exceeded with url: /en/node/5844 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.re-publica.com', port=443) at 0x7158149552e0>, 'Connection to cdn.re-publica.com t"
   ]
  },
  "guto-nobrega": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.gutonobrega.com/breathing: ConnectionError: HTTPSConnectionPool(host='www.gutonobrega.com', port=443): Max retries exceeded with url: /breathing (Caused by NameResolutionError(\"HTTPSConnection(host='www.gutonobrega.com', port=443): Failed to resolve 'www.gutonobrega.com' ([Errno -2] Name",
-   "https://www.gutonobrega.com/: ConnectionError: HTTPSConnectionPool(host='www.gutonobrega.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.gutonobrega.com', port=443): Failed to resolve 'www.gutonobrega.com' ([Errno -2] Name or service not kn"
-  ]
- },
- "imogen-heap": {
   "estado": "ok",
   "falhas_antes": [],
-  "pagina": "https://mimugloves.com/",
-  "tamanho": "1200x630",
+  "pagina": "https://vimeo.com/9860198",
+  "tamanho": "640x476",
+  "url": "https://i.vimeocdn.com/video/50037229-fd9aae9aebfe03470786a6224c891f1e334784975da936a338fccd7102128fba-d?f=webp&amp;region=us"
+ },
+ "imogen-heap": {
+  "estado": "mantida",
   "url": "https://mimugloves.com/static/img/open-graph/MiMU-Open-Graph-Image.jpg"
  },
  "jackie-droujko": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.jackiedroujko.com/",
-  "tamanho": "1500x801",
+  "estado": "mantida",
   "url": "http://static1.squarespace.com/static/5a88864349fc2b8e071336f8/t/6887c91dc5620a44162086a4/1788569513436/Untitled_Artwork+6+copy.png?format=1500w"
  },
  "james-turrell": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://rodencrater.com/: ValueError: a página não tem imagem de destaque (og:image)"
-  ],
-  "pagina": "https://en.wikipedia.org/wiki/Roden_Crater",
-  "tamanho": "1000x800",
+  "estado": "mantida",
   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Roden.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
  },
  "jay-silver-eric-rosenbaum": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://en.wikipedia.org/wiki/Makey_Makey",
-  "tamanho": "1280x960",
+  "estado": "mantida",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Makey_Makey.jpg/1280px-Makey_Makey.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
  },
  "jeffrey-shaw": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.jeffreyshawcompendium.com/portfolio/legible-city/",
-  "tamanho": "1280x959",
+  "estado": "mantida",
   "url": "https://www.jeffreyshawcompendium.com/wp-content/uploads/2015/03/js44w1989LegibCit1_k000_r_cdn.jpg"
  },
  "jennifer-steinkamp": {
   "estado": "erro",
   "falhas": [
-   "https://www.mfah.org/art/detail/jennifer-steinkamp: HTTPError: 403 Client Error: Forbidden for url: https://www.mfah.org/art/detail/jennifer-steinkamp",
-   "https://jsteinkamp.com/: ValueError: a página não tem imagem de destaque (og:image)"
+   "https://mfah.org/exhibitions/jennifer-steinkamp: HTTPError: 403 Client Error: Forbidden for url: https://static.mfah.com/images/steinkamp---mike-kelley.17831451038043520320.jpg",
+   "https://mfah.org/exhibitions/jennifer-steinkamp: HTTPError: 403 Client Error: Forbidden for url: https://www.mfah.org/exhibitions/jennifer-steinkamp"
   ]
  },
  "jenny-holzer": {
   "estado": "erro",
-  "falhas": [
-   "https://en.wikipedia.org/wiki/Truisms_(Holzer): HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Truisms_(Holzer)",
-   "https://en.wikipedia.org/wiki/Truisms: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "falhas": []
  },
  "jesso-alves": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/04/7404424-exposicao-sobre-infancia-e-memoria-ocupa-galeria-risofloras-em-ceilandia.html",
-  "tamanho": "675x450",
+  "estado": "mantida",
   "url": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/04/23/675x450/1_07-jpg-66415282.jpeg?20260423152226?20260423152226"
  },
  "jie-qi": {
-  "estado": "erro",
-  "falhas": [
-   "https://technolojie.com/circuit-sketchbook/: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://chibitronics.com/: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://technolojie.com/circuit-sketchbook/",
+  "tamanho": "1024x768",
+  "url": "http://farm4.staticflickr.com/3722/10284880713_bb70edc1da_o.jpg"
  },
  "katia-maciel": {
   "estado": "erro",
   "falhas": [
    "https://www.katiamaciel.net/: HTTPError: 403 Client Error: Forbidden for url: https://www.katiamaciel.net/",
-   "https://katiamaciel.com.br/: ConnectTimeout: HTTPSConnectionPool(host='katiamaciel.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='katiamaciel.com.br', port=443) at 0x79d713a5f410>, 'Connection to katiamaciel.com.br timed out. (connect timeo"
+   "https://katiamaciel.com.br/: ConnectTimeout: HTTPSConnectionPool(host='katiamaciel.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='katiamaciel.com.br', port=443) at 0x7158144df1d0>, 'Connection to katiamaciel.com.br timed out. (connect timeo"
   ]
  },
  "kika-nicolela": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.kikanicolela.com/common-ground: ConnectionError: HTTPSConnectionPool(host='www.kikanicolela.com', port=443): Max retries exceeded with url: /common-ground (Caused by NameResolutionError(\"HTTPSConnection(host='www.kikanicolela.com', port=443): Failed to resolve 'www.kikanicolela.com' ([Er",
-   "https://www.kikanicolela.com/: ConnectionError: HTTPSConnectionPool(host='www.kikanicolela.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.kikanicolela.com', port=443): Failed to resolve 'www.kikanicolela.com' ([Errno -2] Name or service no"
-  ]
- },
- "kobakant": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.kobakant.at/?p=222: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.kobakant.at: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.nerding.at/: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
- },
- "laetitia-sonami": {
   "estado": "ok",
   "falhas_antes": [],
-  "pagina": "https://sonami.net/portfolio/items/ladys-glove/",
-  "tamanho": "1024x683",
+  "pagina": "https://transcultures.be/en/2020/05/02/the-common-ground-project-kika-nicolela/",
+  "tamanho": "1024x574",
+  "url": "https://transcultures.be/wp-content/uploads/2020/04/The_COMMON_GROUND_PROJECT-Banner-Kika-Nicolela-Pepinieres_Europeenes_de_Creation-Transcultures-2020-1024x574.jpg"
+ },
+ "kobakant": {
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.kobakant.at/?p=222",
+  "tamanho": "950x633",
+  "url": "http://farm9.staticflickr.com/8181/8066858093_6ac1f1b542_b.jpg"
+ },
+ "laetitia-sonami": {
+  "estado": "mantida",
   "url": "https://sonami.net/wp-content/uploads/2021/09/Instrument_ladysglove-Laetitia_Sonami-1024x683.jpg"
  },
  "lauren-mccarthy": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://lauren-mccarthy.com/LAUREN",
-  "tamanho": "1200x681",
+  "estado": "mantida",
   "url": "https://freight.cargo.site/w/1200/i/3834e708eefe30e8707e2fbfca24eff5bbf63d7f006f3c645c1cf44f0017ab5d/LAUREN2.jpg"
  },
  "leah-buechley": {
   "estado": "erro",
-  "falhas": [
-   "https://en.wikipedia.org/wiki/LilyPad_Arduino: HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/LilyPad_Arduino",
-   "https://www.leahbuechley.com/: SSLError: HTTPSConnectionPool(host='www.leahbuechley.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.leah"
-  ]
+  "falhas": []
  },
  "leo-villareal": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://en.wikipedia.org/wiki/The_Bay_Lights",
-  "tamanho": "387x258",
+  "estado": "mantida",
   "url": "https://upload.wikimedia.org/wikipedia/en/2/2d/Bay_Bridge_reflections_at_night.gif?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
  },
  "leon-theremin": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://en.wikipedia.org/wiki/Theremin",
-  "tamanho": "1280x1038",
+  "estado": "mantida",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Etherwave_Theremin_Kit.jpg/1280px-Etherwave_Theremin_Kit.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
  },
  "lina-lopes": {
   "estado": "erro",
   "falhas": [
-   "https://www.linalopes.com/the-dots: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: /the-dots (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x79d713a81dc0>, 'Connection to www.linalopes.com timed out. (c",
-   "https://www.linalopes.com/: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x79d713a81ee0>, 'Connection to www.linalopes.com timed out. (connect timeout=3"
+   "https://www.linalopes.com/the-dots: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: /the-dots (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x7158144ddd30>, 'Connection to www.linalopes.com timed out. (c",
+   "https://www.linalopes.com/: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x7158144dfb00>, 'Connection to www.linalopes.com timed out. (connect timeout=3"
   ]
  },
  "lucas-bambozzi": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.lucasbambozzi.net/projetos/o-tempo-nao-recuperado: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.lucasbambozzi.net/: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
- },
- "mario-klingemann": {
   "estado": "ok",
   "falhas_antes": [],
-  "pagina": "https://artsandculture.google.com/asset/memories-of-passerby-i-mario-klingemann/aAHG7iV3aXme8g",
-  "tamanho": "512x341",
+  "pagina": "https://www.lucasbambozzi.net/projetos/o-tempo-nao-recuperado",
+  "tamanho": "1600x1333",
+  "url": "https://lucasbambozzi.net/wp-content/uploads/2009/08/startscreen_1800x1500.jpg"
+ },
+ "mario-klingemann": {
+  "estado": "mantida",
   "url": "https://lh3.googleusercontent.com/ci/AL18g_S61YFoxYXANkBVIHob3VBNpRnAdaKfLnwylXn_PcBAq94RVdlZMLH4y48tgbnee4F5yC5EfT4"
  },
  "marshmallow-laser-feast": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://marshmallowlaserfeast.com/project/we-live-in-an-ocean-of-air/",
-  "tamanho": "1600x1066",
+  "estado": "mantida",
   "url": "https://marshmallowlaserfeast.com/app/uploads/2023/11/Copy-of-OceanOfAir_Saatchi_-12-of-34_sml.jpg"
  },
  "massimo-banzi": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://en.wikipedia.org/wiki/Arduino",
-  "tamanho": "1280x862",
+  "estado": "mantida",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Arduino_Logo_Registered.svg/1280px-Arduino_Logo_Registered.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
  },
  "mayara-ferrao": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://revistazum.com.br/en/?p=54890",
-  "tamanho": "1182x788",
+  "estado": "mantida",
   "url": "https://i0.wp.com/revistazum.com.br/wp-content/uploads/2024/12/O-Casamento-4_Destaque.png?fit=1182%2C788&ssl=1"
  },
  "melt": {
@@ -403,181 +303,134 @@
   ]
  },
  "memo-akten": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.memo.tv/works/learning-to-see/",
-  "tamanho": "1200x666",
+  "estado": "mantida",
   "url": "https://media.superradiance.net/cdn-cgi/image/width=1200,fit=scale-down,format=auto,onerror=redirect/memotv/projects/2017/learning-to-see/images/learning-to-see.jpg"
  },
  "myron-krueger": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://dam.org/museum/artists_ui/artists/krueger-myron/videoplace/: HTTPError: 404 Client Error: Not Found for url: https://dam.org/museum/artists_ui/artists/krueger-myron/videoplace/"
-  ],
-  "pagina": "https://dam.org/museum/artists_ui/artists/krueger-myron/",
-  "tamanho": "1445x986",
+  "estado": "mantida",
   "url": "https://dam.org/museum/wp-content/uploads/2021/02/Krueger2.jpg"
  },
  "nam-june-paik": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://americanart.si.edu/artwork/electronic-superhighway-continental-us-alaska-hawaii-71478",
-  "tamanho": "960x609",
+  "estado": "mantida",
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960"
  },
  "nonotak": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://www.nonotak.com/_DAYDREAM: HTTPError: 404 Client Error: Not Found for url: https://www.nonotak.com/_DAYDREAM"
-  ],
-  "pagina": "https://www.vice.com/en/article/these-luminous-light-tunnels-create-illusions-of-infinity/",
-  "tamanho": "1200x675",
+  "estado": "mantida",
   "url": "https://www.vice.com/wp-content/uploads/sites/2/2024/08/VICE-logo-e1792090408907.jpeg?w=1200"
  },
  "paketa": {
   "estado": "erro",
   "falhas": [
-   "https://www.paketa12.com/: ValueError: a página não tem imagem de destaque (og:image)",
+   "https://www.paketa12.com/: ValueError: nenhuma imagem grande o bastante na página",
    "https://derivative.ca/community-post/tutorial/fluid-simulation-tops/63196: HTTPError: 404 Client Error: Not Found for url: https://derivative.ca/community-post/tutorial/fluid-simulation-tops/63196"
   ]
  },
  "panmela-castro": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.panmelacastro.com/remembrance: HTTPError: 404 Client Error: Not Found for url: https://panmelacastro.com/remembrance?doing_wp_cron=1796933750.0978770256042480468750"
-  ]
+  "estado": "ok",
+  "falhas_antes": [
+   "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022: HTTPError: 404 Client Error: Not Found for url: https://panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022?doing_wp_cron=1796936399.5967490673065185546875"
+  ],
+  "pagina": "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022",
+  "tamanho": "1600x1600",
+  "url": "https://artlogic-res.cloudinary.com/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/panmelacastro/images/view/9a9d9c145b04d1a294579ffc5a62929cj/panmelacastro-panmela-castro-i-think-i-can-say-that-i-like-you-a-lot-da-s-rie-relembran-a-remembrance-series-2022.jpg"
  },
  "peter-vogel": {
   "estado": "erro",
   "falhas": [
-   "https://www.petervogel-heritage.de/en/start-en/: ValueError: a página não tem imagem de destaque (og:image)"
+   "https://www.petervogel-heritage.de/en/start-en/: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "quayola": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://quayola.com/work/strata-4",
-  "tamanho": "1600x900",
+  "estado": "mantida",
   "url": "https://quayola.com/wp-content/uploads/2019/03/Quayola_Strata-4-1-rotated.jpg"
  },
  "rafael-lozano-hemmer": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.lozano-hemmer.com/pulse_room.php: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.lozano-hemmer.com: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
- },
- "random-international": {
   "estado": "ok",
   "falhas_antes": [
-   "https://www.random-international.com/rain-room-2012: HTTPError: 404 Client Error: Not Found for url: https://www.random-international.com/rain-room-2012"
+   "https://www.lozano-hemmer.com/pulse_room.php: ValueError: nenhuma imagem grande o bastante na página"
   ],
-  "pagina": "https://en.wikipedia.org/wiki/Rain_Room",
-  "tamanho": "1280x960",
+  "pagina": "https://www.lozano-hemmer.com",
+  "tamanho": "675x510",
+  "url": "https://www.lozano-hemmer.com/images/splash/rotate/splash_zoom_pavilion.jpg"
+ },
+ "random-international": {
+  "estado": "mantida",
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/RainRoomSharjah.jpg/1280px-RainRoomSharjah.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
  },
  "refik-anadol": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://www.moma.org/calendar/exhibitions/5535: HTTPError: 403 Client Error: Forbidden for url: https://www.moma.org/calendar/exhibitions/5535"
-  ],
-  "pagina": "https://refikanadol.com/works/unsupervised/",
-  "tamanho": "1000x600",
+  "estado": "mantida",
   "url": "https://refikanadol.com/wp-content/themes/refikanadol/img/ra-og.png"
  },
  "regina-silveira": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://reginasilveira.com/",
-  "tamanho": "1200x630",
+  "estado": "mantida",
   "url": "https://reginasilveira.com/fotos/og.jpg"
  },
  "remi-borowczyk": {
   "estado": "erro",
   "falhas": [
-   "https://www.remiborowczyk.com/: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://remiborowczyk.com/godspeed: ValueError: a página não tem imagem de destaque (og:image)"
+   "https://www.remiborowczyk.com/: ValueError: nenhuma imagem grande o bastante na página",
+   "https://remiborowczyk.com/godspeed: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "robert-sabuda": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://www.robertsabuda.com/alice-in-wonderland/: HTTPError: 404 Client Error: Not Found for url: https://www.robertsabuda.com/alice-in-wonderland/"
-  ],
-  "pagina": "https://www.robertsabuda.com/",
-  "tamanho": "918x800",
+  "estado": "mantida",
   "url": "https://www.robertsabuda.com/uploads/2/3/7/2/23729156/alice-cards-setup_orig.jpg"
  },
  "ryoji-ikeda": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.ryojiikeda.com/project/testpattern/: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.ryojiikeda.com/project/datamatics/: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.ryojiikeda.com: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://www.ryojiikeda.com/project/testpattern/",
+  "tamanho": "800x609",
+  "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg"
  },
  "ryota-kuwakubo": {
   "estado": "erro",
   "falhas": [
    "https://www.ryotakuwakubo.com/tenthsentiment: HTTPError: 404 Client Error: Not Found for url: https://www.ryotakuwakubo.com/tenthsentiment",
-   "https://www.ryotakuwakubo.com/: ValueError: a página não tem imagem de destaque (og:image)"
+   "https://www.ryotakuwakubo.com/: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "sasa-spacal": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.agapea.si/en/projects/myconnect: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://sasaspacal.net/myconnect/: ConnectionError: HTTPSConnectionPool(host='sasaspacal.net', port=443): Max retries exceeded with url: /myconnect/ (Caused by NameResolutionError(\"HTTPSConnection(host='sasaspacal.net', port=443): Failed to resolve 'sasaspacal.net' ([Errno -2] Name or service not kn",
-   "https://www.sasaspacal.net/: ConnectionError: HTTPSConnectionPool(host='www.sasaspacal.net', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.sasaspacal.net', port=443): Failed to resolve 'www.sasaspacal.net' ([Errno -2] Name or service not known)"
-  ]
- },
- "sciarts": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.sciarts.org.br/atrator-poetico: HTTPError: 404 Client Error: Not Found for url: https://www.sciarts.org.br/atrator-poetico",
-   "https://www.sciarts.org.br/: ValueError: a página não tem imagem de destaque (og:image)"
-  ]
- },
- "simon-alexander-adams": {
   "estado": "ok",
   "falhas_antes": [],
-  "pagina": "https://simon-alexander-adams.squarespace.com/tutorials/daily-practice",
-  "tamanho": "1080x300",
+  "pagina": "https://www.agapea.si/en/projects/myconnect",
+  "tamanho": "1600x1067",
+  "url": "https://www.agapea.si/wp-content/uploads/2015/05/S3D2572.jpg"
+ },
+ "sciarts": {
+  "estado": "ok",
+  "falhas_antes": [
+   "https://www.sciarts.org.br/atrator-poetico: HTTPError: 404 Client Error: Not Found for url: https://www.sciarts.org.br/atrator-poetico"
+  ],
+  "pagina": "https://www.sciarts.org.br/",
+  "tamanho": "300x400",
+  "url": "https://www.sciarts.org.br/image/robo01.jpg"
+ },
+ "simon-alexander-adams": {
+  "estado": "mantida",
   "url": "http://static1.squarespace.com/static/542b4e6fe4b0d082dad4801a/5cb90d6ce4966b7f98c97adf/5cb91f98a4222f5d3eb22aae/1792527232175/generativeArtGrid.png?format=1500w"
  },
  "sofia-crespo": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://sofiacrespo.com/neural-zoo/",
-  "tamanho": "1600x1572",
+  "estado": "mantida",
   "url": "https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg"
  },
  "sommerer-mignonneau": {
   "estado": "erro",
-  "falhas": [
-   "http://www.interface.ufg.ac.at/christa-laurent/WORKS/CONCEPTS/PlantsConcept.html: HTTPError: 404 Client Error: Not Found for url: https://interface.ufg.ac.at/christa-laurent/WORKS/CONCEPTS/PlantsConcept.html",
-   "https://www.medienkunstnetz.de/works/interactive-plant-growing/: ConnectTimeout: HTTPSConnectionPool(host='www.medienkunstnetz.de', port=443): Max retries exceeded with url: /works/interactive-plant-growing/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.medienkunstnetz.de', port=443) at "
-  ]
+  "falhas": []
  },
  "sougwen-chung": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://sougwen.com/work/mimicry-drawing-operations",
-  "tamanho": "1600x900",
+  "estado": "mantida",
   "url": "https://sougwen.com/wp-content/uploads/2026/04/sougwen-2026_recursions_01_photographer-reece-straw.jpg"
  },
  "studio-roosegaarde": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.studioroosegaarde.net/project/waterlicht",
-  "tamanho": "1000x667",
+  "estado": "mantida",
   "url": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66e663af1167498ba9c350ae_waterlichtroosegaarde.avif"
  },
  "suzete-venturelli": {
   "estado": "erro",
   "falhas": [
    "https://suzeteventurelli.com.br/: ConnectionError: HTTPSConnectionPool(host='suzeteventurelli.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='suzeteventurelli.com.br', port=443): Failed to resolve 'suzeteventurelli.com.br' ([Errno -2] Name o",
-   "http://www.suzeteventurelli.ida.unb.br/: ConnectTimeout: HTTPConnectionPool(host='www.suzeteventurelli.ida.unb.br', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.suzeteventurelli.ida.unb.br', port=80) at 0x79d713a83200>, 'Connection to www.suzete"
+   "http://www.suzeteventurelli.ida.unb.br/: ConnectTimeout: HTTPConnectionPool(host='www.suzeteventurelli.ida.unb.br', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.suzeteventurelli.ida.unb.br', port=80) at 0x715813f6f770>, 'Connection to www.suzete"
   ]
  },
  "tania-fraga": {
@@ -588,58 +441,41 @@
   ]
  },
  "teamlab": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.teamlab.art/e/borderless-azabudai/",
-  "tamanho": "1200x695",
+  "estado": "mantida",
   "url": "https://teamlab-site.imagewave.pictures/b5EBo9Uo-OK6SM09ZTkEZQ/Yt5eET5oZzm6FBicauQUSY/width=1200,format=jpeg"
  },
  "tekne-studio": {
   "estado": "erro",
   "falhas": [
-   "https://tekne.studio/: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://www.tekne.studio/: ValueError: a página não tem imagem de destaque (og:image)"
+   "https://tekne.studio/: ValueError: nenhuma imagem grande o bastante na página",
+   "https://www.tekne.studio/: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "theo-watson": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://www.design-io.com/projects/weatherworlds",
-  "tamanho": "1600x900",
+  "estado": "mantida",
   "url": "https://static.wixstatic.com/media/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg/v1/fill/w_2048,h_1152,al_c/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg"
  },
  "tiny-nocky": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://tinynocky.gumroad.com/l/sticksandsnow",
-  "tamanho": "1005x427",
+  "estado": "mantida",
   "url": "https://public-files.gumroad.com/vpbylnkbht15sbcg0acre609zkw7"
  },
  "trimpin": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://en.wikipedia.org/wiki/Trimpin",
-  "tamanho": "708x1096",
+  "estado": "mantida",
   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Trimpin_01.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
  },
  "vamoss": {
   "estado": "erro",
   "falhas": [
-   "https://museudoamanha.org.br/en/exhibitions/1227/open-source-art: ValueError: a página não tem imagem de destaque (og:image)",
-   "https://museudoamanha.org.br/pt-br/exposicoes/1227/arte-de-codigo-aberto: ValueError: a página não tem imagem de destaque (og:image)"
+   "https://museudoamanha.org.br/en/exhibitions/1227/open-source-art: ValueError: nenhuma imagem grande o bastante na página",
+   "https://museudoamanha.org.br/pt-br/exposicoes/1227/arte-de-codigo-aberto: ValueError: nenhuma imagem grande o bastante na página"
   ]
  },
  "yayoi-kusama": {
   "estado": "erro",
-  "falhas": [
-   "https://en.wikipedia.org/wiki/Infinity_Mirror_Rooms: HTTPError: 404 Client Error: Not Found for url: https://en.wikipedia.org/wiki/Infinity_Mirror_Rooms",
-   "https://www.thebroad.org/art/special-exhibitions/infinity-mirror-rooms: HTTPError: 404 Client Error: Not Found for url: https://www.thebroad.org/art/special-exhibitions/infinity-mirror-rooms"
-  ]
+  "falhas": []
  },
  "zach-lieberman": {
   "estado": "erro",
-  "falhas": [
-   "https://zach.li: SSLError: HTTPSConnectionPool(host='zach.li', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'zach.li'. (_ssl.c:1011)\")))"
-  ]
+  "falhas": []
  }
 }
