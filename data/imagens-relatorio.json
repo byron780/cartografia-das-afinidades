@@ -13,12 +13,11 @@
   ]
  },
  "anaisa-franco": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.anaisafranco.com/psychosomatics: HTTPError: 404 Client Error: Not Found for url: https://www.anaisafranco.com/psychosomatics",
-   "https://www.anaisafranco.com: ValueError: nenhuma imagem grande o bastante na página",
-   "Anaisa Franco: ValueError: nada encontrado no Wikimedia Commons"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://highlike.org/?p=87445",
+  "tamanho": "770x1068",
+  "url": "https://highlike.org/media/2018/09/file-belo-horizonte-2018-anaiso-franco-on-shame.jpg"
  },
  "andre-wee": {
   "estado": "mantida",
@@ -64,19 +63,21 @@
   "url": "https://lh3.googleusercontent.com/ci/AL18g_SCrbxWDntCDt3WP0_GcwvqhDHcIMBXVyN1RhKGFDKmQYOBY_JWdjGeJwv3s9rAanIrubS13Xw"
  },
  "cantoni-kutschat": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.op-era.com/: ValueError: nenhuma imagem grande o bastante na página",
-   "http://www.op-era.com/sonic.html: HTTPError: 404 Client Error: Not Found for url: https://www.op-era.com/sonic.html"
-  ]
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://zkm.de/en/node/7868",
+  "tamanho": "1000x667",
+  "url": "https://zkm.de/system/files/styles/default_metatag/private/field_media_image/2023/02/23/101414/MM_00068_cantoni_op_era-sonic-dimension_001.jpg?itok=dFDlGpLX"
  },
  "carsten-nicolai": {
   "estado": "mantida",
   "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg"
  },
  "casey-reas": {
-  "estado": "sem-fonte",
-  "nota": "Imagem descartada na conferência: retrato do artista, não a obra"
+  "estado": "erro",
+  "falhas": [
+   "https://reas.com/process: ValueError: nenhuma imagem grande o bastante na página"
+  ]
  },
  "chris-burden": {
   "estado": "mantida",
@@ -95,12 +96,13 @@
   "url": "http://www.smoothware.com/danny/woodenmirrormuseum.jpg"
  },
  "david-byrne": {
-  "estado": "erro",
-  "falhas": [
-   "https://en.wikipedia.org/wiki/Playing_the_Building: ValueError: nenhuma imagem grande o bastante na página",
-   "https://davidbyrne.com/explore/playing-the-building: HTTPError: 404 Client Error: Not Found for url: https://davidbyrne.com/explore/playing-the-building",
-   "Playing the Building Byrne: ValueError: nada encontrado no Wikimedia Commons"
-  ]
+  "estado": "ok",
+  "falhas_antes": [
+   "\"Playing the Building\" Byrne: ValueError: nada encontrado no Wikimedia Commons"
+  ],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg",
+  "tamanho": "1600x1200",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg/1920px-Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
  },
  "david-rokeby": {
   "estado": "mantida",
@@ -153,7 +155,7 @@
  "guilherme-bretas": {
   "estado": "erro",
   "falhas": [
-   "https://cdn.re-publica.com/en/node/5844: ConnectTimeout: HTTPSConnectionPool(host='cdn.re-publica.com', port=443): Max retries exceeded with url: /en/node/5844 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.re-publica.com', port=443) at 0x70c8bef50380>, 'Connection to cdn.re-publica.com t"
+   "https://cdn.re-publica.com/en/node/5844: ConnectTimeout: HTTPSConnectionPool(host='cdn.re-publica.com', port=443): Max retries exceeded with url: /en/node/5844 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cdn.re-publica.com', port=443) at 0x7d79fdd95be0>, 'Connection to cdn.re-publica.com t"
   ]
  },
  "guto-nobrega": {
@@ -183,8 +185,7 @@
  "jennifer-steinkamp": {
   "estado": "erro",
   "falhas": [
-   "https://mfah.org/exhibitions/jennifer-steinkamp: HTTPError: 403 Client Error: Forbidden for url: https://static.mfah.com/images/steinkamp---mike-kelley.17831451038043520320.jpg",
-   "https://mfah.org/exhibitions/jennifer-steinkamp: HTTPError: 403 Client Error: Forbidden for url: https://www.mfah.org/exhibitions/jennifer-steinkamp"
+   "https://www.npr.org/2020/08/06/895567657/it-lowers-your-blood-pressure-spend-a-few-moments-with-these-hypnotic-trees: HTTPError: 403 Client Error: Forbidden for url: https://www.npr.org/2020/08/06/895567657/it-lowers-your-blood-pressure-spend-a-few-moments-with-these-hypnotic-trees"
   ]
  },
  "jenny-holzer": {
@@ -203,7 +204,7 @@
   "estado": "erro",
   "falhas": [
    "https://www.katiamaciel.net/: HTTPError: 403 Client Error: Forbidden for url: https://www.katiamaciel.net/",
-   "https://katiamaciel.com.br/: ConnectTimeout: HTTPSConnectionPool(host='katiamaciel.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='katiamaciel.com.br', port=443) at 0x70c8bef53ef0>, 'Connection to katiamaciel.com.br timed out. (connect timeo"
+   "https://katiamaciel.com.br/: ConnectTimeout: HTTPSConnectionPool(host='katiamaciel.com.br', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='katiamaciel.com.br', port=443) at 0x7d79fc5bf800>, 'Connection to katiamaciel.com.br timed out. (connect timeo"
   ]
  },
  "kika-nicolela": {
@@ -237,8 +238,8 @@
  "lina-lopes": {
   "estado": "erro",
   "falhas": [
-   "https://www.linalopes.com/the-dots: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: /the-dots (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x70c8bdfaa5a0>, 'Connection to www.linalopes.com timed out. (c",
-   "https://www.linalopes.com/: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x70c8bdfaa8a0>, 'Connection to www.linalopes.com timed out. (connect timeout=3"
+   "https://www.linalopes.com/the-dots: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: /the-dots (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x7d79fc5bef00>, 'Connection to www.linalopes.com timed out. (c",
+   "https://www.linalopes.com/: ConnectTimeout: HTTPSConnectionPool(host='www.linalopes.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.linalopes.com', port=443) at 0x7d79fc5bf3e0>, 'Connection to www.linalopes.com timed out. (connect timeout=3"
   ]
  },
  "lucas-bambozzi": {
@@ -281,8 +282,11 @@
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960"
  },
  "nonotak": {
-  "estado": "sem-fonte",
-  "nota": "Imagem descartada na conferência: logotipo do Google"
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://trendland.com/light-installation-by-nonotak/",
+  "tamanho": "1280x853",
+  "url": "https://trendland.com/wp-content/uploads/2016/04/light-installation-by-nonotak.jpg"
  },
  "paketa": {
   "estado": "erro",
@@ -298,8 +302,8 @@
  "peter-vogel": {
   "estado": "erro",
   "falhas": [
-   "https://www.petervogel-heritage.de/en/start-en/: ValueError: nenhuma imagem grande o bastante na página",
-   "Peter Vogel Klangobjekt: ValueError: nada encontrado no Wikimedia Commons"
+   "https://zkm.de/en/node/8419: HTTPError: 404 Client Error: Not Found for url: https://zkm.de/en/node/8419",
+   "https://zkm.de/en/node/8419: HTTPError: 404 Client Error: Not Found for url: https://zkm.de/en/node/8419"
   ]
  },
  "quayola": {
@@ -307,8 +311,11 @@
   "url": "https://quayola.com/wp-content/uploads/2019/03/Quayola_Strata-4-1-rotated.jpg"
  },
  "rafael-lozano-hemmer": {
-  "estado": "sem-fonte",
-  "nota": "Imagem descartada na conferência: outra obra (cadeados), não Pulse Room"
+  "estado": "erro",
+  "falhas": [
+   "\"Pulse Room\" Lozano-Hemmer: ValueError: nada encontrado no Wikimedia Commons",
+   "\"Pulse Room\": ValueError: nada encontrado no Wikimedia Commons"
+  ]
  },
  "random-international": {
   "estado": "mantida",
@@ -338,11 +345,13 @@
   "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg"
  },
  "ryota-kuwakubo": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.ryotakuwakubo.com/tenthsentiment: HTTPError: 404 Client Error: Not Found for url: https://www.ryotakuwakubo.com/tenthsentiment",
-   "https://www.ryotakuwakubo.com/: ValueError: nenhuma imagem grande o bastante na página"
-  ]
+  "estado": "ok",
+  "falhas_antes": [
+   "https://j-mediaarts.jp/en/art/single/the-tenth-sentiment/: ValueError: nenhuma imagem grande o bastante na página"
+  ],
+  "pagina": "https://mymodernmet.com/moving-shadow-art",
+  "tamanho": "1170x700",
+  "url": "https://mymodernmet.com/wp/wp-content/uploads/2026/09/liang-wang-feat-big.jpg"
  },
  "sasa-spacal": {
   "estado": "mantida",
@@ -361,8 +370,11 @@
   "url": "https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg"
  },
  "sommerer-mignonneau": {
-  "estado": "sem-fonte",
-  "nota": "Imagem descartada na conferência: não é Interactive Plant Growing"
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://zkm.de/en/node/6476",
+  "tamanho": "1000x671",
+  "url": "https://zkm.de/system/files/styles/default_metatag/private/field_media_image/2023/02/23/101414/MM_00137_sommerer_the-interactive-plant-growing_003.jpg?itok=VvdrIs_g"
  },
  "sougwen-chung": {
   "estado": "mantida",
@@ -376,7 +388,7 @@
   "estado": "erro",
   "falhas": [
    "https://suzeteventurelli.com.br/: ConnectionError: HTTPSConnectionPool(host='suzeteventurelli.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='suzeteventurelli.com.br', port=443): Failed to resolve 'suzeteventurelli.com.br' ([Errno -2] Name o",
-   "http://www.suzeteventurelli.ida.unb.br/: ConnectTimeout: HTTPConnectionPool(host='www.suzeteventurelli.ida.unb.br', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.suzeteventurelli.ida.unb.br', port=80) at 0x70c8bef51760>, 'Connection to www.suzete"
+   "http://www.suzeteventurelli.ida.unb.br/: ConnectTimeout: HTTPConnectionPool(host='www.suzeteventurelli.ida.unb.br', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.suzeteventurelli.ida.unb.br', port=80) at 0x7d79fcb78dd0>, 'Connection to www.suzete"
   ]
  },
  "tania-fraga": {
@@ -406,8 +418,11 @@
   "nota": "A imagem encontrada era de outra obra (Sticks and Snow); Red Feathers não tem fonte confirmada."
  },
  "trimpin": {
-  "estado": "sem-fonte",
-  "nota": "Imagem descartada na conferência: estrutura sem confirmação de autoria"
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://museum.wsu.edu/exhibit/2018-gallery-01-pavilion-ambiente432-an-interactive-sound-sculpture/",
+  "tamanho": "1600x533",
+  "url": "https://wpcdn.web.wsu.edu/wp-museum/uploads/sites/3189/2018/04/2018-WEB-BANNER-TRIMPIN-scaled.jpg"
  },
  "vamoss": {
   "estado": "erro",
@@ -417,11 +432,17 @@
   ]
  },
  "yayoi-kusama": {
-  "estado": "sem-fonte",
-  "nota": "Imagem descartada na conferência: Obliteration Room, não Infinity Mirrored Room"
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_Obliteration_Room.jpg",
+  "tamanho": "1024x683",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yayoi_Kusama_Obliteration_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
  },
  "zach-lieberman": {
-  "estado": "sem-fonte",
-  "nota": "Imagem descartada na conferência: retrato do artista, não a obra"
+  "estado": "ok",
+  "falhas_antes": [],
+  "pagina": "https://artthescience.com/magazine/?p=8490",
+  "tamanho": "1200x800",
+  "url": "https://artthescience.com/magazine/wp-content/uploads/2020/03/FutureSketches-208-8757-ClarissaVillondo.jpg"
  }
 }

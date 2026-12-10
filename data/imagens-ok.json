@@ -1,4 +1,14 @@
 {
+ "anaisa-franco": {
+  "chave": "895eb58b0c9e",
+  "fonte": "https://highlike.org/?p=87445",
+  "h": 1068,
+  "host": "highlike.org",
+  "leg": "Imagem: highlike.org",
+  "src": "img/anaisa-franco.jpg",
+  "url": "https://highlike.org/media/2018/09/file-belo-horizonte-2018-anaiso-franco-on-shame.jpg",
+  "w": 770
+ },
  "andre-wee": {
   "chave": "4965cbbe3c4d",
   "fonte": "https://andre-wee.com/",
@@ -69,6 +79,16 @@
   "url": "https://lh3.googleusercontent.com/ci/AL18g_SCrbxWDntCDt3WP0_GcwvqhDHcIMBXVyN1RhKGFDKmQYOBY_JWdjGeJwv3s9rAanIrubS13Xw",
   "w": 341
  },
+ "cantoni-kutschat": {
+  "chave": "78245ced7225",
+  "fonte": "https://zkm.de/en/node/7868",
+  "h": 667,
+  "host": "zkm.de",
+  "leg": "Imagem: zkm.de",
+  "src": "img/cantoni-kutschat.jpg",
+  "url": "https://zkm.de/system/files/styles/default_metatag/private/field_media_image/2023/02/23/101414/MM_00068_cantoni_op_era-sonic-dimension_001.jpg?itok=dFDlGpLX",
+  "w": 1000
+ },
  "carsten-nicolai": {
   "chave": "3fce8e7ff901",
   "fonte": "https://www.carstennicolai.de/?c=works&w=unidisplay",
@@ -108,6 +128,16 @@
   "src": "img/daniel-rozin.jpg",
   "url": "http://www.smoothware.com/danny/woodenmirrormuseum.jpg",
   "w": 1000
+ },
+ "david-byrne": {
+  "chave": "8645c1193eb3",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg",
+  "h": 1200,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/david-byrne.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg/1920px-Seattle_-_Trinity_Parish_Episcopal_Church_interior_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "w": 1600
  },
  "david-rokeby": {
   "chave": "e42bcdfb03fc",
@@ -409,6 +439,16 @@
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960",
   "w": 960
  },
+ "nonotak": {
+  "chave": "ea3556441118",
+  "fonte": "https://trendland.com/light-installation-by-nonotak/",
+  "h": 853,
+  "host": "trendland.com",
+  "leg": "Imagem: trendland.com",
+  "src": "img/nonotak.jpg",
+  "url": "https://trendland.com/wp-content/uploads/2016/04/light-installation-by-nonotak.jpg",
+  "w": 1280
+ },
  "panmela-castro": {
   "chave": "b0e9e499832a",
   "fonte": "https://www.panmelacastro.com/artworks/92-panmela-castro-i-think-i-can-say-that-i-like-2022",
@@ -479,6 +519,16 @@
   "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg",
   "w": 800
  },
+ "ryota-kuwakubo": {
+  "chave": "8b3756c807ba",
+  "fonte": "https://mymodernmet.com/moving-shadow-art",
+  "h": 700,
+  "host": "mymodernmet.com",
+  "leg": "Imagem: mymodernmet.com",
+  "src": "img/ryota-kuwakubo.jpg",
+  "url": "https://mymodernmet.com/wp/wp-content/uploads/2026/09/liang-wang-feat-big.jpg",
+  "w": 1170
+ },
  "sasa-spacal": {
   "chave": "f0cbe27be767",
   "fonte": "https://www.agapea.si/en/projects/myconnect",
@@ -519,6 +569,16 @@
   "url": "https://sofiacrespo.com/wp-content/uploads/2024/08/SOFIA-CRESPO-2018-2022-neural-zoo-trinity_9542.jpg",
   "w": 1600
  },
+ "sommerer-mignonneau": {
+  "chave": "f57fbbd113d8",
+  "fonte": "https://zkm.de/en/node/6476",
+  "h": 671,
+  "host": "zkm.de",
+  "leg": "Imagem: zkm.de",
+  "src": "img/sommerer-mignonneau.jpg",
+  "url": "https://zkm.de/system/files/styles/default_metatag/private/field_media_image/2023/02/23/101414/MM_00137_sommerer_the-interactive-plant-growing_003.jpg?itok=VvdrIs_g",
+  "w": 1000
+ },
  "sougwen-chung": {
   "chave": "28650205a82a",
   "fonte": "https://sougwen.com/work/mimicry-drawing-operations",
@@ -558,5 +618,35 @@
   "src": "img/theo-watson.jpg",
   "url": "https://static.wixstatic.com/media/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg/v1/fill/w_2048,h_1152,al_c/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg",
   "w": 1600
+ },
+ "trimpin": {
+  "chave": "92ef70c25dc3",
+  "fonte": "https://museum.wsu.edu/exhibit/2018-gallery-01-pavilion-ambiente432-an-interactive-sound-sculpture/",
+  "h": 533,
+  "host": "museum.wsu.edu",
+  "leg": "Imagem: museum.wsu.edu",
+  "src": "img/trimpin.jpg",
+  "url": "https://wpcdn.web.wsu.edu/wp-museum/uploads/sites/3189/2018/04/2018-WEB-BANNER-TRIMPIN-scaled.jpg",
+  "w": 1600
+ },
+ "yayoi-kusama": {
+  "chave": "a4a840a14b5e",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_Obliteration_Room.jpg",
+  "h": 683,
+  "host": "commons.wikimedia.org",
+  "leg": "Imagem: commons.wikimedia.org",
+  "src": "img/yayoi-kusama.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Yayoi_Kusama_Obliteration_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "w": 1024
+ },
+ "zach-lieberman": {
+  "chave": "2b8ef0678977",
+  "fonte": "https://artthescience.com/magazine/?p=8490",
+  "h": 800,
+  "host": "artthescience.com",
+  "leg": "Imagem: artthescience.com",
+  "src": "img/zach-lieberman.jpg",
+  "url": "https://artthescience.com/magazine/wp-content/uploads/2020/03/FutureSketches-208-8757-ClarissaVillondo.jpg",
+  "w": 1200
  }
 }
