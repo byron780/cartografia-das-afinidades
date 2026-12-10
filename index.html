@@ -39,7 +39,7 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 .legend{position:fixed;left:0;right:0;bottom:0;z-index:3;display:flex;flex-wrap:nowrap;align-items:center;justify-content:flex-start;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 clamp(12px,2.4vw,32px) clamp(10px,1.6vw,22px);pointer-events:none;transition:right .45s cubic-bezier(.2,.7,.2,1)}
 .legend::-webkit-scrollbar{display:none}.mods{display:flex;flex-wrap:nowrap;flex:none;gap:2px;pointer-events:auto}.mods button{flex:none;white-space:nowrap}
 .mods button{min-height:40px;padding:0 5px;border-radius:20px;font-size:12px;display:flex;align-items:center;gap:5px;background:var(--veil);transition:background .2s,opacity .3s}
-.mods button .n{font-weight:600;color:var(--c)}
+.mods button .n{font-weight:500;color:var(--c)}
 .mods button .k{color:var(--mute);font-size:11px}
 .mods button[aria-pressed=true]{background:color-mix(in srgb,var(--c) 14%,var(--bg))}
 .mods.dim button[aria-pressed=false]{opacity:.45}
@@ -528,7 +528,7 @@ function click(x,y,tol){const n=hitNode(x,y,tol);if(n){openArtist(n.id);return}c
  if(selEdge)closeEdge();else if(sel)closePanel();else if(selMod)toggleMod(selMod)}
 
 // UI state
-function toggleMod(m){selMod=selMod===m?null:m;sel=null;closeEdge(true);syncMods();if(selMod){fitBox(selMod.nodes,false,1.6);$('#modInfo').innerHTML=`<b style="color:var(--m${m.n})">${pad(m.n)} ${esc(m.nome)}</b>. ${esc(m.desc)}`;$('#modInfo').classList.add('on')}else{$('#modInfo').classList.remove('on');fitAll()}}
+function toggleMod(m){selMod=selMod===m?null:m;sel=null;closeEdge(true);syncMods();if(selMod){fitBox(selMod.nodes,false,1.6);$('#modInfo').innerHTML=`<b style="color:var(--m${m.n})">${esc(m.nome)}</b>. ${esc(m.desc)}`;$('#modInfo').classList.add('on')}else{$('#modInfo').classList.remove('on');fitAll()}}
 function syncMods(){document.querySelectorAll('#mods button').forEach(b=>b.setAttribute('aria-pressed',String(!!selMod&&+b.dataset.mod===selMod.n)));$('#mods').classList.toggle('dim',!!selMod)}
 function openEdge(e){selEdge=e;sel=null;const A=e.a.a,B=e.b.a;$('#edgeBody').innerHTML=`<div class="pair"><button data-go="${esc(A.id)}" style="color:var(--m${e.a.mods[0]})">${esc(A.nome)}</button><span style="color:var(--mute);font-weight:400">e</span><button data-go="${esc(B.id)}" style="color:var(--m${e.b.mods[0]})">${esc(B.nome)}</button></div><div class="ty">Afinidade ${TYPES[e.t].n}${e.sug?'<span class="badge sug">sugerida pela rede</span>':''}</div><p>${esc(e.j)}</p>`;$('#edge').classList.add('on');
  if(document.body.classList.contains('has-panel'))closePanel(true);tip(null);fitBox([e.a,e.b],false,1.2)}
@@ -566,7 +566,7 @@ $('#panel').addEventListener('focusin',ev=>{const li=ev.target.closest('[data-e]
 
 // profile
 function renderProfile(n){const a=n.a,c=n.mods[0],A=(t,u)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="sr"> (abre em nova aba)</span></a>`;
- const chips=n.mods.map(m=>`<button data-mod="${m}" style="--c:var(--m${m})"><b>${pad(m)}</b> ${esc(MODS[m-1].nome)}</button>`).join('');
+ const chips=n.mods.map(m=>`<button data-mod="${m}" style="--c:var(--m${m})">${esc(MODS[m-1].nome)}</button>`).join('');
  const meta=[a.tipo,a.origem].filter(Boolean).map(esc).join(', ');
  const im=a.img||{},obra=a.obra?`<i>${esc(a.obra)}</i>${a.ano?`, ${esc(a.ano)}`:''}. `:'';
  const img=im.src?`<img src="${esc(im.src)}" alt="${esc((a.obra||'Obra')+', de '+a.nome)}" loading="lazy">`:`<canvas id="ph" role="img" aria-label="Composição gráfica gerada para ${esc(a.nome)}, no lugar da imagem da obra"></canvas>`;
@@ -611,9 +611,9 @@ function build(d){DATA=d;MODS=d.modulos.map(m=>({...m,nodes:[],count:0}));
  N.forEach(n=>{byId[n.id]=n;n.mods.forEach(m=>{MODS[m-1].nodes.push(n);MODS[m-1].count++})});
  E=d.conexoes.filter(c=>byId[c.a]&&byId[c.b]).map((c,i)=>{const a=byId[c.a],b=byId[c.b];a.nb.push(b);b.nb.push(a);a.nbSet.add(b);b.nbSet.add(a);a.eIdx.push(i);b.eIdx.push(i);b.mods.forEach(m=>a.modNb.add(m));a.mods.forEach(m=>b.modNb.add(m));return{a,b,t:TYPES[c.tipo]?c.tipo:'conceitual',j:c.j||'',ph:rng(c.a+c.b)()*6.28,cross:!a.mods.some(m=>b.mods.includes(m))}});
  for(const n of N){n.fs=14+Math.min(n.nb.length,9)*.33+(n.mods.length>1?1:0);n.wt=n.mods.length>1?600:500;n.h0=n.fs*1.25;n.txt=n.a.nome}
- LABS=MODS.map(m=>({lab:true,m,mods:[m.n],txt:`${pad(m.n)}  ${m.nome}`,fs:19,wt:600,x:0,y:0,vx:0,vy:0}));ALL=N.concat(LABS);BR={};for(const n of N)if(n.mods.length>1){const k=n.mods.join();(BR[k]=BR[k]||[]).push(n)}SH=MODS.map((a,i)=>MODS.map((b,j)=>(BR[[i+1,j+1].sort().join()]||[])));for(const n of ALL)n.mask=n.mods.reduce((s,m)=>s|(1<<m),0);
+ LABS=MODS.map(m=>({lab:true,m,mods:[m.n],txt:m.nome,fs:19,wt:600,x:0,y:0,vx:0,vy:0}));ALL=N.concat(LABS);BR={};for(const n of N)if(n.mods.length>1){const k=n.mods.join();(BR[k]=BR[k]||[]).push(n)}SH=MODS.map((a,i)=>MODS.map((b,j)=>(BR[[i+1,j+1].sort().join()]||[])));for(const n of ALL)n.mask=n.mods.reduce((s,m)=>s|(1<<m),0);
  themeCheck();measure();layout(true);for(let it=0;it<7;it++){fitAll(true);setQ();for(let i=0;i<160;i++)step(0,true)}fitAll(true);clearTimeout(qT)
- $('#mods').innerHTML=MODS.map(m=>`<button data-mod="${m.n}" aria-pressed="false" style="--c:var(--m${m.n})"><span class="n">${pad(m.n)}</span>${esc(m.nome)}<span class="k">${m.count}</span></button>`).join('');
+ $('#mods').innerHTML=MODS.map(m=>`<button data-mod="${m.n}" aria-pressed="false" style="--c:var(--m${m.n})"><span class="n">${esc(m.nome)}</span><span class="k">${m.count}</span></button>`).join('');
  $('#types').innerHTML=Object.entries(TYPES).map(([k,v])=>`<button data-type="${k}" aria-pressed="true">${dashSvg(k)}${v.n}</button>`).join('');
  $('#types').addEventListener('click',ev=>{const b=ev.target.closest('[data-type]');if(!b)return;const k=b.dataset.type;typeOn[k]=!typeOn[k];b.setAttribute('aria-pressed',String(typeOn[k]))});
  $('#key').innerHTML=Object.entries(TYPES).map(([k,v])=>`${dashSvg(k)}<span>Afinidade ${v.n}</span>`).join('');
@@ -760,9 +760,9 @@ const NV={res:null,
   if(DATA.artistas.some(a=>EMERGE.norm(a.nome)===EMERGE.norm(d.nome))){this.err('Este nome já está na cartografia.');return}
   if(!d.tec.length&&!d.q.length&&d.ctx.length<40){this.err('Para a rede encontrar o seu lugar, informe técnicas, questões ou um contexto com algumas frases.');return}
   const r=this.res=EMERGE.analyze(d),mxs=r.mods[0].s||1,pk=r.mods.filter(x=>x.pick);
-  const sug=pk.length>1?`A rede sugere uma ponte entre ${pk.map(x=>pad(x.m.n)+' '+x.m.nome).join(' e ')}.`:pk.length?`A rede sugere a ilha ${pad(pk[0].m.n)} ${pk[0].m.nome}.`:'A rede não encontrou termos em comum; escolha o módulo.';
+  const sug=pk.length>1?`A rede sugere uma ponte entre ${pk.map(x=>x.m.nome).join(' e ')}.`:pk.length?`A rede sugere a ilha ${pk[0].m.nome}.`:'A rede não encontrou termos em comum; escolha o módulo.';
   $('#nvRes').innerHTML=`<h3>Onde você se encaixa</h3><p class="hint">${esc(sug)} Marque mais de um módulo para criar uma ponte entre ilhas.</p>
-  ${r.mods.slice().sort((p,q)=>p.m.n-q.m.n).map(x=>`<label class="nv-mod" style="--c:var(--m${x.m.n})"><input type="checkbox" data-nvm="${x.m.n}" ${x.pick?'checked':''}><span class="nm">${pad(x.m.n)} ${esc(x.m.nome)}</span><span class="pc">${Math.round(x.share*100)}%</span><span class="nv-bar"><i style="width:${Math.round(x.s/mxs*100)}%"></i></span></label>${x.terms.length&&x.s>0?`<p class="nv-note" style="margin:-4px 0 6px 30px">${esc(x.terms.join(', '))}</p>`:''}`).join('')}
+  ${r.mods.slice().sort((p,q)=>p.m.n-q.m.n).map(x=>`<label class="nv-mod" style="--c:var(--m${x.m.n})"><input type="checkbox" data-nvm="${x.m.n}" ${x.pick?'checked':''}><span class="nm">${esc(x.m.nome)}</span><span class="pc">${Math.round(x.share*100)}%</span><span class="nv-bar"><i style="width:${Math.round(x.s/mxs*100)}%"></i></span></label>${x.terms.length&&x.s>0?`<p class="nv-note" style="margin:-4px 0 6px 30px">${esc(x.terms.join(', '))}</p>`:''}`).join('')}
   <h3>Afinidades emergentes</h3>${r.aff.length?`<p class="hint">Calculadas a partir dos termos que já ligam artistas na rede. Ajuste o tipo e a justificativa antes de se lançar.</p><ul class="nv-aff">${r.aff.map((x,i)=>`<li style="--c:var(--m${x.nd.mods[0]})"><input type="checkbox" id="nva${i}" data-nva="${i}" ${x.on?'checked':''}><label for="nva${i}" class="who">${esc(x.nd.a.nome)}</label><select data-nvt="${i}" aria-label="Tipo da afinidade com ${esc(x.nd.a.nome)}">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${k===x.t?'selected':''}>${v.n}</option>`).join('')}</select><span class="why">${esc(x.why)}</span><span class="nv-bar" style="grid-column:2/-1"><i style="width:${Math.round(x.s2/r.mx*100)}%"></i></span><textarea data-nvj="${i}" aria-label="Justificativa da afinidade com ${esc(x.nd.a.nome)}">${esc(x.j)}</textarea></li>`).join('')}</ul>`:'<p class="hint">Nenhuma afinidade com força suficiente. Você entra na ilha sem conexões por enquanto.</p>'}
   <p class="nv-note">Sua inscrição fica na rede por 3 meses e sai sozinha ao fim do prazo.</p>`;
   $('#nvAct').hidden=false;this.sync()},

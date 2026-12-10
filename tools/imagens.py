@@ -151,7 +151,7 @@ def main():
         if not ID_OK.match(i):
             continue
         cands = f.get("candidatos") or [{"pagina": f.get("pagina"), "imagem": f.get("imagem")}]
-        cands = [c for c in cands if isinstance(c, dict) and (c.get("pagina") or c.get("imagem"))]
+        cands = [c for c in cands if isinstance(c, dict) and (c.get("pagina") or c.get("imagem") or c.get("commons"))]
         chave = hashlib.sha1(json.dumps(cands, sort_keys=True).encode()).hexdigest()[:12]
         destino = os.path.join(PASTA, f"{i}.jpg")
         if not cands:
