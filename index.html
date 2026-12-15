@@ -185,7 +185,7 @@ figcaption i{color:var(--ink);font-style:italic}
 .adm{border-top:2px solid var(--ink);margin-top:32px;padding-top:8px}.adm-h{font-size:24px!important;margin:8px 0 4px!important}
 .adm-it{border-top:1px solid var(--hair);padding:10px 0}.adm-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
 .btn.sm{min-height:36px;padding:0 12px;font-size:14px}#novo .adm select{min-height:36px;padding:4px 8px;font-size:14px;width:auto}
-.cred li{margin:4px 0}.cred span{color:var(--mute);font-size:14px;margin-left:6px}#nvConv{margin:4px 0 18px}#nvConv summary{cursor:pointer;font-weight:600}a.btn{text-decoration:none;display:inline-flex;align-items:center}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}#qrC{width:200px;height:200px;image-rendering:pixelated;border:1px solid var(--hair);border-radius:8px;display:block;margin:10px 0;background:#fff}.qr-url{font-size:13px;word-break:break-all;color:var(--mute)}
+.cred li{margin:4px 0}.cred span{color:var(--mute);font-size:14px;margin-left:6px}#nvConv{margin:4px 0 18px}.nv-mine li{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0}#nvConv summary{cursor:pointer;font-weight:600}a.btn{text-decoration:none;display:inline-flex;align-items:center}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}#qrC{width:200px;height:200px;image-rendering:pixelated;border:1px solid var(--hair);border-radius:8px;display:block;margin:10px 0;background:#fff}.qr-url{font-size:13px;word-break:break-all;color:var(--mute)}
 .nv-gate{font-size:15px;padding:12px 14px;border:1px dashed var(--mute);border-radius:10px}.nv-dur{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}.nv-dur select{min-height:44px;width:auto!important}
 #novo input[type=number]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--hair);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
 .redes{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:15px}
@@ -298,7 +298,7 @@ body.hint-types .types button{animation:pingT .8s ease-out 3;animation-delay:cal
   <div class="actions"><button class="btn" id="qrShare" type="button" hidden>Compartilhar</button><button class="btn" id="qrCopy" type="button">Copiar link</button><button class="btn" id="qrSave" type="button">Baixar QR code</button></div><p class="nv-note" id="qrMsg" aria-live="polite"></p>
  </details>
  <p class="nv-gate" id="nvGate" hidden></p>
- <div id="nvMine" hidden><p class="nv-note" id="nvMineT"></p><div class="actions"><button class="btn" id="nvWithdraw" type="button">Sair da rede</button></div></div>
+ <div id="nvMine" hidden><p class="nv-note" id="nvMineT"></p><div id="nvMineL"></div><div class="actions"><button class="btn" id="nvWithdraw" type="button">Sair da rede</button></div></div>
  <form id="nvForm" novalidate>
  <div class="fs">
   <label class="f w">Nome *<input type="text" id="nvNome" required autocomplete="off"></label>
@@ -359,7 +359,7 @@ body.hint-types .types button{animation:pingT .8s ease-out 3;animation-delay:cal
   <li>Os nomes ficam esmaecidos em repouso e aparecem ao redor do cursor ou do dedo. O nome do módulo aparece quando o cursor entra na ilha.</li>
   <li>Os fios de afinidade engrossam perto do cursor e afinam à medida que ele se afasta.</li>
   <li>As teclas + e − aproximam e afastam a rede.</li>
-  <li>O botão + no canto inferior esquerdo abre a inscrição. O artista se lança na rede, que encontra sua ilha e suas afinidades; a inscrição fica no mapa por 3 meses e sai sozinha ao fim do prazo. Cada pessoa mantém uma inscrição por vez.</li>
+  <li>O botão + no canto inferior esquerdo abre a inscrição. O artista se lança na rede, que encontra sua ilha e suas afinidades; a inscrição fica no mapa por 3 meses e sai sozinha ao fim do prazo. Um mesmo computador pode inscrever mais de um artista.</li>
   <li>As ilhas se movem sozinhas. Os fios de afinidade ligam e tensionam esse movimento: ilhas conectadas puxam umas às outras. Desligar um tipo de afinidade na legenda solta essa tensão.</li>
   <li>Ao incluir um artista, a rede sugere a ilha onde ele se encaixa, ou a ponte entre ilhas, e as afinidades que emergem dos padrões das conexões existentes; as afinidades sugeridas aparecem marcadas como tal.</li>
  </ul>
@@ -610,16 +610,16 @@ $('#panel').addEventListener('focusin',ev=>{const li=ev.target.closest('[data-e]
 function renderProfile(n){const a=n.a,c=n.mods[0],A=(t,u)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="sr"> (abre em nova aba)</span></a>`;
  const chips=n.mods.map(m=>`<button data-mod="${m}" style="--c:var(--m${m})">${esc(MODS[m-1].nome)}</button>`).join('');
  const meta=[a.tipo,a.origem].filter(Boolean).map(esc).join(', ');
- const im=a.img||{},ot=im.titulo||a.obra,oa=im.titulo?im.ano:a.ano,obra=ot?`<i>${esc(ot)}</i>${oa?`, ${esc(oa)}`:''}. `:'';
+ const im=a.img||{},ot=im.titulo||a.obra,oa=im.titulo?im.ano:a.ano,obra=ot?`<i>${esc(ot)}</i>${oa?`, ${esc(oa)}`:''}`:'';
  const img=im.src?`<img src="${esc(im.src)}"${im.w>0&&im.h>0?` width="${im.w|0}" height="${im.h|0}" style="max-width:min(100%,${im.w|0}px,calc(min(72vh,680px)*${(im.w/im.h).toFixed(4)}))"`:' class="sem-medida"'} alt="${esc((a.obra||'Obra')+', de '+a.nome)}" loading="lazy">`:`<canvas id="ph" role="img" aria-label="Composição gráfica gerada para ${esc(a.nome)}, no lugar da imagem da obra"></canvas>`;
- const cap=im.src?`${obra}${esc(im.leg||'')}${im.fonte?' '+A('Ver na fonte',im.fonte):''}`:`${obra}${im.pagina?A(im.paginaTipo==='site'?'Ver imagens da produção na página do artista':'Ver imagem da obra na fonte',im.pagina):''}`;
+ const cap=im.src?obra:`${obra}${im.pagina?A(im.paginaTipo==='site'?'Ver imagens da produção na página do artista':'Ver imagem da obra na fonte',im.pagina):''}`;
  const sec=(h,body)=>body?`<h3>${h}</h3>${body}`:'';
  const vid=a.video&&a.video.u?`<a class="vid" href="${esc(a.video.u)}" target="_blank" rel="noopener">${esc(a.video.t||'Assistir ao vídeo')}<span class="sr"> (abre em nova aba)</span></a>`:'';
  const cr=a.critica;const p2=cr?`<p>${esc(cr.texto)}</p><div class="src">${esc(cr.autor)}. ${esc(cr.titulo)}. ${esc(cr.veiculo)}${cr.data?`, ${esc(cr.data)}`:''}.${cr.nota?`<br>${esc(cr.nota)}`:''}${(cr.links||[]).filter(l=>l.u).map(l=>`<br>${A(l.t,l.u)}`).join('')}</div>`:'';
  const prob=a.prob?`<p>${esc(a.prob)}</p>${a.q&&a.q.length?`<ul class="tags" style="--c:var(--m${c})">${a.q.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`:'';
  const tec=a.tec&&a.tec.length?`<p class="inline">${a.tec.map(esc).join(', ')}.</p>`:'';
  const prem=a.premios&&a.premios.length?`<ul class="plain">${a.premios.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:'';
- const fontes=`<ul class="plain">${(a.fontes||[]).filter(f=>f.u).map(f=>`<li>${A(f.t,f.u)}</li>`).join('')}${(a.ref||[]).map(r=>`<li style="color:var(--mute);font-size:14px">Citado em: ${esc(r)}</li>`).join('')}</ul>`;
+ const fontes=`<ul class="plain">${(a.fontes||[]).filter(f=>f.u).map(f=>`<li>${A(f.t,f.u)}</li>`).join('')}${im.src&&im.fonte&&!(a.fontes||[]).some(f=>f.u===im.fonte)?`<li>${A('Imagem da obra: '+((()=>{try{return new URL(im.fonte).hostname.replace(/^www\./,'')}catch(e){return 'fonte'}})()),im.fonte)}</li>`:''}${(a.ref||[]).map(r=>`<li style="color:var(--mute);font-size:14px">Citado em: ${esc(r)}</li>`).join('')}</ul>`;
  const aff=n.eIdx.map(i=>{const e=E[i],o=e.a===n?e.b:e.a;return{e:i,o,t:e.t,j:e.j}}).sort((x,y)=>x.o.a.nome.localeCompare(y.o.a.nome,'pt'));
  $('#prof').innerHTML=`<div class="chips">${chips}</div><h2 id="pName" tabindex="-1">${esc(a.nome)}</h2>${meta?`<p class="meta">${meta}</p>`:''}${(a.redes||[]).length?`<p class="redes">${a.redes.map(r=>A(r.t,r.u)).join('')}</p>`:''}
  <figure>${img}<figcaption>${cap}</figcaption></figure>
@@ -732,7 +732,7 @@ const DAY=864e5,PRAZO=90,LIM={n:30,dias:7},STATIC=!window.claude,SITE_URL=STATIC
 const fmtD=ms=>ms?new Date(ms).toLocaleDateString('pt-BR'):'';
 const toUrl=u=>{u=String(u||'').trim();if(!u)return'';const h=u.match(/^@([A-Za-z0-9._]{1,30})$/);if(h)return'https://www.instagram.com/'+h[1]+'/';if(/^http:\/\//i.test(u))u='https://'+u.slice(7);if(!/^https:\/\//i.test(u))u='https://'+u.replace(/^\/+/,'');return /^https:\/\/[^\s<>"']+\.[^\s<>"']+$/i.test(u)?u.slice(0,500):''};
 const labU=u=>{let m=u.match(/^https?:\/\/(www\.)?instagram\.com\/p\//);if(m)return'Publicação da obra no Instagram';m=u.match(/^https?:\/\/(www\.)?instagram\.com\/([^/?#]+)/);if(m)return'@'+m[2];if(/facebook\.com/.test(u))return'Facebook';m=u.match(/^https?:\/\/(www\.)?(x|twitter)\.com\/([^/?#]+)/);if(m)return'X (@'+m[3]+')';return u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0]};
-const ME={uid:null,canWrite:null,dl:null,mine:null,insc:[]};
+const ME={uid:null,canWrite:null,dl:null,mine:null,mineList:[],insc:[]};
 const TKEY='cartografia-inscricao';
 const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:null,ins:null},
  clean(a){if(!a||typeof a!=='object')return null;const S=(x,l=600)=>String(x??'').trim().slice(0,l),H=u=>/^https:\/\//i.test(String(u||''))?S(u,500):'',L=(x,l)=>Array.isArray(x)?x.map(y=>S(y,l)).filter(Boolean).slice(0,30):[];
@@ -744,7 +744,8 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:nul
  cleanC(c){if(!c||typeof c!=='object')return null;const a=String(c.a||''),b=String(c.b||'');if(!a||!b||a===b)return null;return{a,b,tipo:TYPES[c.tipo]?c.tipo:'conceitual',j:String(c.j||'').slice(0,600),origem:c.origem==='sugerida'?'sugerida':'curadoria'}},
  note(t){$('#nvStore').textContent=t||''},
  use:async n=>{try{if(window.claude&&typeof claude.use==='function')return await Promise.race([claude.use(n),new Promise(r=>setTimeout(()=>r(null),12000))])}catch(e){}return null},
- token(){try{const t=JSON.parse(localStorage.getItem(TKEY)||'null');return t&&t.id&&t.token?t:null}catch(e){return null}},
+ tokens(){try{let t=JSON.parse(localStorage.getItem(TKEY)||'[]');if(t&&!Array.isArray(t))t=[t];return(t||[]).filter(x=>x&&x.id&&x.token)}catch(e){return[]}},
+ setTokens(l){try{if(l.length)localStorage.setItem(TKEY,JSON.stringify(l));else localStorage.removeItem(TKEY)}catch(e){}},
  async init(){
   if(STATIC){this.mode='api';await this.poll();setInterval(()=>{if(!document.hidden)this.poll()},120000);return}
   const db=await this.use('db');if(!db){this.mode='off';this.ready=true;NV.role();return}
@@ -759,13 +760,13 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:nul
  async poll(){let j=null;try{const r=await fetch('/api/inscricoes',{cache:'no-store'});if(r.ok)j=await r.json();else if(r.status===503)this.mode='off'}catch(e){}
   if(!j||!Array.isArray(j.itens)){if(this.mode!=='api'||!this.ready){this.mode='off';this.ready=true;NV.role()}return}
   this.mode='api';this.raw={art:[],afi:[],ins:j.itens.map(x=>({...x,_id:x.a&&x.a.id}))};this.sync()},
- sync(){const now=Date.now(),r=this.raw,live=[],conns=[...(r.afi||[])],tk=this.token();ME.insc=[];ME.mine=null;
+ sync(){const now=Date.now(),r=this.raw,live=[],conns=[...(r.afi||[])],tks=this.tokens(),tkIds=new Set(tks.map(t=>t.id));ME.insc=[];ME.mine=null;ME.mineList=[];
   for(const d of r.art||[]){const a=this.clean(d.a);if(!a)continue;const ex=typeof d.expira==='number'?d.expira:null;a.novo={data:a.novo.data,expira:ex};if(!ex||ex>now)live.push(a)}
   const ids=new Set(live.map(a=>a.id));
   for(const d of r.ins||[]){const a=this.clean(d.a);if(!a)continue;const ex=+d.expira||0,item={a,expira:ex,criado:+d.criado||0,uid:d._id,conns:(Array.isArray(d.conns)?d.conns:[]).map(c=>this.cleanC(c)).filter(c=>c&&c.a===a.id)};ME.insc.push(item);
-   if(this.mode==='db'?d._id===ME.uid:(tk&&tk.id===a.id))ME.mine=item;
+   if(this.mode==='db'?d._id===ME.uid:tkIds.has(a.id)){ME.mine=item;ME.mineList.push(item)}
    if(ex>now&&!ids.has(a.id)){a.prov={ate:ex};delete a.novo;live.push(a);ids.add(a.id);conns.push(...item.conns)}}
-  if(this.mode==='api'&&tk&&!ME.mine&&tk.expira<now)try{localStorage.removeItem(TKEY)}catch(e){}
+  if(this.mode==='api'){const vivos=tks.filter(t=>t.expira>now);if(vivos.length!==tks.length)this.setTokens(vivos)}
   for(const id of[...this.pending])if(ids.has(id))this.pending.delete(id);
   for(const n of N.slice())if((n.a.novo||n.a.prov)&&!ids.has(n.id)&&!this.pending.has(n.id))ungraft(n.id);
   for(const a of live){const n=byId[a.id];if(n){n.a.prov=a.prov;n.a.novo=a.novo;if(!a.prov)delete n.a.prov;if(!a.novo)delete n.a.novo}}
@@ -775,11 +776,11 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:nul
   if(this.mode==='db'){await this.db.collection('inscricoes').doc(ME.uid).set({a,conns,criado:now,expira:now+PRAZO*DAY});return{id:a.id,expira:now+PRAZO*DAY}}
   const r=await fetch('/api/inscricoes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({a,conns,site:hp||''})});let j={};try{j=await r.json()}catch(e){}
   if(!r.ok){this.pending.delete(a.id);const e=new Error(j.erro||'falha');e.msg=j.mensagem;throw e}
-  try{localStorage.setItem(TKEY,JSON.stringify({id:j.id,token:j.token,expira:j.expira}))}catch(e){}
+  this.setTokens([...this.tokens().filter(t=>t.id!==j.id),{id:j.id,token:j.token,expira:j.expira}])
   return j},
- async retirar(){if(this.mode==='db'){await this.db.collection('inscricoes').doc(ME.uid).delete();return}
-  const t=this.token();if(!t)return;const r=await fetch('/api/inscricoes?id='+encodeURIComponent(t.id),{method:'DELETE',headers:{'X-Token':t.token}});if(!r.ok&&r.status!==404)throw new Error('falha');
-  try{localStorage.removeItem(TKEY)}catch(e){}ungraft(t.id);await this.poll()}};
+ async retirar(id){if(this.mode==='db'){await this.db.collection('inscricoes').doc(ME.uid).delete();return}
+  const t=this.tokens().find(x=>x.id===id);if(!t)return;const r=await fetch('/api/inscricoes?id='+encodeURIComponent(t.id),{method:'DELETE',headers:{'X-Token':t.token}});if(!r.ok&&r.status!==404)throw new Error('falha');
+  this.setTokens(this.tokens().filter(x=>x.id!==t.id));ungraft(t.id);await this.poll()}};
 
 // ---------- formulário de inscrição ----------
 const NV={res:null,
@@ -796,8 +797,11 @@ const NV={res:null,
   if(m==='db'&&ME.canWrite===false)return'Este link não permite inscrições. Peça um link com permissão para participar.';
   if(ME.mine&&ME.mine.expira>Date.now())return'';
   const since=Date.now()-LIM.dias*DAY,n=ME.insc.filter(x=>x.criado>since).length;if(m==='db'&&n>=LIM.n)return`A rede recebeu ${LIM.n} inscrições nos últimos ${LIM.dias} dias, o limite por enquanto. Tente novamente em alguns dias.`;return''},
- role(){const g=this.gate(),m=ME.mine&&ME.mine.expira>Date.now()?ME.mine:null;$('#nvGate').textContent=g;$('#nvGate').hidden=!g;$('#nvForm').hidden=!!g||!!m;if(g||m){$('#nvRes').innerHTML='';$('#nvAct').hidden=true}
-  $('#nvMine').hidden=!m;if(m)$('#nvMineT').innerHTML=`Você já está na rede como <b>${esc(m.a.nome)}</b>, até ${fmtD(m.expira)}. Cada pessoa mantém uma inscrição por vez.`},
+ role(){const g=this.gate(),now=Date.now(),api=STORE.mode==='api',lista=api?ME.mineList.filter(x=>x.expira>now):(ME.mine&&ME.mine.expira>now?[ME.mine]:[]),trava=!api&&lista.length>0;
+  $('#nvGate').textContent=g;$('#nvGate').hidden=!g;$('#nvForm').hidden=!!g||trava;if(g||trava){$('#nvRes').innerHTML='';$('#nvAct').hidden=true}
+  $('#nvMine').hidden=!lista.length;$('#nvWithdraw').hidden=api;
+  $('#nvMineL').innerHTML=api&&lista.length?`<ul class="plain nv-mine">${lista.map(x=>`<li><span><b>${esc(x.a.nome)}</b>, até ${fmtD(x.expira)}</span><button class="btn" type="button" data-sair="${esc(x.a.id)}">Sair da rede</button></li>`).join('')}</ul>`:'';
+  if(lista.length)$('#nvMineT').innerHTML=api?'Inscrições feitas neste aparelho:':`Você já está na rede como <b>${esc(lista[0].a.nome)}</b>, até ${fmtD(lista[0].expira)}.`},
  read(){const d=this.draft();this.err('');if(!d.nome){this.err('Informe o nome do artista.');$('#nvNome').focus();return}
   if(DATA.artistas.some(a=>EMERGE.norm(a.nome)===EMERGE.norm(d.nome))){this.err('Este nome já está na cartografia.');return}
   if(!d.tec.length&&!d.q.length&&d.ctx.length<40){this.err('Para a rede encontrar o seu lugar, informe técnicas, questões ou um contexto com algumas frases.');return}
@@ -818,13 +822,14 @@ const NV={res:null,
   try{j=await STORE.inscrever(a,conns,$('#nvSite').value)}
   catch(e){$('#nvAdd').disabled=false;this.err(e.msg||'Não foi possível guardar. Verifique sua conexão e tente de novo.');return}
   const fid=j.id||id;if(fid!==id){a.id=fid;for(const c of conns)c.a=fid}a.prov={ate:j.expira||Date.now()+PRAZO*DAY};
-  let n=byId[fid];if(!n)[n]=graft([a],conns,true);ME.mine={a,expira:a.prov.ate,criado:Date.now(),conns};this.reset();closeDrawers();this.role();if(!n)return;
+  let n=byId[fid];if(!n)[n]=graft([a],conns,true);ME.mine={a,expira:a.prov.ate,criado:Date.now(),conns};ME.mineList=[...ME.mineList.filter(x=>x.a.id!==a.id),ME.mine];this.reset();closeDrawers();this.role();if(!n)return;
   setTimeout(()=>fitBox([n,...n.nb],false,1.1),250);setTimeout(()=>openArtist(n.id),2600)},
  reset(){$('#nvForm').reset();$('#nvRes').innerHTML='';$('#nvAct').hidden=true;this.res=null;this.err('')},
  qr(){const c=$('#qrC');if(!c||typeof qrcode!=='function')return;const q=qrcode(0,'M');q.addData(INSC_URL);q.make();const n=q.getModuleCount(),s=8,m=4,W=(n+m*2)*s;c.width=W;c.height=W;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,W);g.fillStyle='#000';for(let r=0;r<n;r++)for(let k=0;k<n;k++)if(q.isDark(r,k))g.fillRect((k+m)*s,(r+m)*s,s,s);$('#qrUrl').textContent=INSC_URL}};
 $('#nvForm').addEventListener('submit',ev=>{ev.preventDefault();NV.read()});
 $('#nvRes').addEventListener('change',ev=>{if(ev.target.matches('[data-nvm]'))NV.sync()});
 $('#nvAdd').onclick=()=>NV.add();$('#nvLimpar').onclick=()=>NV.reset();
+$('#nvMine').addEventListener('click',async ev=>{const b=ev.target.closest('[data-sair]');if(!b)return;if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar';return}b.disabled=true;try{await STORE.retirar(b.dataset.sair);ME.mineList=ME.mineList.filter(x=>x.a.id!==b.dataset.sair);NV.role()}catch(e){b.disabled=false;b.dataset.armed='';b.textContent='Tente de novo'}});
 $('#nvWithdraw').onclick=async()=>{const b=$('#nvWithdraw');if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Confirmar: sair da rede';return}b.disabled=true;try{await STORE.retirar();ME.mine=null;NV.role()}catch(e){$('#nvMineT').textContent='Não foi possível retirar a inscrição.'}b.disabled=false;b.dataset.armed='';b.textContent='Sair da rede'};
 $('#qrCopy').onclick=async()=>{try{await navigator.clipboard.writeText(INSC_URL);$('#qrMsg').textContent='Link copiado.'}catch(e){$('#qrMsg').textContent='O navegador não permitiu copiar; selecione o link acima.'}};
 $('#qrSave').onclick=()=>{const c=$('#qrC');if(ME.dl){c.toBlob(async b=>{try{await ME.dl.save({filename:'cartografia-inscricao-qr.png',data:b});$('#qrMsg').textContent='QR code salvo.'}catch(e){$('#qrMsg').textContent='O download não foi concluído.'}},'image/png');return}if(STATIC){const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='cartografia-inscricao-qr.png';document.body.appendChild(a);a.click();a.remove();$('#qrMsg').textContent='QR code baixado.';return}$('#qrMsg').textContent='Para salvar, toque e segure o QR code, ou faça uma captura de tela.'};

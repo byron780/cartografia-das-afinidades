@@ -3,9 +3,9 @@
 // POST   cria uma inscrição: fica 90 dias e sai sozinha
 // DELETE retira a inscrição (?id=...; cabeçalho X-Token com o código recebido ao se inscrever)
 //
-// Contra repetição: um endereço de IP mantém uma inscrição ativa por vez, o mesmo nome
-// não entra duas vezes, e há um teto diário de inscrições na rede toda.
-// O IP nunca é guardado em claro: só uma impressão (hash) com sal.
+// Contra repetição: o mesmo nome não entra duas vezes, um campo invisível barra robôs
+// e há um teto diário de inscrições na rede toda. Um mesmo computador ou conexão
+// pode inscrever mais de um artista.
 //
 // Armazenamento: Upstash Redis, ligado ao projeto pela aba Storage da Vercel
 // (variáveis KV_REST_API_URL e KV_REST_API_TOKEN, ou UPSTASH_REDIS_REST_URL e UPSTASH_REDIS_REST_TOKEN).
@@ -70,11 +70,6 @@ function limpaC(c, id) {
   return { a: id, b, tipo: TIPOS.has(c.tipo) ? c.tipo : 'conceitual', j: String(c.j || '').slice(0, 600), origem: 'sugerida' };
 }
 
-function ipDe(req) {
-  const xf = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
-  return String(req.headers['x-real-ip'] || xf || (req.socket && req.socket.remoteAddress) || '');
-}
-
 async function lista() {
   const agora = Date.now();
   await redis(['ZREMRANGEBYSCORE', 'inscs', '-inf', String(agora)]);
@@ -106,10 +101,8 @@ module.exports = async (req, res) => {
       if (!a) return fala(res, 400, { erro: 'invalido', mensagem: 'Revise os campos: nome e módulo são obrigatórios.' });
       const n = norm(a.nome);
       if (BASE_NOMES.has(n)) return fala(res, 409, { erro: 'nome', mensagem: 'Este nome já está na cartografia.' });
-      const ipH = hash('ip|' + ipDe(req));
       const hoje = new Date().toISOString().slice(0, 10);
-      const [jaIp, jaNome, conta] = await redis(['GET', 'ip:' + ipH], ['GET', 'nome:' + n], ['GET', 'teto:' + hoje]);
-      if (jaIp) return fala(res, 409, { erro: 'ip', mensagem: 'Já existe uma inscrição ativa feita desta conexão. Cada pessoa mantém uma inscrição por vez.' });
+      const [jaNome, conta] = await redis(['GET', 'nome:' + n], ['GET', 'teto:' + hoje]);
       if (jaNome) return fala(res, 409, { erro: 'nome', mensagem: 'Este nome já está na rede.' });
       if (+conta >= TETO_DIA) return fala(res, 429, { erro: 'teto', mensagem: 'A rede recebeu muitas inscrições hoje. Tente novamente amanhã.' });
 
@@ -119,10 +112,10 @@ module.exports = async (req, res) => {
       const conns = (Array.isArray(body.conns) ? body.conns : []).map(c => limpaC({ ...c, a: id }, id)).filter(Boolean).slice(0, 8);
       const token = crypto.randomBytes(24).toString('hex');
       const criado = Date.now(), expira = criado + PRAZO, px = String(PRAZO);
-      const reg = JSON.stringify({ a, conns, criado, expira, ipH, nome: n, tok: hash('tok|' + token) });
-      const ok = await redis(['SET', 'ip:' + ipH, id, 'PX', px, 'NX']);
-      if (ok !== 'OK') return fala(res, 409, { erro: 'ip', mensagem: 'Já existe uma inscrição ativa feita desta conexão.' });
-      await redis(['SET', 'insc:' + id, reg, 'PX', px], ['SET', 'nome:' + n, id, 'PX', px], ['ZADD', 'inscs', String(expira), id], ['INCR', 'teto:' + hoje], ['EXPIRE', 'teto:' + hoje, String(2 * 86400)]);
+      const reg = JSON.stringify({ a, conns, criado, expira, nome: n, tok: hash('tok|' + token) });
+      const ok = await redis(['SET', 'nome:' + n, id, 'PX', px, 'NX']);
+      if (ok !== 'OK') return fala(res, 409, { erro: 'nome', mensagem: 'Este nome já está na rede.' });
+      await redis(['SET', 'insc:' + id, reg, 'PX', px], ['ZADD', 'inscs', String(expira), id], ['INCR', 'teto:' + hoje], ['EXPIRE', 'teto:' + hoje, String(2 * 86400)]);
       return fala(res, 201, { id, token, expira });
     }
 
@@ -134,7 +127,7 @@ module.exports = async (req, res) => {
       if (!v) return fala(res, 404, { erro: 'nao-encontrada' });
       const x = JSON.parse(v);
       if (x.tok !== hash('tok|' + tok)) return fala(res, 403, { erro: 'token' });
-      await redis(['DEL', 'insc:' + id], ['DEL', 'ip:' + x.ipH], ['DEL', 'nome:' + x.nome], ['ZREM', 'inscs', id]);
+      await redis(['DEL', 'insc:' + id], ['DEL', 'nome:' + x.nome], ['ZREM', 'inscs', id], ...(x.ipH ? [['DEL', 'ip:' + x.ipH]] : []));
       return fala(res, 200, { ok: true });
     }
 
