@@ -7,7 +7,7 @@ Rede interativa de artistas de arte e tecnologia em cinco módulos, ligados por 
 - `data/fontes-imagens.json`: páginas candidatas para a imagem de cada obra.
 - `tools/imagens.py` e `.github/workflows/imagens.yml`: rotina que baixa as imagens para `img/` e gera `data/imagens-ok.json` e `data/imagens-relatorio.json`.
 
-- `api/inscricoes.js`: função da Vercel que recebe as inscrições. Cada inscrição fica 90 dias e sai sozinha. Um IP mantém uma inscrição ativa por vez (guardado só como hash), o mesmo nome não entra duas vezes e há um teto de 40 inscrições por dia.
+- `api/inscricoes.js`: função da Vercel que recebe as inscrições. Cada inscrição fica 90 dias e sai sozinha. O mesmo computador pode inscrever vários artistas; o mesmo nome não entra duas vezes e há um teto de 40 inscrições por dia.
 
 ## Ativar as inscrições
 
