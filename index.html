@@ -27,20 +27,20 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
 #net{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M4 3v17.5l4.6-4.3 3.2 7 3.1-1.4-3.1-6.9h6.4z' fill='%23fff' stroke='%23000' stroke-width='1.5' stroke-dasharray='2.4 1.7' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3,default}
 #net.grab{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3E%3Ccircle cx='15' cy='15' r='6.5' fill='%23fff' fill-opacity='.7' stroke='%23000' stroke-width='1.5' stroke-dasharray='2 1.6'/%3E%3C/svg%3E") 15 15,grabbing}#net.hand{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3E%3Ccircle cx='15' cy='15' r='9.5' fill='%23fff' fill-opacity='.6' stroke='%23000' stroke-width='1.5' stroke-dasharray='2.6 2'/%3E%3Ccircle cx='15' cy='15' r='1.9' fill='%23000'/%3E%3C/svg%3E") 15 15,pointer}
-.mast{position:fixed;top:clamp(16px,2.4vw,30px);left:clamp(16px,2.4vw,32px);z-index:3;pointer-events:none;max-width:min(380px,60vw)}
+.mast{position:fixed;top:calc(clamp(10px,2vw,24px) + 64px);left:clamp(16px,2.4vw,32px);z-index:3;pointer-events:none;max-width:min(380px,60vw)}
 .mast::before{content:"";position:absolute;z-index:-1;left:-60px;top:-60px;right:-80px;bottom:-50px;background:radial-gradient(closest-side,var(--bg) 55%,transparent);pointer-events:none}
 .mast h1{margin:0;font-size:clamp(22px,2.2vw,30px);line-height:1.05;font-weight:600;letter-spacing:-.01em}
 .mast p{margin:6px 0 0;font-size:14px;color:var(--mute)}
 #modInfo{margin-top:14px;font-size:14px;line-height:1.45;max-width:340px;opacity:0;transition:opacity .4s}
 #modInfo.on{opacity:1}#modInfo b{font-weight:600}
-.tools{position:fixed;top:clamp(10px,2vw,24px);right:clamp(10px,2vw,24px);z-index:4;display:flex;gap:4px;transition:right .45s cubic-bezier(.2,.7,.2,1)}
+.tools{position:fixed;top:clamp(10px,2vw,24px);left:clamp(10px,2vw,24px);z-index:4;display:flex;gap:4px}
 .tools button,.zoom button{min-height:44px;min-width:44px;padding:0 14px;border-radius:22px;font-size:15px;background:var(--veil);backdrop-filter:blur(6px)}
 .tools button:hover,.zoom button:hover{background:var(--hair)}
 .legend{position:fixed;left:0;right:0;bottom:0;z-index:3;display:flex;flex-wrap:nowrap;align-items:center;justify-content:flex-start;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 clamp(12px,2.4vw,32px) clamp(10px,1.6vw,22px);pointer-events:none;transition:right .45s cubic-bezier(.2,.7,.2,1)}
-.legend::-webkit-scrollbar{display:none}.mods{display:flex;flex-wrap:nowrap;flex:none;gap:2px;pointer-events:auto}.mods button{flex:none;white-space:nowrap}
-.mods button{min-height:40px;padding:0 5px;border-radius:20px;font-size:12px;display:flex;align-items:center;gap:5px;background:var(--veil);transition:background .2s,opacity .3s}
+.legend::-webkit-scrollbar{display:none}.mods{display:flex;flex-wrap:nowrap;flex:none;gap:4px;pointer-events:auto}.mods button{flex:none;white-space:nowrap}
+.mods button{min-height:44px;padding:0 10px;border-radius:22px;font-size:16px;display:flex;align-items:center;gap:7px;background:var(--veil);transition:background .2s,opacity .3s}
 .mods button .n{font-weight:500;color:var(--c)}
-.mods button .k{color:var(--mute);font-size:11px}
+.mods button .k{color:var(--mute);font-size:13px}
 .mods button[aria-pressed=true]{background:color-mix(in srgb,var(--c) 14%,var(--bg))}
 .mods.dim button[aria-pressed=false]{opacity:.45}
 .mast h1,.mast p,.mast::before{transition:opacity 3.4s cubic-bezier(.4,0,.6,1),visibility 0s 0s}
@@ -50,13 +50,13 @@ body.ui-off .mast:not(:has(#modInfo.on))::before{opacity:0}
 body.ui-off .mods{opacity:0;padding-block:12px;margin-block:-12px}
 body.ui-off .mods:hover,body.ui-off .mods:focus-within,body.ui-off.mods-on .mods,body.ui-off .mods.dim{opacity:1;transition:opacity .35s ease-out}
 .mods button.flash{background:color-mix(in srgb,var(--c) 16%,var(--bg))}
-.types{display:flex;gap:2px;pointer-events:auto;flex-wrap:nowrap;flex:none;justify-content:flex-start;margin-left:4px;padding-left:6px;border-left:1px solid var(--hair)}.types button{flex:none;white-space:nowrap}
-.types button{min-height:40px;padding:0 5px;border-radius:20px;font-size:12px;color:var(--mute);display:flex;align-items:center;gap:4px;background:var(--veil)}
+.types{position:fixed;top:clamp(10px,2vw,24px);right:clamp(10px,2vw,24px);z-index:4;display:flex;gap:4px;pointer-events:auto;flex-wrap:nowrap;transition:right .45s cubic-bezier(.2,.7,.2,1)}.types button{flex:none;white-space:nowrap}
+.types button{min-height:44px;padding:0 14px;border-radius:22px;font-size:15px;color:var(--ink);display:flex;align-items:center;gap:8px;background:var(--veil);backdrop-filter:blur(6px)}
 .types button[aria-pressed=false]{opacity:.4;text-decoration:line-through}
-.types svg{width:14px;height:8px;overflow:visible}
+.types svg{width:24px;height:10px;overflow:visible}
 .zoom{position:fixed;right:clamp(10px,2vw,24px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:4px;z-index:3;transition:right .45s cubic-bezier(.2,.7,.2,1)}
 .zoom button{padding:0;font-size:18px}
-body.has-panel .tools,body.has-panel .zoom,body.has-panel .legend{right:var(--pw)}
+body.has-panel .types,body.has-panel .zoom,body.has-panel .legend{right:var(--pw)}
 body.has-panel .legend{right:var(--pw)}
 body.has-panel .types{display:none}
 #tip{position:fixed;z-index:6;pointer-events:none;max-width:300px;font-size:13px;line-height:1.4;padding:8px 10px;border-radius:8px;background:var(--veil);backdrop-filter:blur(6px);box-shadow:0 1px 10px rgba(0,0,0,.08);opacity:0;transition:opacity .15s}
@@ -135,8 +135,8 @@ figcaption i{color:var(--ink);font-style:italic}
  #ajustes.on{transform:none}
  .tools button{padding:0 10px;font-size:14px}
  :root{--pw:100vw}
- body.has-panel .tools,body.has-panel .zoom,body.has-panel .legend{right:clamp(10px,2vw,24px)}
- .mast{max-width:92vw;top:62px;transition:opacity .3s}.tools{left:8px;justify-content:flex-end}body.has-panel .mast{opacity:0}.mast p{font-size:13px}#modInfo{display:none}
+ body.has-panel .types,body.has-panel .zoom,body.has-panel .legend{right:clamp(10px,2vw,24px)}
+ .mast{max-width:92vw;top:112px;transition:opacity .3s}.tools{left:8px}.types{top:58px;left:8px;right:auto!important}.types button{padding:0 10px;font-size:14px}.mods button{font-size:14px;padding:0 8px}body.has-panel .mast{opacity:0}.mast p{font-size:13px}#modInfo{display:none}
  .legend{padding-bottom:8px}
  .zoom{display:none}
  #panel{top:auto;height:64vh;width:100%;border-left:0;border-top:1px solid var(--hair);border-radius:16px 16px 0 0;transform:translateY(102%);box-shadow:0 -8px 30px rgba(0,0,0,.08)}
@@ -192,16 +192,18 @@ figcaption i{color:var(--ink);font-style:italic}
  :root{--pw:min(400px,50vw)}
  .mast{top:8px;left:calc(10px + env(safe-area-inset-left,0px));max-width:40vw}
  .mast h1{font-size:18px}.mast p{display:none}#modInfo{display:none}
- .tools{top:4px;right:calc(6px + env(safe-area-inset-right,0px));gap:2px}
+ .tools{top:4px;left:calc(6px + env(safe-area-inset-left,0px));gap:2px}
+ .types{top:4px;right:calc(6px + env(safe-area-inset-right,0px))}.types button{min-height:36px;padding:0 10px;font-size:14px}
+ .mast{top:50px}
  .tools button{min-height:36px;padding:0 10px;font-size:14px}
  .zoom{right:calc(6px + env(safe-area-inset-right,0px))}.zoom button{min-height:34px;min-width:34px}
  .legend{padding:0 calc(8px + env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) calc(54px + env(safe-area-inset-left,0px))}
- .mods button,.types button{min-height:32px}
+ .mods button{min-height:34px;font-size:14px;padding:0 8px}
  .addbtn{left:calc(10px + env(safe-area-inset-left,0px));bottom:calc(4px + env(safe-area-inset-bottom,0px));width:32px;height:32px;font-size:20px;border-radius:9px}
  #panel{top:0;bottom:0;height:auto;width:var(--pw);border-top:0;border-left:1px solid var(--hair);border-radius:0;box-shadow:none;transform:translateX(102%)}
  #panel .in{padding:14px 18px calc(40px + env(safe-area-inset-bottom,0px)) 18px}
  #panel h2{font-size:26px}
- body.has-panel .tools,body.has-panel .zoom,body.has-panel .legend{right:var(--pw)}
+ body.has-panel .types,body.has-panel .zoom,body.has-panel .legend{right:var(--pw)}
  body.has-panel .mods{display:none}
  .drawer{width:min(440px,62vw);padding:12px 18px 28px calc(18px + env(safe-area-inset-left,0px))}
  .drawer h2{font-size:24px}
@@ -228,9 +230,9 @@ figcaption i{color:var(--ink);font-style:italic}
  <button id="zIn" aria-label="Aproximar">+</button>
  <button id="zOut" aria-label="Afastar">&minus;</button>
 </div>
+<div class="types" id="types" role="group" aria-label="Tipos de afinidade"></div>
 <div class="legend">
  <div class="mods" id="mods" role="group" aria-label="Módulos"></div>
- <div class="types" id="types" role="group" aria-label="Tipos de afinidade"></div>
 </div>
 <button class="addbtn" id="bAdd" aria-controls="novo" aria-expanded="false" aria-label="Lance-se na rede" title="Lance-se na rede">+</button>
 <div id="tip" role="status"></div>
