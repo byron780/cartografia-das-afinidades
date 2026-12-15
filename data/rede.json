@@ -4081,52 +4081,6 @@
    ]
   },
   {
-   "id": "lina-lopes",
-   "nome": "Lina Lopes",
-   "mod": [
-    3
-   ],
-   "tipo": "artista",
-   "origem": "Brasil",
-   "obra": "The Dots",
-   "ano": "",
-   "ctx": "Artista, consultora e empreendedora nascida no Amazonas, Lina Lopes fez escola técnica em eletrônica e cedo se envolveu com teatro e dança. Sua trajetória cruza arte e tecnologia em instalações imersivas e interativas que usam computação física, sensores, sistemas cinéticos e inteligência artificial, entre elas uma bicicleta interativa e a instalação cinética The Dots.",
-   "critica": null,
-   "prob": "O corpo em movimento como interface: sensores e sistemas cinéticos fazem o espaço responder à presença do público, entre tecnologia, teatro e dança.",
-   "q": [
-    "corpo",
-    "movimento",
-    "interação"
-   ],
-   "tec": [
-    "computação física",
-    "sensores",
-    "sistemas cinéticos",
-    "IA"
-   ],
-   "premios": [],
-   "fontes": [
-    {
-     "t": "Entrevista, Consumidor Moderno",
-     "u": "https://consumidormoderno.com.br/casamento-arte-tecnologia/"
-    },
-    {
-     "t": "Leonardo/ISAST, perfil",
-     "u": "https://www.leonardo.info/led/28107"
-    }
-   ],
-   "ref": [
-    "Levantamento de artistas por módulo (fonte indicada: Artificial Emotion)"
-   ],
-   "pesquisa": "2026-11-26",
-   "redes": [
-    {
-     "t": "@lilo.think",
-     "u": "https://www.instagram.com/lilo.think/"
-    }
-   ]
-  },
-  {
    "id": "andre-wee",
    "nome": "André Wee",
    "mod": [
@@ -5370,18 +5324,6 @@
    "b": "anaisa-franco",
    "tipo": "conceitual",
    "j": "Esculturas que reagem à presença de quem as observa."
-  },
-  {
-   "a": "anaisa-franco",
-   "b": "lina-lopes",
-   "tipo": "tecnica",
-   "j": "Computação física e esculturas interativas na produção brasileira."
-  },
-  {
-   "a": "lina-lopes",
-   "b": "sciarts",
-   "tipo": "tecnica",
-   "j": "Robótica e sistemas cinéticos em instalações interativas."
   },
   {
    "a": "aram-bartholl",

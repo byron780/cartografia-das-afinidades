@@ -56,11 +56,9 @@
  },
  {
   "id": "guilherme-bretas",
-  "candidatos": [
-   {
-    "pagina": "https://cdn.re-publica.com/en/node/5844"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "panmela-castro",
@@ -114,14 +112,9 @@
  },
  {
   "id": "vamoss",
-  "candidatos": [
-   {
-    "pagina": "https://museudoamanha.org.br/en/exhibitions/1227/open-source-art"
-   },
-   {
-    "pagina": "https://museudoamanha.org.br/pt-br/exposicoes/1227/arte-de-codigo-aberto"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "marshmallow-laser-feast",
@@ -144,25 +137,15 @@
  },
  {
   "id": "melt",
-  "candidatos": [
-   {
-    "pagina": "https://www.melt.ai/"
-   },
-   {
-    "pagina": "https://melt.ai/turbulence"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "tekne-studio",
-  "candidatos": [
-   {
-    "pagina": "https://tekne.studio/"
-   },
-   {
-    "pagina": "https://www.tekne.studio/"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "simon-alexander-adams",
@@ -177,19 +160,15 @@
  },
  {
   "id": "paketa",
-  "candidatos": [
-   {
-    "pagina": "https://www.paketa12.com/"
-   },
-   {
-    "pagina": "https://derivative.ca/community-post/tutorial/fluid-simulation-tops/63196"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "elekktronaut",
   "candidatos": [],
-  "nota": "Não encontrei imagem confirmada de Nowhere, Now Here; o site traz só o logotipo."
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "lucas-bambozzi",
@@ -204,14 +183,9 @@
  },
  {
   "id": "suzete-venturelli",
-  "candidatos": [
-   {
-    "pagina": "https://suzeteventurelli.com.br/"
-   },
-   {
-    "pagina": "http://www.suzeteventurelli.ida.unb.br/"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "gilbertto-prado",
@@ -228,22 +202,15 @@
  },
  {
   "id": "fernando-velazquez",
-  "candidatos": [
-   {
-    "pagina": "https://www.fernandovelazquez.net/rituais-da-complexidade"
-   },
-   {
-    "pagina": "https://www.fernandovelazquez.net/"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "agnus-valente",
-  "candidatos": [
-   {
-    "pagina": "http://agnusvalente.com/home.htm"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "casey-reas",
@@ -545,7 +512,8 @@
  {
   "id": "david-byrne",
   "candidatos": [],
-  "nota": "a imagem encontrada não mostra a obra com segurança"
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "aram-bartholl",
@@ -703,19 +671,9 @@
  },
  {
   "id": "andrew-adamatzky",
-  "candidatos": [
-   {
-    "pagina": "https://en.wikipedia.org/wiki/Physarum_machine",
-    "maior": true
-   },
-   {
-    "pagina": "https://en.wikipedia.org/wiki/Andrew_Adamatzky",
-    "maior": true
-   },
-   {
-    "commons": "Adamatzky Physarum"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "imogen-heap",
@@ -802,23 +760,15 @@
  },
  {
   "id": "tania-fraga",
-  "candidatos": [
-   {
-    "pagina": "https://taniafraga.art.br/caracolomobile"
-   },
-   {
-    "pagina": "https://www.taniafraga.art.br/"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "diana-domingues",
-  "candidatos": [
-   {
-    "pagina": "https://www.isea-archives.org/isea2000_presentation_domingues/",
-    "maior": true
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "daniel-rozin",
@@ -837,17 +787,6 @@
    },
    {
     "commons": "Daniel Rozin Wooden Mirror"
-   }
-  ]
- },
- {
-  "id": "lina-lopes",
-  "candidatos": [
-   {
-    "pagina": "https://www.linalopes.com/the-dots"
-   },
-   {
-    "pagina": "https://www.linalopes.com/"
    }
   ]
  },
@@ -888,30 +827,21 @@
  },
  {
   "id": "remi-borowczyk",
-  "candidatos": [
-   {
-    "pagina": "https://www.remiborowczyk.com/"
-   },
-   {
-    "pagina": "https://remiborowczyk.com/godspeed"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "tiny-nocky",
   "candidatos": [],
-  "nota": "A imagem encontrada era de outra obra (Sticks and Snow); Red Feathers não tem fonte confirmada."
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "eder-santos",
-  "candidatos": [
-   {
-    "pagina": "https://www.edersantos.com/"
-   },
-   {
-    "pagina": "http://www.edersantos.com/call-waiting"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "kika-nicolela",
@@ -984,14 +914,9 @@
  },
  {
   "id": "katia-maciel",
-  "candidatos": [
-   {
-    "pagina": "https://www.katiamaciel.net/"
-   },
-   {
-    "pagina": "https://katiamaciel.com.br/"
-   }
-  ]
+  "candidatos": [],
+  "manual": true,
+  "credito": "enviada pela curadoria"
  },
  {
   "id": "cantoni-crescenti",

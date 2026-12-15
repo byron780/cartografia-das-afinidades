@@ -154,6 +154,16 @@ def main():
         cands = [c for c in cands if isinstance(c, dict) and (c.get("pagina") or c.get("imagem") or c.get("commons"))]
         chave = hashlib.sha1(json.dumps(cands, sort_keys=True).encode()).hexdigest()[:12]
         destino = os.path.join(PASTA, f"{i}.jpg")
+        if f.get("manual"):
+            if os.path.exists(destino):
+                with Image.open(destino) as im:
+                    w, h = im.size
+                ok[i] = {"src": f"img/{i}.jpg", "leg": "Imagem: " + (f.get("credito") or "enviada pela curadoria"),
+                         "fonte": f.get("fonte", ""), "w": w, "h": h, "manual": True}
+                rel[i] = {"estado": "manual"}
+            else:
+                rel[i] = {"estado": "erro", "falhas": ["imagem manual não encontrada em img/"]}
+            continue
         if not cands:
             if os.path.exists(destino):
                 os.remove(destino)

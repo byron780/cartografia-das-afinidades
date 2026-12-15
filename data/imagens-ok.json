@@ -1,4 +1,12 @@
 {
+ "agnus-valente": {
+  "fonte": "",
+  "h": 432,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/agnus-valente.jpg",
+  "w": 580
+ },
  "anaisa-franco": {
   "chave": "895eb58b0c9e",
   "fonte": "https://highlike.org/?p=87445",
@@ -17,6 +25,14 @@
   "leg": "Imagem: andre-wee.com",
   "src": "img/andre-wee.jpg",
   "url": "https://images.squarespace-cdn.com/content/v1/51a04026e4b04862007e25c7/1649263625042-TXVQ4W7Q4Z6EP17HSA3K/AndreWee_RforRafflesHotel.png",
+  "w": 1600
+ },
+ "andrew-adamatzky": {
+  "fonte": "",
+  "h": 1195,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/andrew-adamatzky.jpg",
   "w": 1600
  },
  "anna-ridler": {
@@ -139,6 +155,14 @@
   "url": "http://www.smoothware.com/danny/woodenmirrormuseum.jpg",
   "w": 1000
  },
+ "david-byrne": {
+  "fonte": "",
+  "h": 540,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/david-byrne.jpg",
+  "w": 960
+ },
  "david-rokeby": {
   "chave": "e42bcdfb03fc",
   "fonte": "http://www.davidrokeby.com/vns.html",
@@ -148,6 +172,38 @@
   "src": "img/david-rokeby.jpg",
   "url": "http://www.davidrokeby.com/VNS_Potsdam_web.jpg",
   "w": 800
+ },
+ "diana-domingues": {
+  "fonte": "",
+  "h": 1000,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/diana-domingues.jpg",
+  "w": 1000
+ },
+ "eder-santos": {
+  "fonte": "",
+  "h": 876,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/eder-santos.jpg",
+  "w": 1080
+ },
+ "elekktronaut": {
+  "fonte": "",
+  "h": 128,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/elekktronaut.jpg",
+  "w": 192
+ },
+ "fernando-velazquez": {
+  "fonte": "",
+  "h": 1067,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/fernando-velazquez.jpg",
+  "w": 1600
  },
  "gabriel-massan": {
   "chave": "9d9f41b24c6c",
@@ -198,6 +254,14 @@
   "src": "img/golan-levin.jpg",
   "url": "https://www.flong.com/archive/storage/images/projects/messa.jpg",
   "w": 665
+ },
+ "guilherme-bretas": {
+  "fonte": "",
+  "h": 1050,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/guilherme-bretas.jpg",
+  "w": 1600
  },
  "guto-nobrega": {
   "chave": "e21959aef284",
@@ -288,6 +352,14 @@
   "src": "img/jie-qi.jpg",
   "url": "http://farm4.staticflickr.com/3722/10284880713_bb70edc1da_o.jpg",
   "w": 1024
+ },
+ "katia-maciel": {
+  "fonte": "",
+  "h": 415,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/katia-maciel.jpg",
+  "w": 623
  },
  "kika-nicolela": {
   "chave": "fd8dd540a146",
@@ -409,6 +481,14 @@
   "url": "https://i0.wp.com/revistazum.com.br/wp-content/uploads/2024/12/O-Casamento-4_Destaque.png?fit=1182%2C788&ssl=1",
   "w": 1182
  },
+ "melt": {
+  "fonte": "",
+  "h": 988,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/melt.jpg",
+  "w": 1400
+ },
  "memo-akten": {
   "chave": "45511f54ebcd",
   "fonte": "https://www.memo.tv/works/learning-to-see/",
@@ -438,6 +518,14 @@
   "src": "img/nam-june-paik.jpg",
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960",
   "w": 960
+ },
+ "paketa": {
+  "fonte": "",
+  "h": 900,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/paketa.jpg",
+  "w": 1600
  },
  "panmela-castro": {
   "chave": "b0e9e499832a",
@@ -498,6 +586,14 @@
   "src": "img/regina-silveira.jpg",
   "url": "https://reginasilveira.com/fotos/og.jpg",
   "w": 1200
+ },
+ "remi-borowczyk": {
+  "fonte": "",
+  "h": 764,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/remi-borowczyk.jpg",
+  "w": 554
  },
  "robert-sabuda": {
   "chave": "590fcf0e727b",
@@ -589,6 +685,22 @@
   "url": "https://cdn.prod.website-files.com/6683beecb76948bee8843558/66e663af1167498ba9c350ae_waterlichtroosegaarde.avif",
   "w": 1000
  },
+ "suzete-venturelli": {
+  "fonte": "",
+  "h": 192,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/suzete-venturelli.jpg",
+  "w": 262
+ },
+ "tania-fraga": {
+  "fonte": "",
+  "h": 680,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/tania-fraga.jpg",
+  "w": 1024
+ },
  "teamlab": {
   "chave": "45ea99c5c5e3",
   "fonte": "https://www.teamlab.art/e/borderless-azabudai/",
@@ -598,6 +710,14 @@
   "src": "img/teamlab.jpg",
   "url": "https://teamlab-site.imagewave.pictures/b5EBo9Uo-OK6SM09ZTkEZQ/Yt5eET5oZzm6FBicauQUSY/width=1200,format=jpeg",
   "w": 1200
+ },
+ "tekne-studio": {
+  "fonte": "",
+  "h": 1067,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/tekne-studio.jpg",
+  "w": 1600
  },
  "theo-watson": {
   "chave": "08159d851b55",
@@ -609,6 +729,14 @@
   "url": "https://static.wixstatic.com/media/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg/v1/fill/w_2048,h_1152,al_c/d2fe2b_d66433fb02784e46bd05821f1039ec4a~mv2.jpg",
   "w": 1600
  },
+ "tiny-nocky": {
+  "fonte": "",
+  "h": 900,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/tiny-nocky.jpg",
+  "w": 720
+ },
  "trimpin": {
   "chave": "92ef70c25dc3",
   "fonte": "https://museum.wsu.edu/exhibit/2018-gallery-01-pavilion-ambiente432-an-interactive-sound-sculpture/",
@@ -618,6 +746,14 @@
   "src": "img/trimpin.jpg",
   "url": "https://wpcdn.web.wsu.edu/wp-museum/uploads/sites/3189/2018/04/2018-WEB-BANNER-TRIMPIN-scaled.jpg",
   "w": 1600
+ },
+ "vamoss": {
+  "fonte": "",
+  "h": 1600,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/vamoss.jpg",
+  "w": 1280
  },
  "zach-lieberman": {
   "chave": "2b8ef0678977",
