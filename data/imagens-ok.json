@@ -764,5 +764,69 @@
   "src": "img/zach-lieberman.jpg",
   "url": "https://artthescience.com/magazine/wp-content/uploads/2020/03/FutureSketches-208-8757-ClarissaVillondo.jpg",
   "w": 1200
+ },
+ "alvin-lucier": {
+  "src": "img/alvin-lucier.jpg",
+  "leg": "Imagem: enviada pela curadoria",
+  "fonte": "",
+  "w": 525,
+  "h": 378,
+  "manual": true
+ },
+ "andry-dedouze": {
+  "src": "img/andry-dedouze.jpg",
+  "leg": "Imagem: enviada pela curadoria",
+  "fonte": "",
+  "w": 1600,
+  "h": 1167,
+  "manual": true
+ },
+ "cildo-meireles": {
+  "src": "img/cildo-meireles.jpg",
+  "leg": "Imagem: enviada pela curadoria",
+  "fonte": "",
+  "w": 1067,
+  "h": 1600,
+  "manual": true
+ },
+ "jennifer-steinkamp": {
+  "src": "img/jennifer-steinkamp.jpg",
+  "leg": "Imagem: enviada pela curadoria",
+  "fonte": "",
+  "w": 580,
+  "h": 330,
+  "manual": true
+ },
+ "nonotak": {
+  "src": "img/nonotak.jpg",
+  "leg": "Imagem: enviada pela curadoria",
+  "fonte": "",
+  "w": 1340,
+  "h": 893,
+  "manual": true
+ },
+ "rafael-lozano-hemmer": {
+  "src": "img/rafael-lozano-hemmer.jpg",
+  "leg": "Imagem: enviada pela curadoria",
+  "fonte": "",
+  "w": 602,
+  "h": 451,
+  "manual": true
+ },
+ "ryota-kuwakubo": {
+  "src": "img/ryota-kuwakubo.jpg",
+  "leg": "Imagem: enviada pela curadoria",
+  "fonte": "",
+  "w": 516,
+  "h": 387,
+  "manual": true
+ },
+ "yayoi-kusama": {
+  "src": "img/yayoi-kusama.jpg",
+  "leg": "Imagem: enviada pela curadoria",
+  "fonte": "",
+  "w": 516,
+  "h": 387,
+  "manual": true
  }
 }

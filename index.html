@@ -81,7 +81,9 @@ body.has-panel #panel{transform:none}
 #panel h2{margin:0;font-size:clamp(32px,3.2vw,46px);line-height:1.04;font-weight:600;letter-spacing:-.015em;text-wrap:balance}
 .meta{margin:8px 0 0;color:var(--mute);font-size:14px}
 figure{margin:22px 0 0}
-figure canvas,figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;background:var(--hair)}
+figure canvas{display:block;width:100%;aspect-ratio:4/3;border-radius:4px;background:var(--hair)}
+figure img{display:block;width:100%;height:auto;margin:0 auto;border-radius:4px;background:var(--hair)}
+figure img.sem-medida{width:100%;aspect-ratio:4/3;object-fit:cover}
 figcaption{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.45}
 figcaption i{color:var(--ink);font-style:italic}
 #panel h3{margin:30px 0 8px;font-size:13px;font-weight:600;color:var(--mute)}
@@ -608,8 +610,8 @@ $('#panel').addEventListener('focusin',ev=>{const li=ev.target.closest('[data-e]
 function renderProfile(n){const a=n.a,c=n.mods[0],A=(t,u)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}<span class="sr"> (abre em nova aba)</span></a>`;
  const chips=n.mods.map(m=>`<button data-mod="${m}" style="--c:var(--m${m})">${esc(MODS[m-1].nome)}</button>`).join('');
  const meta=[a.tipo,a.origem].filter(Boolean).map(esc).join(', ');
- const im=a.img||{},obra=a.obra?`<i>${esc(a.obra)}</i>${a.ano?`, ${esc(a.ano)}`:''}. `:'';
- const img=im.src?`<img src="${esc(im.src)}" alt="${esc((a.obra||'Obra')+', de '+a.nome)}" loading="lazy">`:`<canvas id="ph" role="img" aria-label="Composição gráfica gerada para ${esc(a.nome)}, no lugar da imagem da obra"></canvas>`;
+ const im=a.img||{},ot=im.titulo||a.obra,oa=im.titulo?im.ano:a.ano,obra=ot?`<i>${esc(ot)}</i>${oa?`, ${esc(oa)}`:''}. `:'';
+ const img=im.src?`<img src="${esc(im.src)}"${im.w>0&&im.h>0?` width="${im.w|0}" height="${im.h|0}" style="max-width:min(100%,${im.w|0}px,calc(min(72vh,680px)*${(im.w/im.h).toFixed(4)}))"`:' class="sem-medida"'} alt="${esc((a.obra||'Obra')+', de '+a.nome)}" loading="lazy">`:`<canvas id="ph" role="img" aria-label="Composição gráfica gerada para ${esc(a.nome)}, no lugar da imagem da obra"></canvas>`;
  const cap=im.src?`${obra}${esc(im.leg||'')}${im.fonte?' '+A('Ver na fonte',im.fonte):''}`:`${obra}${im.pagina?A(im.paginaTipo==='site'?'Ver imagens da produção na página do artista':'Ver imagem da obra na fonte',im.pagina):''}`;
  const sec=(h,body)=>body?`<h3>${h}</h3>${body}`:'';
  const vid=a.video&&a.video.u?`<a class="vid" href="${esc(a.video.u)}" target="_blank" rel="noopener">${esc(a.video.t||'Assistir ao vídeo')}<span class="sr"> (abre em nova aba)</span></a>`:'';
@@ -836,7 +838,7 @@ function profExtra(a){let h='';
  return h}
 
 resize();requestAnimationFrame(frame);
-function loadImgs(){fetch('data/imagens-ok.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(m=>{if(!m||typeof m!=='object')return;for(const id in m){const n=byId[id],v=m[id];if(!n||!v||typeof v.src!=='string'||!/^img\/[a-z0-9-]+\.(jpg|png|webp)$/.test(v.src))continue;if(n.a.img&&n.a.img.src&&n.a.img.src.startsWith('/_blob/'))continue;n.a.img={...(n.a.img||{}),src:v.src,leg:typeof v.leg==='string'?v.leg.slice(0,200):'',fonte:/^https:\/\//.test(v.fonte||'')?v.fonte:''}}if(sel)renderProfile(sel)}).catch(()=>{})}
+function loadImgs(){fetch('data/imagens-ok.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(m=>{if(!m||typeof m!=='object')return;for(const id in m){const n=byId[id],v=m[id];if(!n||!v||typeof v.src!=='string'||!/^img\/[a-z0-9-]+\.(jpg|png|webp)$/.test(v.src))continue;if(n.a.img&&n.a.img.src&&n.a.img.src.startsWith('/_blob/'))continue;n.a.img={...(n.a.img||{}),src:v.src,w:+v.w||0,h:+v.h||0,leg:typeof v.leg==='string'?v.leg.slice(0,200):'',fonte:/^https:\/\//.test(v.fonte||'')?v.fonte:''}}if(sel)renderProfile(sel)}).catch(()=>{})}
 Promise.all([fetch('data/rede.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),document.fonts.load(`500 15px "Instrument Sans"`).catch(()=>{})]).then(([d])=>{build(d);loadImgs()}).catch(err=>{$('#load').textContent='Não foi possível carregar a base de dados da rede.'});
 
 // ---------- abertura para iniciantes e retorno por ausência ----------

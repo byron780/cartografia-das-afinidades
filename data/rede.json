@@ -2716,7 +2716,11 @@
      "t": "@cildo.meireles",
      "u": "https://www.instagram.com/cildo.meireles/"
     }
-   ]
+   ],
+   "img": {
+    "titulo": "Babel",
+    "ano": "2001"
+   }
   },
   {
    "id": "david-byrne",
