@@ -1,5 +1,6 @@
 // Inscrições da Cartografia de Afinidades (função da Vercel).
 // GET    lista as inscrições que estão no mapa e o histórico de quem já se lançou na rede
+// POST   aceita também a imagem da obra, comprimida pelo navegador (ver imagem() abaixo)
 // POST   cria uma inscrição: fica 3 meses no mapa e depois sai sozinha, sem renovação
 // DELETE retira a inscrição (?id=...; cabeçalho X-Token com o código recebido ao se inscrever)
 //
@@ -61,6 +62,19 @@ async function historico() {
   return out.sort((p, q) => q.criado - p.criado);
 }
 
+// Imagem da obra: chega já comprimida pelo navegador (JPEG de até 300 KB). Fica guardada
+// enquanto a inscrição está no mapa e é servida por /api/imagem.
+const IMG_MAX = 320 * 1024;
+function imagem(x) {
+  if (!x || typeof x !== 'object' || typeof x.b64 !== 'string') return null;
+  if (x.b64.length > Math.ceil(IMG_MAX / 3) * 4 + 8 || !/^[A-Za-z0-9+/]+=*$/.test(x.b64)) return null;
+  const buf = Buffer.from(x.b64, 'base64');
+  if (buf.length < 100 || buf.length > IMG_MAX || buf[0] !== 0xff || buf[1] !== 0xd8 || buf[2] !== 0xff) return null;
+  const w = Math.round(+x.w), h = Math.round(+x.h);
+  if (!(w >= 1 && w <= 4000 && h >= 1 && h <= 4000)) return null;
+  return { b64: x.b64, w, h };
+}
+
 const resumo = (a, criado, expira) => ({ id: a.id, nome: a.nome, mod: a.mod, tipo: a.tipo, obra: a.obra, ano: a.ano, origem: a.origem, criado, expira });
 
 module.exports = async (req, res) => {
@@ -83,6 +97,9 @@ module.exports = async (req, res) => {
       let id = a.id, k = 2;
       while (BASE_IDS.has(id) || (await redis(['EXISTS', 'insc:' + id]))) id = a.id + '-' + k++;
       a.id = id;
+      const im = body.imagem ? imagem(body.imagem) : null;
+      if (body.imagem && !im) return fala(res, 400, { erro: 'imagem', mensagem: 'A imagem não pôde ser aceita. Tente outra, em JPG ou PNG.' });
+      if (im) a.img = { src: '/api/imagem?id=' + id, w: im.w, h: im.h };
       const conns = (Array.isArray(body.conns) ? body.conns : []).map(c => limpaC({ ...c, a: id }, id)).filter(Boolean).slice(0, 8);
       const token = crypto.randomBytes(24).toString('hex');
       const criado = Date.now(), expira = criado + PRAZO;
@@ -90,8 +107,9 @@ module.exports = async (req, res) => {
       const ok = await redis(['SET', 'nome:' + n, id, 'PX', String(PRAZO), 'NX']);
       if (ok !== 'OK') return fala(res, 409, { erro: 'nome', mensagem: 'Este nome já está na rede.' });
       await redis(['SET', 'insc:' + id, reg, 'PX', String(PRAZO)], ['ZADD', 'inscs', String(expira), id], ['HSET', 'historico', id, JSON.stringify(resumo(a, criado, expira))],
+        ...(im ? [['SET', 'img:' + id, im.b64, 'PX', String(PRAZO)]] : []),
         ['INCR', 'teto:' + hoje], ['EXPIRE', 'teto:' + hoje, String(2 * 86400)]);
-      return fala(res, 201, { id, token, expira });
+      return fala(res, 201, { id, token, expira, img: a.img || null });
     }
 
     if (req.method === 'DELETE') {
@@ -103,7 +121,7 @@ module.exports = async (req, res) => {
       const x = JSON.parse(v);
       if (x.tok !== hash('tok|' + tok)) return fala(res, 403, { erro: 'token' });
       const nomeDono = await redis(['GET', 'nome:' + x.nome]);
-      await redis(['DEL', 'insc:' + id], ['ZREM', 'inscs', id], ['HDEL', 'historico', id], ...(nomeDono === id ? [['DEL', 'nome:' + x.nome]] : []));
+      await redis(['DEL', 'insc:' + id], ['DEL', 'img:' + id], ['ZREM', 'inscs', id], ['HDEL', 'historico', id], ...(nomeDono === id ? [['DEL', 'nome:' + x.nome]] : []));
       return fala(res, 200, { ok: true });
     }
 

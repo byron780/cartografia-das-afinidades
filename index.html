@@ -190,7 +190,7 @@ figcaption i{color:var(--ink);font-style:italic}
 .adm{border-top:2px solid var(--ink);margin-top:32px;padding-top:8px}.adm-h{font-size:24px!important;margin:8px 0 4px!important}
 .adm-it{border-top:1px solid var(--hair);padding:10px 0}.adm-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px}
 .btn.sm{min-height:36px;padding:0 12px;font-size:14px}#novo .adm select{min-height:36px;padding:4px 8px;font-size:14px;width:auto}
-.cred li{margin:4px 0}.cred span{color:var(--mute);font-size:14px;margin-left:6px}#nvConv{margin:4px 0 18px}.nv-mine li{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0}#nvConv summary{cursor:pointer;font-weight:600}a.btn{text-decoration:none;display:inline-flex;align-items:center}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}#qrC{width:200px;height:200px;image-rendering:pixelated;border:1px solid var(--hair);border-radius:8px;display:block;margin:10px 0;background:#fff}.qr-url{font-size:13px;word-break:break-all;color:var(--mute)}
+.cred li{margin:4px 0}.cred span{color:var(--mute);font-size:14px;margin-left:6px}#nvConv{margin:4px 0 18px}.nv-img>span{display:block;margin-bottom:6px}.nv-img-acoes{display:flex;gap:8px;flex-wrap:wrap}.nv-img-acoes .btn{cursor:pointer}#nvPrev{display:block;max-width:100%;max-height:240px;margin-top:10px;border-radius:4px;background:var(--hair)}#nvPrev[hidden],#nvImgBox[hidden]{display:none}.nv-img .nv-note{margin-top:6px}.nv-mine li{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0}#nvConv summary{cursor:pointer;font-weight:600}a.btn{text-decoration:none;display:inline-flex;align-items:center}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}#qrC{width:200px;height:200px;image-rendering:pixelated;border:1px solid var(--hair);border-radius:8px;display:block;margin:10px 0;background:#fff}.qr-url{font-size:13px;word-break:break-all;color:var(--mute)}
 .nv-gate{font-size:15px;padding:12px 14px;border:1px dashed var(--mute);border-radius:10px}.nv-dur{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}.nv-dur select{min-height:44px;width:auto!important}
 #novo input[type=number]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--hair);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
 .redes{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:15px}
@@ -320,6 +320,12 @@ body.hint-types .types button{animation:pingT .8s ease-out 3;animation-delay:cal
   <label class="f w">Instagram ou outra rede social<input type="text" id="nvInsta" autocomplete="off" placeholder="@perfil ou https://"></label>
   <label class="f w">Portfólio ou site<input type="url" id="nvPort" autocomplete="off" placeholder="https://"></label>
   <label class="f w">Link sobre a obra registrada<input type="url" id="nvObraLink" autocomplete="off" placeholder="https://"></label>
+  <div class="f w nv-img" id="nvImgBox">
+   <span>Imagem da obra</span>
+   <div class="nv-img-acoes"><label class="btn" for="nvFile" id="nvFileL">Escolher imagem</label><input type="file" id="nvFile" accept="image/jpeg,image/png,image/webp,image/gif,image/heic,image/heif" class="sr"><button type="button" class="btn" id="nvFileX" hidden>Remover</button></div>
+   <img id="nvPrev" hidden alt="Prévia da imagem escolhida">
+   <p class="nv-note" id="nvFileInfo" aria-live="polite">JPG, PNG ou WebP. A imagem é reduzida e comprimida automaticamente para até 300 KB.</p>
+  </div>
     <label class="f w">Técnicas e ferramentas (separadas por vírgula)<input type="text" id="nvTec" autocomplete="off" placeholder="ex.: TouchDesigner, sensores, projeção"></label>
   <label class="f w">Questões (separadas por vírgula)<input type="text" id="nvQ" autocomplete="off" placeholder="ex.: corpo, memória, autoria"></label>
   <label class="f w">Verbete: contexto da produção<textarea id="nvCtx"></textarea></label>
@@ -756,7 +762,7 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:nul
   const cr=a.critica&&S(a.critica.texto)?{texto:S(a.critica.texto,1600),autor:S(a.critica.autor,200),titulo:'',veiculo:S(a.critica.veiculo,300),data:'',links:[]}:null;
   return{id,nome:S(a.nome,120),mod,tipo:S(a.tipo,20)||'artista',origem:S(a.origem,80),obra:S(a.obra,200),ano:S(a.ano,30),ctx:S(a.ctx,2400),critica:cr,prob:S(a.prob,1600),q:L(a.q,60),tec:L(a.tec,80),premios:L(a.premios,200),
    fontes:(Array.isArray(a.fontes)?a.fontes:[]).map(f=>({t:S(f&&f.t,200)||'Fonte',u:H(f&&f.u)})).filter(f=>f.u).slice(0,20),redes:(Array.isArray(a.redes)?a.redes:[]).map(r=>({t:S(r&&r.t,80)||'Link',u:H(r&&r.u)})).filter(r=>r.u).slice(0,6),ref:[],
-   video:H(a.video&&a.video.u)?{u:H(a.video.u),t:S(a.video.t,200)}:undefined,img:H(a.img&&a.img.pagina)?{pagina:H(a.img.pagina)}:undefined,novo:{data:S(a.novo&&a.novo.data,20)}}},
+   video:H(a.video&&a.video.u)?{u:H(a.video.u),t:S(a.video.t,200)}:undefined,img:a.img&&/^\/api\/imagem\?id=n-[a-z0-9-]{1,90}$/.test(String(a.img.src||''))?{src:String(a.img.src),w:+a.img.w||0,h:+a.img.h||0}:H(a.img&&a.img.pagina)?{pagina:H(a.img.pagina)}:undefined,novo:{data:S(a.novo&&a.novo.data,20)}}},
  cleanC(c){if(!c||typeof c!=='object')return null;const a=String(c.a||''),b=String(c.b||'');if(!a||!b||a===b)return null;return{a,b,tipo:TYPES[c.tipo]?c.tipo:'conceitual',j:String(c.j||'').slice(0,600),origem:c.origem==='sugerida'?'sugerida':'curadoria'}},
  note(t){$('#nvStore').textContent=t||''},
  use:async n=>{try{if(window.claude&&typeof claude.use==='function')return await Promise.race([claude.use(n),new Promise(r=>setTimeout(()=>r(null),12000))])}catch(e){}return null},
@@ -790,15 +796,37 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:nul
   if(this.mode==='db')ME.hist=ME.insc.map(x=>({id:x.a.id,nome:x.a.nome,mod:x.a.mod,obra:x.a.obra,origem:x.a.origem,criado:x.criado,expira:x.expira})).sort((p,q)=>q.criado-p.criado);
   graft(live.filter(a=>!byId[a.id]),conns,this.ready);this.ready=true;NV.role();statLine();renderHist($('#q').value);
   const h=location.hash.slice(1);if(h&&byId[h]&&!sel)openArtist(h,true)},
- async inscrever(a,conns,hp){const now=Date.now();this.pending.add(a.id);
+ async inscrever(a,conns,hp,img){const now=Date.now();this.pending.add(a.id);
   if(this.mode==='db'){await this.db.collection('inscricoes').doc(ME.uid).set({a,conns,criado:now,expira:now+PRAZO*DAY});return{id:a.id,expira:now+PRAZO*DAY}}
-  const r=await fetch('/api/inscricoes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({a,conns,site:hp||''})});let j={};try{j=await r.json()}catch(e){}
+  const r=await fetch('/api/inscricoes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({a,conns,site:hp||'',...(img?{imagem:img}:{})})});let j={};try{j=await r.json()}catch(e){}
   if(!r.ok){this.pending.delete(a.id);const e=new Error(j.erro||'falha');e.msg=j.mensagem;throw e}
   this.setTokens([...this.tokens().filter(t=>t.id!==j.id),{id:j.id,token:j.token,expira:j.expira}])
   return j},
  async retirar(id){if(this.mode==='db'){await this.db.collection('inscricoes').doc(ME.uid).delete();return}
   const t=this.tokens().find(x=>x.id===id);if(!t)return;const r=await fetch('/api/inscricoes?id='+encodeURIComponent(t.id),{method:'DELETE',headers:{'X-Token':t.token}});if(!r.ok&&r.status!==404)throw new Error('falha');
   this.setTokens(this.tokens().filter(x=>x.id!==t.id));ungraft(t.id);await this.poll()}};
+
+// ---------- imagem da inscrição: reduzida e comprimida no navegador ----------
+const IMGUP={MAX:300*1024,LADOS:[1600,1400,1200,1000,860,720,600],QS:[.86,.8,.74,.68,.62,.56],dado:null,url:'',
+ limpa(){if(this.url)URL.revokeObjectURL(this.url);this.dado=null;this.url='';$('#nvPrev').hidden=true;$('#nvPrev').removeAttribute('src');$('#nvFileX').hidden=true;$('#nvFile').value='';$('#nvFileL').textContent='Escolher imagem';$('#nvFileInfo').textContent='JPG, PNG ou WebP. A imagem é reduzida e comprimida automaticamente para até 300 KB.'},
+ async abre(f){if(window.createImageBitmap){try{return await createImageBitmap(f,{imageOrientation:'from-image'})}catch(e){}}
+  return await new Promise((ok,no)=>{const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{ok(im);URL.revokeObjectURL(u)};im.onerror=()=>{URL.revokeObjectURL(u);no(new Error('formato'))};im.src=u})},
+ blob:(c,q)=>new Promise(ok=>c.toBlob(b=>ok(b),'image/jpeg',q)),
+ async comprime(f){const fonte=await this.abre(f),W0=fonte.width||fonte.naturalWidth,H0=fonte.height||fonte.naturalHeight;if(!W0||!H0)throw new Error('formato');
+  const c=document.createElement('canvas'),g=c.getContext('2d');let ultimo=null;
+  for(const L of this.LADOS){const k=Math.min(1,L/Math.max(W0,H0)),w=Math.max(1,Math.round(W0*k)),h=Math.max(1,Math.round(H0*k));c.width=w;c.height=h;g.fillStyle='#fff';g.fillRect(0,0,w,h);g.imageSmoothingQuality='high';g.drawImage(fonte,0,0,w,h);
+   for(const q of this.QS){const b=await this.blob(c,q);if(!b)throw new Error('formato');ultimo={b,w,h};if(b.size<=this.MAX)return ultimo}
+   if(k<1&&L<=this.LADOS[this.LADOS.length-1])break}
+  if(ultimo&&ultimo.b.size<=this.MAX)return ultimo;throw new Error('grande')},
+ kb:n=>n<1048576?Math.round(n/1024)+' KB':(n/1048576).toFixed(1).replace('.',',')+' MB',
+ async escolhe(f){if(!f)return;this.limpa();if(f.size>40*1048576){$('#nvFileInfo').textContent='Arquivo grande demais (mais de 40 MB). Escolha outra imagem.';return}
+  $('#nvFileInfo').textContent='Preparando a imagem…';
+  try{const r=await this.comprime(f),b64=await new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(String(fr.result).split(',')[1]);fr.onerror=no;fr.readAsDataURL(r.b)});
+   this.dado={b64,w:r.w,h:r.h};this.url=URL.createObjectURL(r.b);$('#nvPrev').src=this.url;$('#nvPrev').hidden=false;$('#nvFileX').hidden=false;$('#nvFileL').textContent='Trocar imagem';
+   $('#nvFileInfo').textContent=`Imagem pronta: ${r.w} × ${r.h} px, ${this.kb(r.b.size)} (o arquivo original tinha ${this.kb(f.size)}).`}
+  catch(e){this.limpa();$('#nvFileInfo').textContent=e.message==='grande'?'Não foi possível comprimir esta imagem abaixo de 300 KB. Tente outra.':'Não foi possível abrir este arquivo. Use uma imagem JPG, PNG ou WebP.'}}};
+$('#nvFile').addEventListener('change',e=>IMGUP.escolhe(e.target.files&&e.target.files[0]));
+$('#nvFileX').onclick=()=>IMGUP.limpa();
 
 // ---------- formulário de inscrição ----------
 const NV={res:null,
@@ -815,7 +843,7 @@ const NV={res:null,
   if(m==='db'&&ME.canWrite===false)return'Este link não permite inscrições. Peça um link com permissão para participar.';
   if(ME.mine&&ME.mine.expira>Date.now())return'';
   const since=Date.now()-LIM.dias*DAY,n=ME.insc.filter(x=>x.criado>since).length;if(m==='db'&&n>=LIM.n)return`A rede recebeu ${LIM.n} inscrições nos últimos ${LIM.dias} dias, o limite por enquanto. Tente novamente em alguns dias.`;return''},
- role(){const g=this.gate(),now=Date.now(),api=STORE.mode==='api',lista=api?ME.mineList.filter(x=>x.expira>now):(ME.mine&&ME.mine.expira>now?[ME.mine]:[]),trava=!api&&lista.length>0;
+ role(){const g=this.gate(),now=Date.now(),api=STORE.mode==='api',_i=($('#nvImgBox').hidden=!api),lista=api?ME.mineList.filter(x=>x.expira>now):(ME.mine&&ME.mine.expira>now?[ME.mine]:[]),trava=!api&&lista.length>0;
   $('#nvGate').textContent=g;$('#nvGate').hidden=!g;$('#nvForm').hidden=!!g||trava;if(g||trava){$('#nvRes').innerHTML='';$('#nvAct').hidden=true}
   $('#nvMine').hidden=!lista.length;$('#nvWithdraw').hidden=api;
   $('#nvMineL').innerHTML=api&&lista.length?`<ul class="plain nv-mine">${lista.map(x=>`<li><span><b>${esc(x.a.nome)}</b>, até ${fmtD(x.expira)}</span><button class="btn" type="button" data-sair="${esc(x.a.id)}">Sair da rede</button></li>`).join('')}</ul>`:'';
@@ -837,12 +865,12 @@ const NV={res:null,
   const id=this.uid(d.nome),a=STORE.clean({...d,id,mod:mods,novo:{data:new Date().toLocaleDateString('pt-BR')}});if(!a){this.err('Revise os campos: nome e módulo são obrigatórios.');return}
   const conns=[...document.querySelectorAll('#nvRes [data-nva]:checked')].map(x=>{const i=+x.dataset.nva,r=this.res.aff[i];return STORE.cleanC({a:id,b:r.nd.id,tipo:$(`[data-nvt="${i}"]`).value,j:$(`[data-nvj="${i}"]`).value.trim()||r.j,origem:'sugerida'})}).filter(Boolean);
   $('#nvAdd').disabled=true;this.err('');delete a.novo;let j;
-  try{j=await STORE.inscrever(a,conns,$('#nvSite').value)}
+  try{j=await STORE.inscrever(a,conns,$('#nvSite').value,STORE.mode==='api'?IMGUP.dado:null)}
   catch(e){$('#nvAdd').disabled=false;this.err(e.msg||'Não foi possível guardar. Verifique sua conexão e tente de novo.');return}
-  const fid=j.id||id;if(fid!==id){a.id=fid;for(const c of conns)c.a=fid}a.prov={ate:j.expira||Date.now()+PRAZO*DAY};
+  const fid=j.id||id;if(fid!==id){a.id=fid;for(const c of conns)c.a=fid}if(j.img&&j.img.src)a.img={src:j.img.src,w:+j.img.w||0,h:+j.img.h||0};a.prov={ate:j.expira||Date.now()+PRAZO*DAY};
   let n=byId[fid];if(!n)[n]=graft([a],conns,true);ME.mine={a,expira:a.prov.ate,criado:Date.now(),conns};ME.mineList=[...ME.mineList.filter(x=>x.a.id!==a.id),ME.mine];this.reset();closeDrawers();this.role();if(!n)return;
   setTimeout(()=>fitBox([n,...n.nb],false,1.1),250);setTimeout(()=>openArtist(n.id),2600)},
- reset(){$('#nvForm').reset();$('#nvRes').innerHTML='';$('#nvAct').hidden=true;this.res=null;this.err('')},
+ reset(){$('#nvForm').reset();IMGUP.limpa();$('#nvRes').innerHTML='';$('#nvAct').hidden=true;this.res=null;this.err('')},
  qr(){const c=$('#qrC');if(!c||typeof qrcode!=='function')return;const q=qrcode(0,'M');q.addData(INSC_URL);q.make();const n=q.getModuleCount(),s=8,m=4,W=(n+m*2)*s;c.width=W;c.height=W;const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,W);g.fillStyle='#000';for(let r=0;r<n;r++)for(let k=0;k<n;k++)if(q.isDark(r,k))g.fillRect((k+m)*s,(r+m)*s,s,s);$('#qrUrl').textContent=INSC_URL}};
 $('#nvForm').addEventListener('submit',ev=>{ev.preventDefault();NV.read()});
 $('#nvRes').addEventListener('change',ev=>{if(ev.target.matches('[data-nvm]'))NV.sync()});
