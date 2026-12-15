@@ -1,43 +1,23 @@
 // Inscrições da Cartografia de Afinidades (função da Vercel).
-// GET    lista as inscrições ativas
-// POST   cria uma inscrição: fica 90 dias e sai sozinha
+// GET    lista as inscrições que estão no mapa
+// POST   cria uma inscrição: fica 3 meses no mapa e depois sai sozinha
 // DELETE retira a inscrição (?id=...; cabeçalho X-Token com o código recebido ao se inscrever)
 //
-// Contra repetição: o mesmo nome não entra duas vezes, um campo invisível barra robôs
-// e há um teto diário de inscrições na rede toda. Um mesmo computador ou conexão
-// pode inscrever mais de um artista.
+// Depois dos 3 meses o registro não é apagado na hora: fica guardado por mais 4 meses
+// para que a curadoria possa renová-lo pela página /admin. Se ninguém renovar, some.
 //
-// Armazenamento: Upstash Redis, ligado ao projeto pela aba Storage da Vercel
-// (variáveis KV_REST_API_URL e KV_REST_API_TOKEN, ou UPSTASH_REDIS_REST_URL e UPSTASH_REDIS_REST_TOKEN).
+// Contra repetição: o mesmo nome não entra duas vezes enquanto está no mapa, um campo
+// invisível barra robôs e há um teto de 100 inscrições por dia na rede toda.
+// Um mesmo computador ou conexão pode inscrever mais de um artista.
 
 const crypto = require('crypto');
 const REDE = require('../data/rede.json');
+const { redis, configurado, PRAZO, ESPERA, TETO_DIA, hash, norm, fala, corpo, todos } = require('./_comum');
 
-const URL_ = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
-const TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
-const SAL = process.env.INSCRICAO_SAL || 'cartografia-de-afinidades';
-const DIA = 864e5;
-const PRAZO = 90 * DIA;
-const TETO_DIA = 40;
 const NMODS = REDE.modulos.length;
 const BASE_IDS = new Set(REDE.artistas.map(a => a.id));
-const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const BASE_NOMES = new Set(REDE.artistas.map(a => norm(a.nome)));
 const TIPOS = new Set(['tecnica', 'conceitual', 'estetica']);
-const hash = s => crypto.createHash('sha256').update(SAL + '|' + s).digest('hex');
-
-async function redis(...cmds) {
-  const pipe = cmds.length > 1;
-  const r = await fetch(URL_ + (pipe ? '/pipeline' : ''), {
-    method: 'POST',
-    headers: { Authorization: 'Bearer ' + TOKEN, 'Content-Type': 'application/json' },
-    body: JSON.stringify(pipe ? cmds : cmds[0]),
-  });
-  const j = await r.json();
-  if (pipe) return j.map(x => { if (x.error) throw new Error(x.error); return x.result; });
-  if (j.error) throw new Error(j.error);
-  return j.result;
-}
 
 function limpa(a) {
   if (!a || typeof a !== 'object') return null;
@@ -71,31 +51,16 @@ function limpaC(c, id) {
 }
 
 async function lista() {
-  const agora = Date.now();
-  await redis(['ZREMRANGEBYSCORE', 'inscs', '-inf', String(agora)]);
-  const ids = await redis(['ZRANGE', 'inscs', '0', '-1']);
-  if (!ids || !ids.length) return [];
-  const vals = await redis(['MGET', ...ids.map(i => 'insc:' + i)]);
-  const out = [];
-  for (const v of vals || []) {
-    if (!v) continue;
-    try {
-      const x = JSON.parse(v);
-      if (x.expira > agora) out.push({ a: x.a, conns: x.conns, criado: x.criado, expira: x.expira });
-    } catch (e) { /* registro ilegível: ignora */ }
-  }
-  return out;
+  return (await todos()).filter(x => x.ativa).map(x => ({ a: x.a, conns: x.conns, criado: x.criado, expira: x.expira }));
 }
 
-const fala = (res, st, corpo) => { res.setHeader('Cache-Control', 'no-store'); res.status(st).json(corpo); };
-
 module.exports = async (req, res) => {
-  if (!URL_ || !TOKEN) return fala(res, 503, { erro: 'nao-configurado', mensagem: 'As inscrições ainda não estão abertas.' });
+  if (!configurado) return fala(res, 503, { erro: 'nao-configurado', mensagem: 'As inscrições ainda não estão abertas.' });
   try {
     if (req.method === 'GET') return fala(res, 200, { itens: await lista() });
 
     if (req.method === 'POST') {
-      const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
+      const body = corpo(req);
       if (body.site) return fala(res, 400, { erro: 'invalido', mensagem: 'Não foi possível concluir a inscrição.' });
       const a = limpa(body.a);
       if (!a) return fala(res, 400, { erro: 'invalido', mensagem: 'Revise os campos: nome e módulo são obrigatórios.' });
@@ -111,11 +76,12 @@ module.exports = async (req, res) => {
       a.id = id;
       const conns = (Array.isArray(body.conns) ? body.conns : []).map(c => limpaC({ ...c, a: id }, id)).filter(Boolean).slice(0, 8);
       const token = crypto.randomBytes(24).toString('hex');
-      const criado = Date.now(), expira = criado + PRAZO, px = String(PRAZO);
-      const reg = JSON.stringify({ a, conns, criado, expira, nome: n, tok: hash('tok|' + token) });
-      const ok = await redis(['SET', 'nome:' + n, id, 'PX', px, 'NX']);
+      const criado = Date.now(), expira = criado + PRAZO;
+      const reg = JSON.stringify({ a, conns, criado, expira, renov: 0, nome: n, tok: hash('tok|' + token) });
+      const ok = await redis(['SET', 'nome:' + n, id, 'PX', String(PRAZO), 'NX']);
       if (ok !== 'OK') return fala(res, 409, { erro: 'nome', mensagem: 'Este nome já está na rede.' });
-      await redis(['SET', 'insc:' + id, reg, 'PX', px], ['ZADD', 'inscs', String(expira), id], ['INCR', 'teto:' + hoje], ['EXPIRE', 'teto:' + hoje, String(2 * 86400)]);
+      await redis(['SET', 'insc:' + id, reg, 'PX', String(PRAZO + ESPERA)], ['ZADD', 'inscs', String(expira), id],
+        ['INCR', 'teto:' + hoje], ['EXPIRE', 'teto:' + hoje, String(2 * 86400)]);
       return fala(res, 201, { id, token, expira });
     }
 
@@ -127,7 +93,8 @@ module.exports = async (req, res) => {
       if (!v) return fala(res, 404, { erro: 'nao-encontrada' });
       const x = JSON.parse(v);
       if (x.tok !== hash('tok|' + tok)) return fala(res, 403, { erro: 'token' });
-      await redis(['DEL', 'insc:' + id], ['DEL', 'nome:' + x.nome], ['ZREM', 'inscs', id], ...(x.ipH ? [['DEL', 'ip:' + x.ipH]] : []));
+      const nomeDono = await redis(['GET', 'nome:' + x.nome]);
+      await redis(['DEL', 'insc:' + id], ['ZREM', 'inscs', id], ...(nomeDono === id ? [['DEL', 'nome:' + x.nome]] : []));
       return fala(res, 200, { ok: true });
     }
 

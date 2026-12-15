@@ -359,7 +359,7 @@ body.hint-types .types button{animation:pingT .8s ease-out 3;animation-delay:cal
   <li>Os nomes ficam esmaecidos em repouso e aparecem ao redor do cursor ou do dedo. O nome do módulo aparece quando o cursor entra na ilha.</li>
   <li>Os fios de afinidade engrossam perto do cursor e afinam à medida que ele se afasta.</li>
   <li>As teclas + e − aproximam e afastam a rede.</li>
-  <li>O botão + no canto inferior esquerdo abre a inscrição. O artista se lança na rede, que encontra sua ilha e suas afinidades; a inscrição fica no mapa por 3 meses e sai sozinha ao fim do prazo. Um mesmo computador pode inscrever mais de um artista.</li>
+  <li>O botão + no canto inferior esquerdo abre a inscrição. O artista se lança na rede, que encontra sua ilha e suas afinidades; a inscrição fica no mapa por 3 meses e sai sozinha ao fim do prazo; a curadoria pode renová-la por mais 3 meses. Um mesmo computador pode inscrever mais de um artista.</li>
   <li>As ilhas se movem sozinhas. Os fios de afinidade ligam e tensionam esse movimento: ilhas conectadas puxam umas às outras. Desligar um tipo de afinidade na legenda solta essa tensão.</li>
   <li>Ao incluir um artista, a rede sugere a ilha onde ele se encaixa, ou a ponte entre ilhas, e as afinidades que emergem dos padrões das conexões existentes; as afinidades sugeridas aparecem marcadas como tal.</li>
  </ul>
@@ -810,7 +810,7 @@ const NV={res:null,
   $('#nvRes').innerHTML=`<h3>Onde você se encaixa</h3><p class="hint">${esc(sug)} Marque mais de um módulo para criar uma ponte entre ilhas.</p>
   ${r.mods.slice().sort((p,q)=>p.m.n-q.m.n).map(x=>`<label class="nv-mod" style="--c:var(--m${x.m.n})"><input type="checkbox" data-nvm="${x.m.n}" ${x.pick?'checked':''}><span class="nm">${esc(x.m.nome)}</span><span class="pc">${Math.round(x.share*100)}%</span><span class="nv-bar"><i style="width:${Math.round(x.s/mxs*100)}%"></i></span></label>${x.terms.length&&x.s>0?`<p class="nv-note" style="margin:-4px 0 6px 30px">${esc(x.terms.join(', '))}</p>`:''}`).join('')}
   <h3>Afinidades emergentes</h3>${r.aff.length?`<p class="hint">Calculadas a partir dos termos que já ligam artistas na rede. Ajuste o tipo e a justificativa antes de se lançar.</p><ul class="nv-aff">${r.aff.map((x,i)=>`<li style="--c:var(--m${x.nd.mods[0]})"><input type="checkbox" id="nva${i}" data-nva="${i}" ${x.on?'checked':''}><label for="nva${i}" class="who">${esc(x.nd.a.nome)}</label><select data-nvt="${i}" aria-label="Tipo da afinidade com ${esc(x.nd.a.nome)}">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${k===x.t?'selected':''}>${v.n}</option>`).join('')}</select><span class="why">${esc(x.why)}</span><span class="nv-bar" style="grid-column:2/-1"><i style="width:${Math.round(x.s2/r.mx*100)}%"></i></span><textarea data-nvj="${i}" aria-label="Justificativa da afinidade com ${esc(x.nd.a.nome)}">${esc(x.j)}</textarea></li>`).join('')}</ul>`:'<p class="hint">Nenhuma afinidade com força suficiente. Você entra na ilha sem conexões por enquanto.</p>'}
-  <p class="nv-note">Sua inscrição fica na rede por 3 meses e sai sozinha ao fim do prazo.</p>`;
+  <p class="nv-note">Sua inscrição fica na rede por 3 meses e sai sozinha ao fim do prazo. Depois disso, a curadoria pode renová-la.</p>`;
   $('#nvAct').hidden=false;this.sync()},
  sync(){$('#nvAdd').disabled=!document.querySelector('#nvRes [data-nvm]:checked')},
  uid(nome){const b='n-'+(EMERGE.norm(nome).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'artista');let id=b,i=2;while(byId[id]||ME.insc.some(y=>y.a.id===id))id=b+'-'+i++;return id},
