@@ -2665,9 +2665,9 @@
    ],
    "tipo": "artista",
    "origem": "Brasil",
-   "obra": "Volátil",
-   "ano": "1980-1994",
-   "ctx": "Um dos nomes centrais da arte conceitual brasileira, Cildo Meireles cria situações que mobilizam todos os sentidos. Em Volátil, o visitante caminha descalço sobre talco, em um ambiente com cheiro de gás e uma única vela acesa, em uma experiência de tensão e alerta.",
+   "obra": "Babel",
+   "ano": "2001",
+   "ctx": "Um dos nomes centrais da arte conceitual brasileira, Cildo Meireles cria situações que mobilizam todos os sentidos. Em Babel, centenas de rádios analógicos usados formam uma torre circular: os grandes aparelhos a válvula dos anos 1920 ficam na base e os pequenos rádios de produção em massa, no topo, o que acentua a altura da torre. Cada rádio está sintonizado numa estação diferente, no volume mínimo em que ainda se ouve, e o conjunto produz uma cacofonia baixa e contínua, sempre diferente a cada visita. O artista chama a obra de \"torre da incompreensão\", em referência ao mito bíblico da Torre de Babel. A obra pertence à coleção da Tate e está exposta na Tate Modern, em Londres.",
    "critica": {
     "texto": "Ao comentar a instalação Cruzeiro do Sul, o crítico britânico Guy Brett observou que o espaço que apequena o objeto é também o que cria sua potência. A observação foi retomada pelo próprio artista em entrevista a Frederico Morais publicada pela revista Tate Etc. em 2008, ano de sua retrospectiva na Tate Modern, e ajuda a ler o modo como sua obra faz do ambiente e da escala parte do trabalho.",
     "autor": "Guy Brett, citado em entrevista de Cildo Meireles a Frederico Morais",
@@ -2681,46 +2681,54 @@
      }
     ]
    },
-   "prob": "A percepção como risco: a obra trabalha com o medo, a iminência e o corpo inteiro do visitante como receptor.",
+   "prob": "O excesso de informação como ruído: quanto mais vozes transmitem ao mesmo tempo, menos se compreende. A torre retoma o mito de Babel para pensar a comunicação de massa e o fracasso da escuta.",
    "q": [
-    "percepção",
-    "corpo",
-    "risco",
-    "espaço"
+    "comunicação",
+    "ruído",
+    "excesso de informação",
+    "escuta",
+    "escala",
+    "mídia"
    ],
    "tec": [
-    "instalação",
-    "materiais sensoriais (talco, odor, luz)"
+    "instalação sonora",
+    "cerca de 800 rádios analógicos",
+    "luz e som"
    ],
    "premios": [],
    "fontes": [
     {
-     "t": "Wikipedia",
-     "u": "https://pt.wikipedia.org/wiki/Cildo_Meireles"
+     "t": "Tate Modern, Cildo Meireles: Babel (sala da coleção)",
+     "u": "https://www.tate.org.uk/visit/tate-modern/display/media-networks/cildo-meireles"
     },
     {
-     "t": "Babel (2001), Tate Modern",
+     "t": "The Art Newspaper, Tate takes new collecting tack with Tower of Babel (2016)",
+     "u": "https://www.theartnewspaper.com/2016/06/01/tate-takes-new-collecting-tack-with-tower-of-babel"
+    },
+    {
+     "t": "Babel (2001), Tate Modern (vídeo)",
      "u": "https://www.youtube.com/watch?v=AIyLRhX7hNA"
+    },
+    {
+     "t": "Wikipedia",
+     "u": "https://pt.wikipedia.org/wiki/Cildo_Meireles"
     }
    ],
    "ref": [
     "EBAT, ementa Mód. 3 (AT6)"
    ],
    "video": {
-    "u": "https://www.youtube.com/watch?v=ZS-Nt2y3S4U",
-    "t": "Instalação Rio oir, Itaú Cultural (2011)"
+    "u": "https://www.youtube.com/watch?v=pYlRn64Cj4I",
+    "t": "Babel (2001), de Cildo Meireles"
    },
-   "pesquisa": "2026-11-26",
+   "pesquisa": "2026-12-15",
    "redes": [
     {
      "t": "@cildo.meireles",
      "u": "https://www.instagram.com/cildo.meireles/"
     }
    ],
-   "img": {
-    "titulo": "Babel",
-    "ano": "2001"
-   }
+   "img": {}
   },
   {
    "id": "david-byrne",
@@ -5025,15 +5033,9 @@
   },
   {
    "a": "cildo-meireles",
-   "b": "james-turrell",
-   "tipo": "conceitual",
-   "j": "Ambientes que fazem da percepção do visitante a própria obra."
-  },
-  {
-   "a": "cildo-meireles",
    "b": "regina-silveira",
    "tipo": "conceitual",
-   "j": "Arte conceitual brasileira; percepção, ilusão e espaço."
+   "j": "Arte conceitual brasileira; escala e percepção do espaço como matéria da obra."
   },
   {
    "a": "regina-silveira",
@@ -5412,6 +5414,24 @@
    "b": "sasa-spacal",
    "tipo": "conceitual",
    "j": "Interdependência entre humanos, plantas e fungos tornada perceptível por tecnologia."
+  },
+  {
+   "a": "cildo-meireles",
+   "b": "alvin-lucier",
+   "tipo": "conceitual",
+   "j": "A fala que se dissolve em ruído: a escuta como lugar onde a comunicação se desfaz."
+  },
+  {
+   "a": "cildo-meireles",
+   "b": "nam-june-paik",
+   "tipo": "estetica",
+   "j": "Obras feitas do acúmulo de aparelhos de mídia: rádios empilhados em torre, televisores reunidos em mapa."
+  },
+  {
+   "a": "cildo-meireles",
+   "b": "ryoji-ikeda",
+   "tipo": "conceitual",
+   "j": "O excesso de informação transformado em experiência sensorial."
   }
  ]
 }

@@ -231,7 +231,7 @@ body.intro .mast,body.intro .tools,body.intro .types,body.intro .zoom,body.intro
 /* dica dos tipos de afinidade */
 #dicaTipos{position:fixed;z-index:5;max-width:min(300px,80vw);padding:9px 13px;border-radius:12px;font-size:14px;line-height:1.35;color:var(--bg);background:var(--ink);opacity:0;transform:translateY(-4px);transition:opacity .35s,transform .35s;pointer-events:none}
 #dicaTipos.on{opacity:1;transform:none}
-#dicaTipos.sai{opacity:0;transform:translateY(-10px);transition:opacity 2.6s cubic-bezier(.5,0,.75,1),transform 2.6s ease-in}
+#dicaTipos.sai{opacity:0;transform:translateY(-6px);transition:opacity .9s ease,transform .9s ease}
 #dicaTipos.fim{display:none}
 #dicaTipos::before{content:"";position:absolute;top:-6px;right:var(--ax,40px);border:6px solid transparent;border-top:0;border-bottom-color:var(--ink)}
 body.hint-types .types{opacity:1!important}
@@ -862,13 +862,13 @@ Promise.all([fetch('data/rede.json').then(r=>{if(!r.ok)throw new Error(r.status)
  ['pointermove','pointerdown','keydown','wheel','touchstart','scroll','input','focusin'].forEach(e=>addEventListener(e,act,{passive:true,capture:true}));
  document.addEventListener('visibilitychange',()=>{act();if(!introOn&&document.visibilityState==='hidden')save()});addEventListener('focus',act);addEventListener('blur',act);addEventListener('pagehide',()=>{if(!introOn)save()});
  const uiWake=()=>{window.__uiHold=Date.now()+4100;document.body.classList.remove('ui-off');clearTimeout(wakeT);wakeT=setTimeout(()=>document.body.classList.add('ui-off'),4200)};
- let dicaT=0,dicaT2=0;const DK='cartografia-dica-vista';const fimDica=()=>{clearTimeout(dicaT);clearTimeout(dicaT2);document.body.classList.remove('hint-types');dica.classList.remove('on','sai');dica.classList.add('fim')};
- const mostraDica=()=>{const tp=$('#types');if(!tp||dica.classList.contains('fim'))return;try{if(localStorage.getItem(DK))return;localStorage.setItem(DK,'1')}catch(e){}tp.querySelectorAll('button').forEach((b,i)=>b.style.setProperty('--i',i));
+ let dicaT=0,dicaT2=0;const fimDica=suave=>{if(!dica.classList.contains('on'))return;clearTimeout(dicaT);clearTimeout(dicaT2);document.body.classList.remove('hint-types');const fecha=()=>{dica.classList.remove('on','sai');dica.classList.add('fim')};if(suave===true){dica.classList.add('sai');dicaT2=setTimeout(fecha,950)}else fecha()};
+ const mostraDica=()=>{const tp=$('#types');if(!tp||introOn)return;dica.classList.remove('fim','sai');tp.querySelectorAll('button').forEach((b,i)=>b.style.setProperty('--i',i));
   dica.textContent=matchMedia('(hover:hover)').matches?'Clique em técnica, conceitual ou estética para ligar e desligar cada tipo de afinidade.':'Toque em técnica, conceitual ou estética para ligar e desligar cada tipo de afinidade.';
   const r=tp.getBoundingClientRect(),dw=Math.min(300,innerWidth*.8),dir=r.left+r.width/2>innerWidth/2;dica.style.top=(r.bottom+10)+'px';
   if(dir){dica.style.right=(innerWidth-r.right)+'px';dica.style.left='auto';dica.style.setProperty('--ax',Math.min(dw-30,r.width/2-6)+'px')}else{dica.style.left=r.left+'px';dica.style.right='auto';dica.style.setProperty('--ax',(dw-Math.min(dw-30,r.width/2))+'px')}
-  document.body.classList.add('hint-types');dica.classList.add('on');clearTimeout(dicaT);dicaT2=setTimeout(()=>dica.classList.add('sai'),400);dicaT=setTimeout(fimDica,3000)};
- $('#types').addEventListener('click',fimDica);
+  document.body.classList.add('hint-types');dica.classList.add('on');clearTimeout(dicaT);clearTimeout(dicaT2);dicaT=setTimeout(()=>fimDica(true),5000)};
+ $('#types').addEventListener('click',()=>fimDica(true));$('.tools').addEventListener('click',()=>fimDica(true));
  const iniciar=()=>{if(!introOn)return;introOn=false;intro.classList.add('off');document.body.classList.remove('intro');stopTick();act();save();saved=Date.now();uiWake();if(fitted&&!sel&&!selMod)fitAll();setTimeout(mostraDica,1100)};
  btn.addEventListener('click',iniciar);
  const voltar=()=>{if(introOn)return;fimDica();tip(null);closeDrawers();if(selEdge)closeEdge();if(sel)closePanel();if(selMod)toggleMod(selMod);
@@ -877,7 +877,7 @@ Promise.all([fetch('data/rede.json').then(r=>{if(!r.ok)throw new Error(r.status)
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);if(fitted)fitAll();
   try{localStorage.removeItem(KEY)}catch(e){}introOn=true;document.body.classList.add('intro');intro.classList.remove('off');fix();play()};
  setInterval(()=>{if(introOn)return;if(document.hidden||!document.hasFocus()){last=Date.now();return}if(Date.now()-last>IDLE)voltar()},5000);
- let pula=!!location.hash.slice(1);try{const v=+localStorage.getItem(KEY);if(v&&Date.now()-v<IDLE)pula=true}catch(e){}
+ let pula=!!location.hash.slice(1);
  if(pula){introOn=false;intro.classList.add('off');document.body.classList.remove('intro');saved=Date.now();save()}else{(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{fix();play()})}
  addEventListener('resize',()=>{if(introOn)fix()});
  window.__intro={voltar,iniciar}})();
