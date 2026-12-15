@@ -3,11 +3,7 @@
   "estado": "manual"
  },
  "alvin-lucier": {
-  "estado": "erro",
-  "falhas": [
-   "https://en.wikipedia.org/wiki/I_Am_Sitting_in_a_Room: ValueError: nenhuma imagem grande o bastante na página",
-   "http://www.alvin-lucier-film.com/lucier.html: ValueError: nenhuma imagem grande o bastante na página"
-  ]
+  "estado": "manual"
  },
  "anaisa-franco": {
   "estado": "mantida",
@@ -21,11 +17,7 @@
   "estado": "manual"
  },
  "andry-dedouze": {
-  "estado": "erro",
-  "falhas": [
-   "https://80.lv/articles/traditional-paintings-meet-3d-animation-in-dedouze-s-new-masterpiece: ValueError: nenhuma imagem grande o bastante na página",
-   "https://dedouze.com/: ValueError: nenhuma imagem grande o bastante na página"
-  ]
+  "estado": "manual"
  },
  "anna-ridler": {
   "estado": "mantida",
@@ -68,8 +60,7 @@
   "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Urban_Light_assemblage_sculpture_by_Chris_Burden.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
  },
  "cildo-meireles": {
-  "estado": "sem-fonte",
-  "nota": "Imagem descartada na conferência: outra obra do Inhotim, não Volátil"
+  "estado": "manual"
  },
  "dan-flavin": {
   "estado": "mantida",
@@ -146,8 +137,7 @@
   "url": "https://www.jeffreyshawcompendium.com/wp-content/uploads/2015/03/js44w1989LegibCit1_k000_r_cdn.jpg"
  },
  "jennifer-steinkamp": {
-  "estado": "sem-fonte",
-  "nota": "museu e imprensa bloqueiam o download"
+  "estado": "manual"
  },
  "jenny-holzer": {
   "estado": "mantida",
@@ -228,8 +218,7 @@
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960"
  },
  "nonotak": {
-  "estado": "sem-fonte",
-  "nota": "a imagem encontrada é de outra instalação do estúdio"
+  "estado": "manual"
  },
  "paketa": {
   "estado": "manual"
@@ -247,8 +236,7 @@
   "url": "https://quayola.com/wp-content/uploads/2019/03/Quayola_Strata-4-1-rotated.jpg"
  },
  "rafael-lozano-hemmer": {
-  "estado": "sem-fonte",
-  "nota": "sem imagem pública aberta de Pulse Room"
+  "estado": "manual"
  },
  "random-international": {
   "estado": "mantida",
@@ -274,11 +262,7 @@
   "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg"
  },
  "ryota-kuwakubo": {
-  "estado": "erro",
-  "falhas": [
-   "https://www.bunka.go.jp/j-mediaarts-festival/en/art/single/the-tenth-sentiment/: ValueError: nenhuma imagem grande o bastante na página",
-   "https://www.bunka.go.jp/j-mediaarts-festival/en/art/single/the-tenth-sentiment/: ValueError: nenhuma imagem grande o bastante na página"
-  ]
+  "estado": "manual"
  },
  "sasa-spacal": {
   "estado": "mantida",
@@ -336,8 +320,7 @@
   "estado": "manual"
  },
  "yayoi-kusama": {
-  "estado": "sem-fonte",
-  "nota": "o Wikimedia só trouxe a Obliteration Room"
+  "estado": "manual"
  },
  "zach-lieberman": {
   "estado": "mantida",

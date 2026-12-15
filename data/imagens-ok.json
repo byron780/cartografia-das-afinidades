@@ -7,6 +7,14 @@
   "src": "img/agnus-valente.jpg",
   "w": 580
  },
+ "alvin-lucier": {
+  "fonte": "",
+  "h": 378,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/alvin-lucier.jpg",
+  "w": 525
+ },
  "anaisa-franco": {
   "chave": "895eb58b0c9e",
   "fonte": "https://highlike.org/?p=87445",
@@ -33,6 +41,14 @@
   "leg": "Imagem: enviada pela curadoria",
   "manual": true,
   "src": "img/andrew-adamatzky.jpg",
+  "w": 1600
+ },
+ "andry-dedouze": {
+  "fonte": "",
+  "h": 1167,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/andry-dedouze.jpg",
   "w": 1600
  },
  "anna-ridler": {
@@ -134,6 +150,14 @@
   "src": "img/chris-burden.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/en/e/e4/Urban_Light_assemblage_sculpture_by_Chris_Burden.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
   "w": 273
+ },
+ "cildo-meireles": {
+  "fonte": "",
+  "h": 1600,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/cildo-meireles.jpg",
+  "w": 1067
  },
  "dan-flavin": {
   "chave": "009f44632b3b",
@@ -322,6 +346,14 @@
   "src": "img/jeffrey-shaw.jpg",
   "url": "https://www.jeffreyshawcompendium.com/wp-content/uploads/2015/03/js44w1989LegibCit1_k000_r_cdn.jpg",
   "w": 1280
+ },
+ "jennifer-steinkamp": {
+  "fonte": "",
+  "h": 330,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/jennifer-steinkamp.jpg",
+  "w": 580
  },
  "jenny-holzer": {
   "chave": "2821d1d9ab6a",
@@ -519,6 +551,14 @@
   "url": "https://ids.si.edu/ids/deliveryService?id=SAAM-2002.23_1&max=960",
   "w": 960
  },
+ "nonotak": {
+  "fonte": "",
+  "h": 893,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/nonotak.jpg",
+  "w": 1340
+ },
  "paketa": {
   "fonte": "",
   "h": 900,
@@ -556,6 +596,14 @@
   "src": "img/quayola.jpg",
   "url": "https://quayola.com/wp-content/uploads/2019/03/Quayola_Strata-4-1-rotated.jpg",
   "w": 1600
+ },
+ "rafael-lozano-hemmer": {
+  "fonte": "",
+  "h": 451,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/rafael-lozano-hemmer.jpg",
+  "w": 602
  },
  "random-international": {
   "chave": "72997e67cc29",
@@ -614,6 +662,14 @@
   "src": "img/ryoji-ikeda.jpg",
   "url": "https://www.ryojiikeda.com/media/work/test_pattern_n15.jpg",
   "w": 800
+ },
+ "ryota-kuwakubo": {
+  "fonte": "",
+  "h": 387,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/ryota-kuwakubo.jpg",
+  "w": 516
  },
  "sasa-spacal": {
   "chave": "f0cbe27be767",
@@ -755,6 +811,14 @@
   "src": "img/vamoss.jpg",
   "w": 1280
  },
+ "yayoi-kusama": {
+  "fonte": "",
+  "h": 387,
+  "leg": "Imagem: enviada pela curadoria",
+  "manual": true,
+  "src": "img/yayoi-kusama.jpg",
+  "w": 516
+ },
  "zach-lieberman": {
   "chave": "2b8ef0678977",
   "fonte": "https://artthescience.com/magazine/?p=8490",
@@ -764,69 +828,5 @@
   "src": "img/zach-lieberman.jpg",
   "url": "https://artthescience.com/magazine/wp-content/uploads/2020/03/FutureSketches-208-8757-ClarissaVillondo.jpg",
   "w": 1200
- },
- "alvin-lucier": {
-  "src": "img/alvin-lucier.jpg",
-  "leg": "Imagem: enviada pela curadoria",
-  "fonte": "",
-  "w": 525,
-  "h": 378,
-  "manual": true
- },
- "andry-dedouze": {
-  "src": "img/andry-dedouze.jpg",
-  "leg": "Imagem: enviada pela curadoria",
-  "fonte": "",
-  "w": 1600,
-  "h": 1167,
-  "manual": true
- },
- "cildo-meireles": {
-  "src": "img/cildo-meireles.jpg",
-  "leg": "Imagem: enviada pela curadoria",
-  "fonte": "",
-  "w": 1067,
-  "h": 1600,
-  "manual": true
- },
- "jennifer-steinkamp": {
-  "src": "img/jennifer-steinkamp.jpg",
-  "leg": "Imagem: enviada pela curadoria",
-  "fonte": "",
-  "w": 580,
-  "h": 330,
-  "manual": true
- },
- "nonotak": {
-  "src": "img/nonotak.jpg",
-  "leg": "Imagem: enviada pela curadoria",
-  "fonte": "",
-  "w": 1340,
-  "h": 893,
-  "manual": true
- },
- "rafael-lozano-hemmer": {
-  "src": "img/rafael-lozano-hemmer.jpg",
-  "leg": "Imagem: enviada pela curadoria",
-  "fonte": "",
-  "w": 602,
-  "h": 451,
-  "manual": true
- },
- "ryota-kuwakubo": {
-  "src": "img/ryota-kuwakubo.jpg",
-  "leg": "Imagem: enviada pela curadoria",
-  "fonte": "",
-  "w": 516,
-  "h": 387,
-  "manual": true
- },
- "yayoi-kusama": {
-  "src": "img/yayoi-kusama.jpg",
-  "leg": "Imagem: enviada pela curadoria",
-  "fonte": "",
-  "w": 516,
-  "h": 387,
-  "manual": true
  }
 }
