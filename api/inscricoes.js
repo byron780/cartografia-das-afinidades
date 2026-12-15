@@ -1,10 +1,10 @@
 // Inscrições da Cartografia de Afinidades (função da Vercel).
-// GET    lista as inscrições que estão no mapa
-// POST   cria uma inscrição: fica 3 meses no mapa e depois sai sozinha
+// GET    lista as inscrições que estão no mapa e o histórico de quem já se lançou na rede
+// POST   cria uma inscrição: fica 3 meses no mapa e depois sai sozinha, sem renovação
 // DELETE retira a inscrição (?id=...; cabeçalho X-Token com o código recebido ao se inscrever)
 //
-// Depois dos 3 meses o registro não é apagado na hora: fica guardado por mais 4 meses
-// para que a curadoria possa renová-lo pela página /admin. Se ninguém renovar, some.
+// Histórico: cada inscrição deixa um resumo permanente (nome, módulos, obra, origem, datas)
+// no hash "historico", para análise futura. Quem sai da rede por conta própria sai também do histórico.
 //
 // Contra repetição: o mesmo nome não entra duas vezes enquanto está no mapa, um campo
 // invisível barra robôs e há um teto de 100 inscrições por dia na rede toda.
@@ -12,7 +12,7 @@
 
 const crypto = require('crypto');
 const REDE = require('../data/rede.json');
-const { redis, configurado, PRAZO, ESPERA, TETO_DIA, hash, norm, fala, corpo, todos } = require('./_comum');
+const { redis, configurado, PRAZO, TETO_DIA, hash, norm, fala, corpo, todos } = require('./_comum');
 
 const NMODS = REDE.modulos.length;
 const BASE_IDS = new Set(REDE.artistas.map(a => a.id));
@@ -54,10 +54,19 @@ async function lista() {
   return (await todos()).filter(x => x.ativa).map(x => ({ a: x.a, conns: x.conns, criado: x.criado, expira: x.expira }));
 }
 
+async function historico() {
+  const vals = await redis(['HVALS', 'historico']);
+  const out = [];
+  for (const v of vals || []) { try { out.push(JSON.parse(v)); } catch (e) { /* ignora */ } }
+  return out.sort((p, q) => q.criado - p.criado);
+}
+
+const resumo = (a, criado, expira) => ({ id: a.id, nome: a.nome, mod: a.mod, tipo: a.tipo, obra: a.obra, ano: a.ano, origem: a.origem, criado, expira });
+
 module.exports = async (req, res) => {
   if (!configurado) return fala(res, 503, { erro: 'nao-configurado', mensagem: 'As inscrições ainda não estão abertas.' });
   try {
-    if (req.method === 'GET') return fala(res, 200, { itens: await lista() });
+    if (req.method === 'GET') { const [itens, hist] = await Promise.all([lista(), historico()]); return fala(res, 200, { itens, historico: hist }); }
 
     if (req.method === 'POST') {
       const body = corpo(req);
@@ -77,10 +86,10 @@ module.exports = async (req, res) => {
       const conns = (Array.isArray(body.conns) ? body.conns : []).map(c => limpaC({ ...c, a: id }, id)).filter(Boolean).slice(0, 8);
       const token = crypto.randomBytes(24).toString('hex');
       const criado = Date.now(), expira = criado + PRAZO;
-      const reg = JSON.stringify({ a, conns, criado, expira, renov: 0, nome: n, tok: hash('tok|' + token) });
+      const reg = JSON.stringify({ a, conns, criado, expira, nome: n, tok: hash('tok|' + token) });
       const ok = await redis(['SET', 'nome:' + n, id, 'PX', String(PRAZO), 'NX']);
       if (ok !== 'OK') return fala(res, 409, { erro: 'nome', mensagem: 'Este nome já está na rede.' });
-      await redis(['SET', 'insc:' + id, reg, 'PX', String(PRAZO + ESPERA)], ['ZADD', 'inscs', String(expira), id],
+      await redis(['SET', 'insc:' + id, reg, 'PX', String(PRAZO)], ['ZADD', 'inscs', String(expira), id], ['HSET', 'historico', id, JSON.stringify(resumo(a, criado, expira))],
         ['INCR', 'teto:' + hoje], ['EXPIRE', 'teto:' + hoje, String(2 * 86400)]);
       return fala(res, 201, { id, token, expira });
     }
@@ -94,7 +103,7 @@ module.exports = async (req, res) => {
       const x = JSON.parse(v);
       if (x.tok !== hash('tok|' + tok)) return fala(res, 403, { erro: 'token' });
       const nomeDono = await redis(['GET', 'nome:' + x.nome]);
-      await redis(['DEL', 'insc:' + id], ['ZREM', 'inscs', id], ...(nomeDono === id ? [['DEL', 'nome:' + x.nome]] : []));
+      await redis(['DEL', 'insc:' + id], ['ZREM', 'inscs', id], ['HDEL', 'historico', id], ...(nomeDono === id ? [['DEL', 'nome:' + x.nome]] : []));
       return fala(res, 200, { ok: true });
     }
 

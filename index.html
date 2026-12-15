@@ -117,6 +117,11 @@ figcaption i{color:var(--ink);font-style:italic}
 #list{list-style:none;padding:0;margin:12px 0 0}
 #list button{width:100%;text-align:left;min-height:44px;display:flex;align-items:center;gap:10px;padding:6px 4px;border-bottom:1px solid var(--hair);font-size:16px}
 #list button:hover{background:color-mix(in srgb,var(--ink) 4%,var(--bg))}
+#histBox{margin-top:28px}#histBox h3{margin:0 0 4px}
+#hist{list-style:none;padding:0;margin:10px 0 0}
+#hist li>button,#hist li>div{width:100%;text-align:left;display:grid;grid-template-columns:auto 1fr;column-gap:10px;padding:8px 4px;border-bottom:1px solid var(--hair);font-size:16px}
+#hist li>button:hover{background:color-mix(in srgb,var(--ink) 4%,var(--bg))}
+#hist .dots{grid-row:1/span 2;align-self:center}#hist small{grid-column:2;font-size:13px;color:var(--mute)}#hist .fora{color:var(--mute)}
 .dots{display:flex;gap:3px;flex:none}.dots i{width:7px;height:7px;border-radius:50%;background:var(--c)}
 .key{display:grid;grid-template-columns:34px 1fr;gap:6px 10px;align-items:center;font-size:15px}
 .key svg{width:34px;height:8px;overflow:visible}
@@ -277,6 +282,11 @@ body.hint-types .types button{animation:pingT .8s ease-out 3;animation-delay:cal
  <label class="sr" for="q">Buscar artista</label>
  <input id="q" type="search" placeholder="Buscar artista, técnica ou questão" autocomplete="off">
  <ul id="list"></ul>
+ <div id="histBox" hidden>
+  <h3 id="histT">Artistas que se lançaram na rede</h3>
+  <p class="hint">Registro de todos que se inscreveram pela própria rede, guardado para análise futura. Cada inscrição fica 3 meses no mapa e depois sai sozinha; o registro permanece aqui.</p>
+  <ul id="hist"></ul>
+ </div>
 </section>
 <section class="drawer" id="ajustes" aria-label="Ajustes da rede">
  <button class="x" data-close="ajustes" aria-label="Fechar">&times;</button>
@@ -359,7 +369,7 @@ body.hint-types .types button{animation:pingT .8s ease-out 3;animation-delay:cal
   <li>Os nomes ficam esmaecidos em repouso e aparecem ao redor do cursor ou do dedo. O nome do módulo aparece quando o cursor entra na ilha.</li>
   <li>Os fios de afinidade engrossam perto do cursor e afinam à medida que ele se afasta.</li>
   <li>As teclas + e − aproximam e afastam a rede.</li>
-  <li>O botão + no canto inferior esquerdo abre a inscrição. O artista se lança na rede, que encontra sua ilha e suas afinidades; a inscrição fica no mapa por 3 meses e sai sozinha ao fim do prazo; a curadoria pode renová-la por mais 3 meses. Um mesmo computador pode inscrever mais de um artista.</li>
+  <li>O botão + no canto inferior esquerdo abre a inscrição. O artista se lança na rede, que encontra sua ilha e suas afinidades; a inscrição fica no mapa por 3 meses e sai sozinha ao fim do prazo, mas o nome continua registrado na lista do Índice. Um mesmo computador pode inscrever mais de um artista.</li>
   <li>As ilhas se movem sozinhas. Os fios de afinidade ligam e tensionam esse movimento: ilhas conectadas puxam umas às outras. Desligar um tipo de afinidade na legenda solta essa tensão.</li>
   <li>Ao incluir um artista, a rede sugere a ilha onde ele se encaixa, ou a ponte entre ilhas, e as afinidades que emergem dos padrões das conexões existentes; as afinidades sugeridas aparecem marcadas como tal.</li>
  </ul>
@@ -645,7 +655,13 @@ function placeholder(c,n){const r=rng(n.id),w=c.clientWidth||400,h=w*.75;c.width
 function renderIndex(f){const s=(f||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');const hay=a=>[a.nome,a.obra,...(a.tec||[]),...(a.q||[])].join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
  const L=N.filter(n=>!s||hay(n.a).includes(s)).sort((a,b)=>a.a.nome.localeCompare(b.a.nome,'pt'));
  $('#list').innerHTML=L.length?L.map(n=>`<li><button data-go="${esc(n.id)}"><span class="dots">${n.mods.map(m=>`<i style="--c:var(--m${m})"></i>`).join('')}</span>${esc(n.a.nome)}</button></li>`).join(''):'<li class="pend" style="padding:12px 0">Nada encontrado.</li>'}
-$('#q').addEventListener('input',e=>renderIndex(e.target.value));
+function renderHist(f){const box=$('#histBox');if(!box)return;const s=(f||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),now=Date.now();
+ const H=(ME.hist||[]).filter(h=>h&&h.nome&&(!s||[h.nome,h.obra,h.origem].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').includes(s)));
+ box.hidden=!(ME.hist||[]).length;$('#histT').textContent=`Artistas que se lançaram na rede (${(ME.hist||[]).length})`;
+ $('#hist').innerHTML=H.length?H.map(h=>{const no=h.expira>now&&byId[h.id],dots=`<span class="dots">${(h.mod||[]).map(m=>`<i style="--c:var(--m${+m})"></i>`).join('')}</span>`,
+  info=`Inscrição em ${fmtD(h.criado)}. ${h.expira>now?`No mapa até ${fmtD(h.expira)}.`:`Saiu do mapa em ${fmtD(h.expira)}.`}${h.obra?` Obra: ${esc(h.obra)}.`:''}`;
+  return no?`<li><button data-go="${esc(h.id)}">${dots}<span>${esc(h.nome)}</span><small>${info}</small></button></li>`:`<li><div>${dots}<span class="fora">${esc(h.nome)}</span><small>${info}</small></div></li>`}).join(''):'<li class="pend" style="padding:12px 0">Nada encontrado.</li>'}
+$('#q').addEventListener('input',e=>{renderIndex(e.target.value);renderHist(e.target.value)});
 const dashSvg=t=>`<svg viewBox="0 0 34 8"><path d="M1 4 Q17 -2 33 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="${TYPES[t].d.join(' ')}"/></svg>`;
 
 function build(d){DATA=d;MODS=d.modulos.map(m=>({...m,nodes:[],count:0}));
@@ -732,7 +748,7 @@ const DAY=864e5,PRAZO=90,LIM={n:30,dias:7},STATIC=!window.claude,SITE_URL=STATIC
 const fmtD=ms=>ms?new Date(ms).toLocaleDateString('pt-BR'):'';
 const toUrl=u=>{u=String(u||'').trim();if(!u)return'';const h=u.match(/^@([A-Za-z0-9._]{1,30})$/);if(h)return'https://www.instagram.com/'+h[1]+'/';if(/^http:\/\//i.test(u))u='https://'+u.slice(7);if(!/^https:\/\//i.test(u))u='https://'+u.replace(/^\/+/,'');return /^https:\/\/[^\s<>"']+\.[^\s<>"']+$/i.test(u)?u.slice(0,500):''};
 const labU=u=>{let m=u.match(/^https?:\/\/(www\.)?instagram\.com\/p\//);if(m)return'Publicação da obra no Instagram';m=u.match(/^https?:\/\/(www\.)?instagram\.com\/([^/?#]+)/);if(m)return'@'+m[2];if(/facebook\.com/.test(u))return'Facebook';m=u.match(/^https?:\/\/(www\.)?(x|twitter)\.com\/([^/?#]+)/);if(m)return'X (@'+m[3]+')';return u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0]};
-const ME={uid:null,canWrite:null,dl:null,mine:null,mineList:[],insc:[]};
+const ME={uid:null,canWrite:null,dl:null,mine:null,mineList:[],insc:[],hist:[]};
 const TKEY='cartografia-inscricao';
 const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:null,ins:null},
  clean(a){if(!a||typeof a!=='object')return null;const S=(x,l=600)=>String(x??'').trim().slice(0,l),H=u=>/^https:\/\//i.test(String(u||''))?S(u,500):'',L=(x,l)=>Array.isArray(x)?x.map(y=>S(y,l)).filter(Boolean).slice(0,30):[];
@@ -759,7 +775,8 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:nul
   db.collection('inscricoes').onSnapshot(s=>{this.raw.ins=s.docs.map(d=>({...d.data(),_id:d.id}));go()},fail)},
  async poll(){let j=null;try{const r=await fetch('/api/inscricoes',{cache:'no-store'});if(r.ok)j=await r.json();else if(r.status===503)this.mode='off'}catch(e){}
   if(!j||!Array.isArray(j.itens)){if(this.mode!=='api'||!this.ready){this.mode='off';this.ready=true;NV.role()}return}
-  this.mode='api';this.raw={art:[],afi:[],ins:j.itens.map(x=>({...x,_id:x.a&&x.a.id}))};this.sync()},
+  this.mode='api';ME.hist=Array.isArray(j.historico)?j.historico.filter(h=>h&&typeof h==='object').map(h=>({id:String(h.id||''),nome:String(h.nome||'').slice(0,120),mod:Array.isArray(h.mod)?h.mod.map(Number).filter(m=>m>=1&&m<=MODS.length):[],obra:String(h.obra||'').slice(0,200),origem:String(h.origem||'').slice(0,80),criado:+h.criado||0,expira:+h.expira||0})):[];
+  this.raw={art:[],afi:[],ins:j.itens.map(x=>({...x,_id:x.a&&x.a.id}))};this.sync()},
  sync(){const now=Date.now(),r=this.raw,live=[],conns=[...(r.afi||[])],tks=this.tokens(),tkIds=new Set(tks.map(t=>t.id));ME.insc=[];ME.mine=null;ME.mineList=[];
   for(const d of r.art||[]){const a=this.clean(d.a);if(!a)continue;const ex=typeof d.expira==='number'?d.expira:null;a.novo={data:a.novo.data,expira:ex};if(!ex||ex>now)live.push(a)}
   const ids=new Set(live.map(a=>a.id));
@@ -770,7 +787,8 @@ const STORE={db:null,mode:'',ready:false,pending:new Set(),raw:{art:null,afi:nul
   for(const id of[...this.pending])if(ids.has(id))this.pending.delete(id);
   for(const n of N.slice())if((n.a.novo||n.a.prov)&&!ids.has(n.id)&&!this.pending.has(n.id))ungraft(n.id);
   for(const a of live){const n=byId[a.id];if(n){n.a.prov=a.prov;n.a.novo=a.novo;if(!a.prov)delete n.a.prov;if(!a.novo)delete n.a.novo}}
-  graft(live.filter(a=>!byId[a.id]),conns,this.ready);this.ready=true;NV.role();statLine();
+  if(this.mode==='db')ME.hist=ME.insc.map(x=>({id:x.a.id,nome:x.a.nome,mod:x.a.mod,obra:x.a.obra,origem:x.a.origem,criado:x.criado,expira:x.expira})).sort((p,q)=>q.criado-p.criado);
+  graft(live.filter(a=>!byId[a.id]),conns,this.ready);this.ready=true;NV.role();statLine();renderHist($('#q').value);
   const h=location.hash.slice(1);if(h&&byId[h]&&!sel)openArtist(h,true)},
  async inscrever(a,conns,hp){const now=Date.now();this.pending.add(a.id);
   if(this.mode==='db'){await this.db.collection('inscricoes').doc(ME.uid).set({a,conns,criado:now,expira:now+PRAZO*DAY});return{id:a.id,expira:now+PRAZO*DAY}}
@@ -810,7 +828,7 @@ const NV={res:null,
   $('#nvRes').innerHTML=`<h3>Onde você se encaixa</h3><p class="hint">${esc(sug)} Marque mais de um módulo para criar uma ponte entre ilhas.</p>
   ${r.mods.slice().sort((p,q)=>p.m.n-q.m.n).map(x=>`<label class="nv-mod" style="--c:var(--m${x.m.n})"><input type="checkbox" data-nvm="${x.m.n}" ${x.pick?'checked':''}><span class="nm">${esc(x.m.nome)}</span><span class="pc">${Math.round(x.share*100)}%</span><span class="nv-bar"><i style="width:${Math.round(x.s/mxs*100)}%"></i></span></label>${x.terms.length&&x.s>0?`<p class="nv-note" style="margin:-4px 0 6px 30px">${esc(x.terms.join(', '))}</p>`:''}`).join('')}
   <h3>Afinidades emergentes</h3>${r.aff.length?`<p class="hint">Calculadas a partir dos termos que já ligam artistas na rede. Ajuste o tipo e a justificativa antes de se lançar.</p><ul class="nv-aff">${r.aff.map((x,i)=>`<li style="--c:var(--m${x.nd.mods[0]})"><input type="checkbox" id="nva${i}" data-nva="${i}" ${x.on?'checked':''}><label for="nva${i}" class="who">${esc(x.nd.a.nome)}</label><select data-nvt="${i}" aria-label="Tipo da afinidade com ${esc(x.nd.a.nome)}">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}" ${k===x.t?'selected':''}>${v.n}</option>`).join('')}</select><span class="why">${esc(x.why)}</span><span class="nv-bar" style="grid-column:2/-1"><i style="width:${Math.round(x.s2/r.mx*100)}%"></i></span><textarea data-nvj="${i}" aria-label="Justificativa da afinidade com ${esc(x.nd.a.nome)}">${esc(x.j)}</textarea></li>`).join('')}</ul>`:'<p class="hint">Nenhuma afinidade com força suficiente. Você entra na ilha sem conexões por enquanto.</p>'}
-  <p class="nv-note">Sua inscrição fica na rede por 3 meses e sai sozinha ao fim do prazo. Depois disso, a curadoria pode renová-la.</p>`;
+  <p class="nv-note">Sua inscrição fica na rede por 3 meses e sai sozinha ao fim do prazo. Seu nome continua registrado na lista do Índice.</p>`;
   $('#nvAct').hidden=false;this.sync()},
  sync(){$('#nvAdd').disabled=!document.querySelector('#nvRes [data-nvm]:checked')},
  uid(nome){const b='n-'+(EMERGE.norm(nome).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'artista');let id=b,i=2;while(byId[id]||ME.insc.some(y=>y.a.id===id))id=b+'-'+i++;return id},

@@ -34,7 +34,6 @@ async function redis(...cmds) {
 
 const DIA = 864e5;
 const PRAZO = 90 * DIA;         // tempo no mapa
-const ESPERA = 120 * DIA;       // depois de vencer, o registro fica guardado para a curadoria renovar
 const TETO_DIA = 100;           // inscrições por dia na rede toda
 const SAL = process.env.INSCRICAO_SAL || 'cartografia-de-afinidades';
 const hash = s => crypto.createHash('sha256').update(SAL + '|' + s).digest('hex');
@@ -42,7 +41,7 @@ const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ
 const fala = (res, st, corpo) => { res.setHeader('Cache-Control', 'no-store'); res.status(st).json(corpo); };
 const corpo = req => (typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {}));
 
-// Todos os registros guardados (no mapa e vencidos à espera), já lidos.
+// Todos os registros que ainda estão guardados, já lidos.
 async function todos() {
   const agora = Date.now();
   const ids = await redis(['ZRANGE', 'inscs', '0', '-1']);
@@ -58,4 +57,4 @@ async function todos() {
   return out.map(x => ({ ...x, ativa: x.expira > agora }));
 }
 
-module.exports = { redis, configurado: !!(URL_ && TOKEN), DIA, PRAZO, ESPERA, TETO_DIA, hash, norm, fala, corpo, todos };
+module.exports = { redis, configurado: !!(URL_ && TOKEN), DIA, PRAZO, TETO_DIA, hash, norm, fala, corpo, todos };

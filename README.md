@@ -7,8 +7,7 @@ Rede interativa de artistas de arte e tecnologia em cinco módulos, ligados por 
 - `data/fontes-imagens.json`: páginas candidatas para a imagem de cada obra.
 - `tools/imagens.py` e `.github/workflows/imagens.yml`: rotina que baixa as imagens para `img/` e gera `data/imagens-ok.json` e `data/imagens-relatorio.json`.
 
-- `api/inscricoes.js`: função da Vercel que recebe as inscrições. Cada inscrição fica 3 meses no mapa; ao vencer, sai do mapa e fica guardada por mais 4 meses para a curadoria renovar em `/admin`. O mesmo computador pode inscrever vários artistas; o mesmo nome não entra duas vezes e há um teto de 100 inscrições por dia.
-- `api/admin.js` e `admin.html`: área da curadoria em `/admin`, protegida pela senha da variável `ADMIN_SENHA`. Lista as inscrições no mapa e as vencidas, e permite renovar por mais 3 meses ou retirar.
+- `api/inscricoes.js`: função da Vercel que recebe as inscrições. Cada inscrição fica 3 meses no mapa e sai sozinha, sem renovação; um resumo de cada artista inscrito fica guardado de forma permanente e aparece na aba Índice do site, para análise futura. O mesmo computador pode inscrever vários artistas; o mesmo nome não entra duas vezes e há um teto de 100 inscrições por dia.
 
 ## Ativar as inscrições
 
