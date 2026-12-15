@@ -60,10 +60,7 @@
   "url": "https://www.carstennicolai.de/img/work/CN12-unidisplay-02.jpg"
  },
  "casey-reas": {
-  "estado": "ok",
-  "falhas_antes": [],
-  "pagina": "https://reas.com/process",
-  "tamanho": "1200x1200",
+  "estado": "mantida",
   "url": "https://freight.cargo.site/w/1200/i/U2588336390681352196285628009108/p418-1-resized.jpg"
  },
  "chris-burden": {
@@ -242,12 +239,7 @@
   "url": "https://artlogic-res.cloudinary.com/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/panmelacastro/images/view/9a9d9c145b04d1a294579ffc5a62929cj/panmelacastro-panmela-castro-i-think-i-can-say-that-i-like-you-a-lot-da-s-rie-relembran-a-remembrance-series-2022.jpg"
  },
  "peter-vogel": {
-  "estado": "ok",
-  "falhas_antes": [
-   "https://isea-archives.siggraph.org/art-events/interactive-sound-sculptures-by-peter-vogel: HTTPError: 404 Client Error: Not Found for url: https://isea-archives.siggraph.org/art-events/interactive-sound-sculptures-by-peter-vogel"
-  ],
-  "pagina": "https://www.petervogel-heritage.de/en/installations/",
-  "tamanho": "1499x1000",
+  "estado": "mantida",
   "url": "https://www.petervogel-heritage.de/_pvgl/wp-content/uploads/2019/05/SO-II.jpg"
  },
  "quayola": {
