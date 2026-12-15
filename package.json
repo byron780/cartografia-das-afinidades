@@ -1,0 +1,13 @@
+{
+  "name": "cartografia-das-afinidades",
+  "private": true,
+  "description": "Cartografia de Afinidades: rodar no computador e salvar os links para uso sem internet",
+  "scripts": {
+    "local": "node servidor-local.js",
+    "galeria": "GALERIA=1 node servidor-local.js",
+    "salvar-links": "node tools/salvar-links.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

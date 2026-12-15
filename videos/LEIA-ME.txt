@@ -1,0 +1,98 @@
+VÍDEOS PARA TOCAR SEM INTERNET
+
+Coloque aqui o arquivo de vídeo de um artista com o nome dele exatamente como na lista abaixo,
+seguido de .mp4 (ou .webm, .m4v, .mov). Exemplo: cildo-meireles.mp4
+
+Quando o arquivo existe, o link do vídeo no perfil do artista passa a tocar este arquivo, dentro do site,
+com o botão "Voltar para o mapa". Use só vídeos que você tem autorização para exibir.
+Não é preciso reiniciar nada: o site procura os vídeos desta pasta toda vez que é aberto.
+
+NOME DO ARQUIVO                      ARTISTA (vídeo que aparece hoje no perfil)
+agnus-valente.mp4                    Agnus Valente
+alvin-lucier.mp4                     Alvin Lucier (Lucier apresenta I am sitting in a room no Conservatório Real de Haia (2010))
+anaisa-franco.mp4                    Anaisa Franco (Interlace (YouTube, Anaisa Franco))
+andrew-adamatzky.mp4                 Andrew Adamatzky
+andry-dedouze.mp4                    Andry Dédouze
+andre-wee.mp4                        André Wee
+anna-ridler.mp4                      Anna Ridler (Anna Ridler fala sobre Mosaic Virus (Network Effects, Helsinque))
+aram-bartholl.mp4                    Aram Bartholl (Dead Drops, How to (Nova York, 2010))
+barrao-chelpa-ferro.mp4              Barrão + Chelpa Ferro (Sonorama, Prêmio CCBB Contemporâneo (canal-arte))
+ben-fry.mp4                          Ben Fry (Ben Fry e Casey Reas sobre o Processing, Eyeo Festival 2011)
+camille-utterback.mp4                Camille Utterback (Text Rain (Vimeo da artista))
+carsten-nicolai.mp4                  Carsten Nicolai (unidisplay no Musée d'art contemporain de Montréal (2012, Derivative))
+casey-reas.mp4                       Casey Reas (Process 18, 2006-2008 (bitforms gallery))
+chris-burden.mp4                     Chris Burden (Urban Light: 202 postes antigos de Los Angeles no LACMA)
+sommerer-mignonneau.mp4              Christa Sommerer e Laurent Mignonneau (Interactive Plant Growing)
+cildo-meireles.mp4                   Cildo Meireles (Babel (2001), de Cildo Meireles)
+dan-flavin.mp4                       Dan Flavin (“I think about light”, Dan Flavin: A Retrospective (LACMA))
+daniel-rozin.mp4                     Daniel Rozin (Wooden Mirror (1999), ARCO Madrid (bitforms gallery))
+david-byrne.mp4                      David Byrne (Playing the Building na Roundhouse, Londres (2009))
+david-rokeby.mp4                     David Rokeby (Rokeby demonstra Very Nervous System, SIGGRAPH 1988)
+diana-domingues.mp4                  Diana Domingues (INSN(H)AK(R)ES por Diana Domingues, série Falas da Web Arte no Brasil)
+eder-santos.mp4                      Eder Santos (Roteiro Amarrado, retrospectiva no CCBB Rio (2010))
+elekktronaut.mp4                     Elekktronaut
+fernando-velazquez.mp4               Fernando Velázquez
+gabriel-massan.mp4                   Gabriel Massan (Gabriel Massan apresenta Third World (Serpentine))
+gambiologia.mp4                      Gambiologia (Gambiologia na ZERO1 Biennial, San José (2012, VernissageTV))
+gilbertto-prado.mp4                  Gilbertto Prado (Desertesejo (2000/2014))
+giselle-beiguelman.mp4               Giselle Beiguelman (Botannica Tirannica, Museu Judaico de São Paulo (2022))
+golan-levin.mp4                      Golan Levin (Messa di Voce, trechos da performance no ICA London (2003))
+guilherme-bretas.mp4                 Guilherme Bretas (The Portray's Eye / Self-Archive, apresentação na re:publica 24)
+guto-nobrega.mp4                     Guto Nóbrega (Breathing (Vimeo, canal do artista))
+imogen-heap.mp4                      Imogen Heap (Imogen Heap demonstra as Mi.Mu Gloves (Dezeen, 2014))
+jackie-droujko.mp4                   Jackie Droujko
+james-turrell.mp4                    James Turrell (James Turrell's Roden Crater, filme encomendado pelo LACMA (2013))
+jay-silver-eric-rosenbaum.mp4        Jay Silver e Eric Rosenbaum (MaKey MaKey, An Invention Kit for Everyone (Jay Silver))
+jeffrey-shaw.mp4                     Jeffrey Shaw (Legible City (1989), Vimeo do artista)
+jennifer-steinkamp.mp4               Jennifer Steinkamp (Dervish (2004-2005))
+jenny-holzer.mp4                     Jenny Holzer (Jenny Holzer: Programming (montagem de PROTECT PROTECT))
+jesso-alves.mp4                      Jesso Alves
+jie-qi.mp4                           Jie Qi (Sketching in Circuits, com Leah Buechley)
+katia-maciel.mp4                     Katia Maciel (Um, nenhum e cem mil, instalação interativa (Vimeo da artista))
+kika-nicolela.mp4                    Kika Nicolela (CGP: Visions of Inside (2020, Vimeo da artista))
+kobakant.mp4                         Kobakant (Stitching Intelligence, palestra de Mika Satomi (2021))
+laetitia-sonami.mp4                  Laetitia Sonami (Lady's Glove, performance na Galeria Mochvara, Zagreb (2012))
+lauren-mccarthy.mp4                  Lauren McCarthy (LAUREN: Anyone home?, Human AI Art Award 2024)
+leah-buechley.mp4                    Leah Buechley (Palestra de Leah Buechley (Featured Guest Speaker))
+leo-villareal.mp4                    Leo Villareal (The Bay Lights, lançamento em 2013)
+lucas-bambozzi.mp4                   Lucas Bambozzi (Das coisas quebradas, 2012 (Vimeo do artista))
+leon-theremin.mp4                    Léon Theremin
+mario-klingemann.mp4                 Mario Klingemann (Entrevista com Mario Klingemann (ZKM, 6 min))
+marshmallow-laser-feast.mp4          Marshmallow Laser Feast (We Live in an Ocean of Air, trecho (Vimeo do coletivo))
+massimo-banzi.mp4                    Massimo Banzi (How Arduino is open-sourcing imagination (TEDGlobal 2012))
+mayara-ferrao.mp4                    Mayara Ferrão
+melt.mp4                             MELT
+memo-akten.mp4                       Memo Akten (Learning to See: Gloomy Sunday (2017), Vimeo do artista)
+myron-krueger.mp4                    Myron Krueger (Videoplace no Prix Ars Electronica 1990 (ars history))
+nam-june-paik.mp4                    Nam June Paik (Electronic Superhighway, American Art Moments (Smithsonian American Art Museum))
+nonotak.mp4                          Nonotak (PLUME V1, Le Cube, Paris)
+paketa.mp4                           Paketa
+panmela-castro.mp4                   Panmela Castro (Curadora Bianca Bernardo fala sobre a série Relembranças)
+peter-vogel.mp4                      Peter Vogel (Peter Vogel, The Sound of Shadows (documentário de Jean Martin e Conall Gleeson, 2011))
+quayola.mp4                          Quayola (Strata #4, instalação no Palais des Beaux-Arts de Lille)
+rafael-lozano-hemmer.mp4             Rafael Lozano-Hemmer (Pulse Room, Pavilhão do México, 52ª Bienal de Veneza (2007))
+random-international.mp4             Random International (Rain Room, The Curve, Barbican (2012))
+refik-anadol.mp4                     Refik Anadol (Unsupervised, MoMA (Vimeo, Refik Anadol))
+regina-silveira.mp4                  Regina Silveira (Octopus Wrap, Olympic Sculpture Park, Seattle Art Museum)
+cantoni-kutschat.mp4                 Rejane Cantoni e Daniela Kutschat (OP_ERA: Sonic Dimension na 4ª Bienal de Moscou (Vimeo de Daniela Kutschat))
+cantoni-crescenti.mp4                Rejane Cantoni e Leonardo Crescenti (Tunnel, UPDATE_4 Biennial, Gent (2012))
+robert-sabuda.mp4                    Robert Sabuda
+ryoji-ikeda.mp4                      Ryoji Ikeda (test pattern [N°12], The Vinyl Factory, Londres)
+ryota-kuwakubo.mp4                   Ryota Kuwakubo (The Tenth Sentiment (10番目の感傷))
+remi-borowczyk.mp4                   Rémi Borowczyk
+sasa-spacal.mp4                      Saša Spačal (Myconnect, com Mirjan Švagelj e Anil Podgornik (Prix Cube 2016))
+sciarts.mp4                          SCIArts
+simon-alexander-adams.mp4            Simon Alexander-Adams
+sofia-crespo.mp4                     Sofia Crespo (Entanglements, Exploring Artificial Biodiversity (palestra, ICLR 2023))
+sougwen-chung.mp4                    Sougwen Chung (Drawing Operations Duet, 2018 (Vimeo, Sougwen Chung))
+studio-roosegaarde.mp4               Studio Roosegaarde (WATERLICHT, vídeo oficial (Studio Roosegaarde))
+suzete-venturelli.mp4                Suzete Venturelli
+tania-fraga.mp4                      Tania Fraga
+teamlab.mp4                          teamLab (teamLab Borderless, vídeo de destaque (Odaiba, 2018-2022))
+tekne-studio.mp4                     Tekne Studio
+theo-watson.mp4                      Theo Watson (Weather Worlds (Design I/O))
+tiny-nocky.mp4                       Tiny Nocky
+trimpin.mp4                          Trimpin (In Studio: Trimpin)
+vamoss.mp4                           VAMOSS
+yayoi-kusama.mp4                     Yayoi Kusama (Infinity Mirror Rooms na Tate Modern)
+zach-lieberman.mp4                   Zach Lieberman (Messa di Voce, com Golan Levin como Tmema (2003))

@@ -1,2 +1,14 @@
 tools/
 .github/
+servidor-local.js
+package.json
+package-lock.json
+node_modules/
+iniciar-*
+galeria-*
+preparar-offline-*
+LEIA-ME.txt
+videos/
+links-offline/
+dados-locais/
+data/links-offline.json

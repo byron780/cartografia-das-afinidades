@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cartografia de Afinidades</title>
 <meta name="claude:search" content="Rede interativa de artistas de arte e tecnologia organizada em cinco ilhas temáticas, com fios de afinidade técnica, conceitual e estética entre eles. O visitante explora nomes, abre perfis com verbete, vídeo e fontes, e pode incluir novos artistas, que a rede encaixa numa ilha e liga por afinidades sugeridas. Fundo branco, contornos irregulares e nomes em movimento, como um mapa ou grafo vivo.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fontes.css">
 <style>
 /* VOICE: quieta, de laboratório e de exposição; muito ar, nomes como protagonistas.
    IDEA: um mapa topográfico vivo: cada módulo é um relevo de isolinhas, cada artista um ponto cotado.
@@ -220,6 +218,25 @@ figcaption i{color:var(--ink);font-style:italic}
  #qrC{width:150px;height:150px}
 }
 
+/* leitor de links sem internet e modo galeria */
+#leitor{position:fixed;inset:0;z-index:35;background:var(--bg);display:flex;flex-direction:column}
+#leitor[hidden]{display:none}
+.lt-barra{display:flex;align-items:center;gap:16px;padding:10px clamp(12px,2.4vw,28px);border-bottom:1px solid var(--hair);flex:none}
+#leitorVoltar{min-height:44px;padding:0 20px;border-radius:22px;background:var(--ink);color:var(--bg);font-size:15px;font-weight:500;flex:none;cursor:pointer}
+#leitorVoltar:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.lt-info{min-width:0;display:flex;flex-direction:column}
+#leitorT{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#leitorS{color:var(--mute);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lt-corpo{flex:1;overflow:auto;overscroll-behavior:contain;background:light-dark(#f2f2f2,#161618)}
+.lt-corpo img{display:block;width:min(1280px,100%);height:auto;margin:0 auto;background:#fff}
+.lt-corpo video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+.lt-vazio{max-width:520px;margin:14vh auto;padding:0 24px;text-align:center;line-height:1.5}
+.lt-vazio p{margin:0 0 8px}.lt-vazio .mute{color:var(--mute);font-size:14px;word-break:break-all}
+#saidaAviso{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:60;padding:12px 18px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:15px;opacity:0;pointer-events:none;transition:opacity .3s}
+#saidaAviso.on{opacity:1}
+body.galeria #nvConv{display:none}
+body.galeria{-webkit-user-select:none;user-select:none}
+body.galeria input,body.galeria textarea{-webkit-user-select:text;user-select:text}
 /* abertura para iniciantes */
 #intro{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(28px,5vh,52px);padding:24px;background:light-dark(rgba(255,255,255,.88),rgba(12,12,14,.9));-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);transition:opacity .9s ease,visibility 0s 0s}
 #intro.off{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .9s ease,visibility 0s .9s}
@@ -251,6 +268,11 @@ body.hint-types .types button{animation:pingT .8s ease-out 3;animation-delay:cal
  <button id="iniciar" type="button">Iniciar</button>
 </div>
 <div id="dicaTipos" role="status" aria-live="polite"></div>
+<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitorT" hidden>
+ <div class="lt-barra"><button id="leitorVoltar" type="button">Voltar para o mapa</button><div class="lt-info"><span id="leitorT"></span><small id="leitorS"></small></div></div>
+ <div class="lt-corpo" id="leitorCorpo"></div>
+</div>
+<div id="saidaAviso" role="status" aria-live="polite"></div>
 <a class="skip" href="#index" id="skip">Ir para o índice de artistas</a>
 <canvas id="net" aria-label="Rede de artistas organizada em cinco módulos. Use o índice para navegar pelo teclado." role="img"></canvas>
 <div id="load">Compondo a rede</div>
@@ -892,6 +914,35 @@ resize();requestAnimationFrame(frame);
 function loadImgs(){fetch('data/imagens-ok.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(m=>{if(!m||typeof m!=='object')return;for(const id in m){const n=byId[id],v=m[id];if(!n||!v||typeof v.src!=='string'||!/^img\/[a-z0-9-]+\.(jpg|png|webp)$/.test(v.src))continue;if(n.a.img&&n.a.img.src&&n.a.img.src.startsWith('/_blob/'))continue;n.a.img={...(n.a.img||{}),src:v.src,w:+v.w||0,h:+v.h||0,leg:typeof v.leg==='string'?v.leg.slice(0,200):'',fonte:/^https:\/\//.test(v.fonte||'')?v.fonte:''}}if(sel)renderProfile(sel)}).catch(()=>{})}
 Promise.all([fetch('data/rede.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}),document.fonts.load(`500 15px "Instrument Sans"`).catch(()=>{})]).then(([d])=>{build(d);loadImgs()}).catch(err=>{$('#load').textContent='Não foi possível carregar a base de dados da rede.'});
 
+// ---------- links sem internet e modo galeria ----------
+// No computador da galeria (servidor-local.js), os links abrem dentro do site: a página salva pelo
+// preparar-offline, ou o vídeo guardado em videos/, com o botão "Voltar para o mapa".
+// No site publicado nada muda: /api/offline não existe e os links abrem numa nova aba.
+const OFF={local:false,galeria:/[?&]galeria=1(&|$)/.test(location.search),links:{},videos:{},aberto:false,volta:null,
+ async init(){try{const r=await fetch('/api/offline',{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&j.local){this.local=true;this.galeria=this.galeria||!!j.galeria;this.links=j.links&&typeof j.links==='object'?j.links:{};this.videos=j.videos&&typeof j.videos==='object'?j.videos:{}}}}catch(e){}
+  if(this.galeria)document.body.classList.add('galeria')},
+ videoDe(u){for(const n of N){const v=n.a.video;if(v&&v.u===u&&this.videos[n.id])return{src:this.videos[n.id],t:v.t||'Vídeo',nome:n.a.nome}}return null},
+ quer(u){return this.galeria||!!this.links[u]||!!this.videoDe(u)},
+ host(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return u}},
+ abre(u,rot){const v=this.videoDe(u),s=this.links[u],c=$('#leitorCorpo'),h=this.host(u);this.volta=document.activeElement;
+  if(v){$('#leitorT').textContent=`${v.nome}: ${v.t}`;$('#leitorS').textContent='Vídeo guardado neste computador';c.innerHTML=`<video controls autoplay playsinline src="${esc(v.src)}"></video>`}
+  else if(s&&s.arquivo){$('#leitorT').textContent=s.titulo||rot||h;$('#leitorS').textContent=`${h}. Página salva em ${s.salvo?s.salvo.split('-').reverse().join('/'):''}${s.cortada?', mostrando o começo da página':''}.`;c.innerHTML=`<img src="${esc(s.arquivo)}" width="${+s.w||1280}" height="${+s.h||900}" alt="Página salva de ${esc(h)}">`}
+  else{$('#leitorT').textContent=rot||h;$('#leitorS').textContent=h;c.innerHTML=`<div class="lt-vazio"><p>Esta página não está disponível sem internet.</p><p class="mute">${esc(u)}</p></div>`}
+  c.scrollTop=0;$('#leitor').hidden=false;this.aberto=true;tip(null);$('#leitorVoltar').focus({preventScroll:true})},
+ fecha(){if(!this.aberto)return;const vd=$('#leitorCorpo video');if(vd){try{vd.pause()}catch(e){}}$('#leitorCorpo').innerHTML='';$('#leitor').hidden=true;this.aberto=false;const b=this.volta;this.volta=null;if(b&&b.focus&&document.contains(b))b.focus({preventScroll:true})}};
+$('#leitorVoltar').onclick=()=>OFF.fecha();
+document.addEventListener('click',ev=>{const a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;const u=a.href;if(!/^https?:/i.test(u)||u.startsWith(location.origin+'/'))return;
+ if(!OFF.quer(u))return;ev.preventDefault();ev.stopPropagation();OFF.abre(u,(a.childNodes[0]&&a.childNodes[0].textContent||a.textContent).trim())},true);
+// Esc fecha o leitor; no modo galeria, com nada aberto, Esc duas vezes fecha a instalação
+let saidaT=0,saidaArm=0;
+addEventListener('keydown',ev=>{if(ev.key!=='Escape')return;
+ if(OFF.aberto){ev.preventDefault();ev.stopImmediatePropagation();OFF.fecha();return}
+ if(!OFF.galeria)return;const algo=document.querySelector('.drawer.on')||sel||selEdge||selMod;if(algo)return;
+ const av=$('#saidaAviso');if(Date.now()<saidaArm){av.textContent='Fechando a instalação…';fetch('/api/encerrar',{method:'POST'}).catch(()=>{});return}
+ saidaArm=Date.now()+3000;av.textContent='Aperte Esc de novo para fechar a instalação.';av.classList.add('on');clearTimeout(saidaT);saidaT=setTimeout(()=>av.classList.remove('on'),3000)},true);
+addEventListener('contextmenu',ev=>{if(OFF.galeria&&!ev.target.closest('input,textarea'))ev.preventDefault()});
+OFF.init();
+
 // ---------- abertura para iniciantes e retorno por ausência ----------
 (()=>{const intro=$('#intro'),h1=$('#introT'),btn=$('#iniciar'),dica=$('#dicaTipos'),IDLE=5*60e3,KEY='cartografia-ativo',GL='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
  const cs=[];h1.querySelectorAll('.l').forEach(l=>{const t=l.textContent;l.textContent='';for(const ch of t){const sp=document.createElement('span');sp.className='c';const ii=document.createElement('i');ii.textContent=ch===' '?' ':ch;sp.appendChild(ii);sp.dataset.o=ii.textContent;l.appendChild(sp);if(ch!==' ')cs.push(sp)}});
@@ -922,7 +973,7 @@ Promise.all([fetch('data/rede.json').then(r=>{if(!r.ok)throw new Error(r.status)
  $('#types').addEventListener('click',()=>fimDica(true));$('.tools').addEventListener('click',()=>fimDica(true));
  const iniciar=()=>{if(!introOn)return;introOn=false;intro.classList.add('off');document.body.classList.remove('intro');stopTick();act();save();saved=Date.now();uiWake();if(fitted&&!sel&&!selMod)fitAll();setTimeout(mostraDica,1100)};
  btn.addEventListener('click',iniciar);
- const voltar=()=>{if(introOn)return;fimDica();tip(null);closeDrawers();if(selEdge)closeEdge();if(sel)closePanel();if(selMod)toggleMod(selMod);
+ const voltar=()=>{if(introOn)return;OFF.fecha();fimDica();tip(null);closeDrawers();if(selEdge)closeEdge();if(sel)closePanel();if(selMod)toggleMod(selMod);
   for(const k in typeOn)typeOn[k]=true;document.querySelectorAll('#types [data-type]').forEach(b=>b.setAttribute('aria-pressed','true'));
   const f=$('#nvForm');if(f)f.reset();const q=$('#index input');if(q){q.value='';renderIndex('')}
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);if(fitted)fitAll();

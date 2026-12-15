@@ -1,0 +1,72 @@
+CARTOGRAFIA DAS AFINIDADES: COMO RODAR NO COMPUTADOR, SEM INTERNET
+
+Esta pasta tem o site completo: as páginas, os 88 artistas, as afinidades, as imagens das obras,
+a fonte Instrument Sans e o sistema de inscrições ("Lance-se na rede").
+
+
+1. INSTALAR O NODE.JS (só na primeira vez; precisa de internet)
+
+   Baixe e instale a versão LTS em https://nodejs.org (serve a 18 ou qualquer mais nova).
+
+
+2. SALVAR OS LINKS PARA USO SEM INTERNET (uma vez, com internet)
+
+   Windows: dois cliques em  preparar-offline-windows.bat
+   Mac:     dois cliques em  preparar-offline-mac.command
+   Linux:   ./preparar-offline-linux.sh
+
+   Ele instala um navegador invisível e visita cada link do site (fontes, Instagram, sites dos artistas,
+   páginas de vídeos, críticas, créditos), guardando uma imagem da página inteira na pasta links-offline/.
+   São cerca de 440 links: leva de 20 a 40 minutos e ocupa algumas centenas de MB.
+   Se alguns links falharem, rode de novo: ele tenta só o que faltou.
+   Para atualizar tudo mais tarde:  node tools/salvar-links.js --refazer
+
+   Depois disso, ao clicar num link dentro do site, a página salva abre dentro dele, com o botão
+   "Voltar para o mapa" no topo. Páginas muito longas mostram o começo (até cerca de 9 telas).
+   Observação: o Instagram costuma mostrar um aviso de login para quem não está conectado,
+   e é isso que aparece na página salva.
+
+   VÍDEOS: a página salva mostra só a capa do vídeo. Para o vídeo tocar sem internet, coloque o
+   arquivo na pasta videos/ com o nome do artista (a lista de nomes está em videos/LEIA-ME.txt),
+   por exemplo videos/cildo-meireles.mp4. Use só vídeos que você tem autorização para exibir.
+
+
+3. ABRIR PARA A GALERIA (tela cheia)
+
+   Windows: dois cliques em  galeria-windows.bat
+   Mac:     dois cliques em  galeria-mac.command
+   Linux:   ./galeria-linux.sh
+
+   O site abre no Google Chrome ou no Microsoft Edge em tela cheia, sem barras nem abas.
+   Para fechar a instalação: aperte Esc duas vezes (a primeira mostra um aviso).
+   Esc com uma página ou painel aberto só fecha essa página ou painel e volta para o mapa.
+   Depois de 5 minutos sem ninguém mexer, o site volta sozinho para a tela de abertura.
+
+   Dica: crie um atalho do arquivo da galeria na área de trabalho e troque o ícone, para a equipe
+   abrir com um clique. No Windows: botão direito no arquivo, "Criar atalho", depois arraste o atalho
+   para a área de trabalho. No Mac: segure Cmd+Option e arraste o arquivo para a Mesa.
+
+   Para abrir numa janela comum, sem tela cheia: iniciar-windows.bat, iniciar-mac.command
+   ou ./iniciar-linux.sh. O endereço é http://localhost:3000
+
+
+4. INSCRIÇÕES
+
+   Funcionam como no site publicado: o artista se lança na rede, pode enviar a imagem da obra
+   (comprimida automaticamente para até 300 KB), fica 3 meses no mapa e o nome continua registrado
+   na lista da aba Índice. Tudo fica guardado em dados-locais/banco.json, só neste computador.
+   Para começar do zero, feche o site e apague a pasta dados-locais.
+
+
+5. CONTEÚDO DA PASTA
+
+   index.html            o site
+   data/                 artistas, módulos, afinidades e listas de imagens e links salvos
+   img/                  imagens das obras
+   fonts/                fonte Instrument Sans (licença livre SIL OFL)
+   links-offline/        páginas salvas (criada pelo preparar-offline)
+   videos/               vídeos próprios para tocar sem internet
+   api/                  funções das inscrições (as mesmas que rodam na Vercel)
+   servidor-local.js     servidor que roda tudo no computador
+   tools/                salvar-links.js e a rotina de imagens usada no GitHub
+   README.md             notas técnicas
