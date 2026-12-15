@@ -47,12 +47,14 @@ a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
 body.ui-off .mast h1,body.ui-off .mast p{opacity:0;visibility:hidden;transition:opacity 3.4s cubic-bezier(.4,0,.6,1),visibility 0s 3.4s}
 body.ui-off .mast:not(:has(#modInfo.on))::before{opacity:0}
 .mods{transition:opacity 1.6s ease-in}
+body.ui-off .types{opacity:.38;transition:right .45s cubic-bezier(.2,.7,.2,1),opacity 3.4s cubic-bezier(.4,0,.6,1)}
+body.ui-off .types:hover,body.ui-off .types:focus-within{opacity:1;transition:opacity .35s ease-out}
 body.ui-off .mods{opacity:0;padding-block:12px;margin-block:-12px}
 body.ui-off .mods:hover,body.ui-off .mods:focus-within,body.ui-off.mods-on .mods,body.ui-off .mods.dim{opacity:1;transition:opacity .35s ease-out}
 .mods button.flash{background:color-mix(in srgb,var(--c) 16%,var(--bg))}
-.types{position:fixed;top:clamp(10px,2vw,24px);right:clamp(10px,2vw,24px);z-index:4;display:flex;gap:4px;pointer-events:auto;flex-wrap:nowrap;padding:2px;border-radius:24px;background:light-dark(rgba(255,255,255,.93),rgba(12,12,14,.9));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 0 0 1px var(--hair),0 2px 10px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4));transition:right .45s cubic-bezier(.2,.7,.2,1)}.types button{flex:none;white-space:nowrap}
-.types button{min-height:44px;padding:0 14px;border-radius:22px;font-size:15px;color:var(--ink);display:flex;align-items:center;gap:8px;background:transparent}
-.types button[aria-pressed=false]{opacity:.5;text-decoration:line-through}
+.types{position:fixed;top:clamp(10px,2vw,24px);right:clamp(10px,2vw,24px);z-index:4;display:flex;gap:4px;pointer-events:auto;flex-wrap:nowrap;transition:right .45s cubic-bezier(.2,.7,.2,1),opacity .35s ease-out}.types button{flex:none;white-space:nowrap}
+.types button{min-height:44px;padding:0 14px;border-radius:22px;font-size:15px;color:var(--ink);display:flex;align-items:center;gap:8px;background:var(--veil);backdrop-filter:blur(6px)}
+.types button[aria-pressed=false]{opacity:.4;text-decoration:line-through}
 .types svg{width:24px;height:10px;overflow:visible}
 .zoom{position:fixed;right:clamp(10px,2vw,24px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:4px;z-index:3;transition:right .45s cubic-bezier(.2,.7,.2,1)}
 .zoom button{padding:0;font-size:18px}
